@@ -21,9 +21,10 @@ redirect_from:
   - /lfpiorpi/2026/06/25/kyc-en-mexico-claves-do-articulo-18-para-conocer-a-tu-cliente/
   - /lfpiorpi/2026/07/16/kyc-en-mexico-guia-practica-segun-art-18-de-la-lfpiorpi/
   - /lfpiorpi/2026/08/10/kyc-en-mexico-mejores-practicas-segun-art-18-de-lfpiorpi/
+last_modified_at: 2026-12-03
 ---
 
-**KYC** (Know Your Customer — "Conoce a tu Cliente") es el proceso mediante el cual una empresa verifica la identidad de sus clientes y evalúa el riesgo que representan en materia de lavado de dinero. En México, este proceso es una **obligación legal** establecida en el **Artículo 18, fracciones I a III** de la LFPIORPI para toda persona que realice actividades vulnerables.
+**KYC** (Know Your Customer — "Conoce a tu Cliente") es el proceso mediante el cual una empresa verifica la identidad de sus clientes y evalúa el riesgo que representan en materia de lavado de dinero. En México, este proceso es una **obligación legal** establecida en el **Artículo 18, fracciones I a III** de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, conocida como LFPIORPI, para toda persona que realice actividades vulnerables.
 
 Con la **reforma de julio 2025**, las obligaciones de KYC se ampliaron significativamente: ahora incluyen la identificación de **Personas Políticamente Expuestas (PEPs)**, mecanismos automatizados de seguimiento y una nueva definición ampliada del **Beneficiario Controlador**.
 
@@ -39,11 +40,11 @@ Puntos clave:
 - La identificación debe ser **directa** (no a través de terceros)
 - Los documentos deben tener **reconocimiento oficial**
 - Debes **recabar copia** de los documentos
-- Los requisitos específicos los determinan las **Reglas de Carácter General** de la SHCP
+- Los requisitos específicos los determinan las **Reglas de Carácter General** de la Secretaría de Hacienda y Crédito Público (SHCP)
 
 ### Fracción II — Información sobre actividad económica
 
-Cuando se establezca una **Relación de negocios** (formal y habitual), se debe solicitar información sobre la actividad u ocupación del cliente, basándose en los avisos de inscripción y actualización del **RFC**.
+Cuando se establezca una **Relación de negocios** (formal y habitual), se debe solicitar información sobre la actividad u ocupación del cliente, basándose en los avisos de inscripción y actualización del **Registro Federal de Contribuyentes (RFC)**.
 
 ### Fracción III — Beneficiario Controlador
 
@@ -67,7 +68,7 @@ La reforma 2025 amplió significativamente esta definición (Art. 3, fracción I
 - **ii)** Mantener titularidad de **más del 25% del capital social**
 - **iii)** Dirigir directa o indirectamente la administración, estrategia o principales políticas
 
-> **Nuevo en 2025**: La definición de Beneficiario Controlador es equiparable a **"beneficiario final"** y **"propietario real"**. Esto alinea la terminología mexicana con los estándares internacionales del GAFI.
+> **Nuevo en 2025**: La definición de Beneficiario Controlador es equiparable a **"beneficiario final"** y **"propietario real"**. Esto alinea la terminología mexicana con los estándares internacionales del Grupo de Acción Financiera Internacional (GAFI).
 
 ## Datos mínimos a recabar
 
@@ -79,7 +80,7 @@ La reforma 2025 amplió significativamente esta definición (Art. 3, fracción I
 - Actividad u ocupación
 - Domicilio
 - Identificación oficial vigente (INE/IFE, pasaporte, cédula profesional)
-- CURP y/o RFC
+- Clave Única de Registro de Población (CURP) y/o RFC
 - Declaración sobre existencia de Beneficiario Controlador
 
 ### Para personas morales
@@ -116,7 +117,7 @@ Para clientes de **bajo riesgo**:
 ### Debida diligencia estándar
 
 El proceso normal para la **mayoría de clientes**:
-- [Verificación de identidad](https://artu.ai/articles/kyc-biometrico-e-identificacion-remota-en-mexico-(2026)-como-blindar-tu-compliance-pld-ante-deepfakes-y-que-debe-tener-tu-software-pld/?utm_source=pldmx&utm_medium=referral&utm_campaign=kyc-mexico-mejores-practicas) completa
+- [Verificación de identidad](https://artu.ai/articles/kyc-biometrico-e-identificacion-remota-en-mexico-(2026?utm_source=pldmx&utm_medium=referral&utm_campaign=kyc-mexico-mejores-practicas)-como-blindar-tu-compliance-pld-ante-deepfakes-y-que-debe-tener-tu-software-pld/) completa
 - Recopilación de todos los datos requeridos
 - Evaluación inicial de riesgo
 - Consulta contra listas de personas bloqueadas
@@ -143,7 +144,7 @@ Presta especial atención cuando:
 7. El cliente proporciona **múltiples identificaciones** con datos inconsistentes
 8. La actividad económica declarada **no corresponde** con el tipo o monto de la operación
 9. El cliente tiene **vínculos con países** identificados como de alto riesgo por el GAFI
-10. El cliente aparece en **listas de personas bloqueadas** de la UIF, OFAC o sanciones ONU
+10. El cliente aparece en **listas de personas bloqueadas** de la Unidad de Inteligencia Financiera (UIF), OFAC o sanciones ONU
 
 > **Recuerda**: Según el Art. 21, debes **abstenerte de realizar la operación** cuando el cliente se niegue a proporcionar información, **sin responsabilidad alguna** para ti.
 
@@ -202,10 +203,14 @@ Para personas físicas extranjeras sin RFC, debes solicitar el documento equival
 
 No completamente. El Art. 22 establece que la presentación de avisos **no implica transgresión** a obligaciones de secreto profesional. Sin embargo, la fracción XI del Art. 17 incluye una referencia al "respeto al secreto profesional y garantía de defensa".
 
+### ¿Cómo se integra el KYC con la identificación remota?
+
+La integración de KYC con identificación remota y KYC biométrico es esencial para cumplir con las obligaciones de la LFPIORPI, especialmente en un entorno digital. Herramientas avanzadas permiten verificar la identidad del cliente a distancia, asegurando la autenticidad de los documentos y la integridad del proceso de verificación.
+
 ## Conclusión
 
 Un proceso de KYC sólido es la **piedra angular** de cualquier programa de cumplimiento PLD. Con la reforma 2025, las exigencias son más altas: debes identificar PEPs, tener mecanismos automatizados de monitoreo y realizar evaluaciones basadas en riesgo.
 
-La buena noticia es que herramientas como [Artu](https://artu.ai) pueden automatizar todo el proceso de KYC/KYB, incluyendo la verificación de identidad, consulta de listas y evaluación de riesgo, reduciendo lo que antes tomaba horas a minutos.
+La buena noticia es que herramientas como [Artu](https://artu.ai?utm_source=pldmx&utm_medium=referral&utm_campaign=kyc-mexico-mejores-practicas) pueden automatizar todo el proceso de KYC/KYB, incluyendo la verificación de identidad, consulta de listas y evaluación de riesgo, reduciendo lo que antes tomaba horas a minutos.
 
 En próximos artículos profundizaremos en el KYC específico para cada tipo de actividad vulnerable y cómo adaptar tu proceso según tu industria.
