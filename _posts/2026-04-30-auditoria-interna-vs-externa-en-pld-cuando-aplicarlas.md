@@ -16,23 +16,24 @@ author: Equipo PLD.mx
 artu_tema: auditoria
 redirect_from:
   - /cumplimiento/2026/04/30/auditoria-interna-vs-externa-pld-cuando-aplicarlas/
+last_modified_at: 2026-12-08
 ---
 
 ## Introducción analítica
 
-En el contexto mexicano de prevención de lavado de dinero (PLD), el cumplimiento normativo se ha vuelto una piedra angular para las empresas sujetas a la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI). La última reforma sustantiva del 16 de julio de 2025, publicada en el Diario Oficial de la Federación (DOF), introdujo una serie de obligaciones adicionales para los sujetos obligados. Estas reformas coinciden con un aumento de 55.8% en el uso de criptomonedas para el lavado de dinero en 2025, según SILIKN, y con la creciente presión internacional, especialmente tras la evaluación de México por el Grupo de Acción Financiera Internacional (GAFI) en 2026.
+En el contexto mexicano de prevención de lavado de dinero (PLD), el cumplimiento normativo es fundamental para las empresas sujetas a la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI). La reforma sustantiva del 16 de julio de 2025, publicada en el Diario Oficial de la Federación (DOF), introdujo nuevas obligaciones para los sujetos obligados, en un entorno donde el uso de criptomonedas para el lavado de dinero creció un 55.8% en 2025, según SILIKN. Este marco coincide con la evaluación de México por el Grupo de Acción Financiera Internacional (GAFI) en 2026.
 
-Las auditorías internas y externas desempeñan un papel crucial en la supervisión y evaluación de las políticas de PLD dentro de las organizaciones. La distinción entre ambas auditorías no es meramente semántica; tiene implicaciones significativas en términos de implementación, costos y resultados esperados. De acuerdo con el artículo 18 de la LFPIORPI, los sujetos obligados deben realizar auditorías de PLD, pero la decisión de optar por una auditoría interna o externa depende de varios factores, incluidos el tamaño de la empresa, el volumen de operaciones y los recursos disponibles.
+Las auditorías internas y externas son esenciales para supervisar y evaluar las políticas de PLD dentro de las organizaciones. La diferencia entre ambas auditorías tiene implicaciones significativas en términos de implementación, costos y resultados. Según el artículo 18 de la LFPIORPI, los sujetos obligados deben realizar auditorías de PLD, y la elección entre una auditoría interna o externa depende de factores como el tamaño de la empresa, el volumen de operaciones y los recursos disponibles.
 
-Las auditorías internas son aquellas realizadas por el personal de la organización, mientras que las externas son llevadas a cabo por terceros independientes. En 2026, México cuenta con más de 8,500 sujetos obligados registrados ante el SAT, lo que subraya la magnitud del desafío de cumplimiento. Además, la Unidad de Inteligencia Financiera (UIF), bajo la dirección de Omar Reyes Colmenares, ha inmovilizado aproximadamente 5,000 millones de pesos en operaciones sospechosas desde 2024, lo que enfatiza la importancia de un monitoreo efectivo.
+Las auditorías internas son realizadas por el personal de la organización, mientras que las externas son llevadas a cabo por terceros independientes. En 2026, México cuenta con más de 8,500 sujetos obligados registrados ante el SAT, lo que subraya el desafío de cumplimiento. Además, la Unidad de Inteligencia Financiera (UIF), dirigida por Omar Reyes Colmenares, ha inmovilizado aproximadamente 5,000 millones de pesos en operaciones sospechosas desde 2024, enfatizando la importancia de un monitoreo efectivo.
 
 ## Marco legal detallado
 
-La LFPIORPI establece en su artículo 18 varias obligaciones para los sujetos obligados, que incluyen, entre otras, la realización de auditorías de PLD. Tras la reforma de 2025, la fracción XI exige la implementación de auditorías internas o externas para evaluar el cumplimiento de las políticas de PLD. Estas auditorías deben ser lo suficientemente exhaustivas para detectar deficiencias en la aplicación de controles internos y en la identificación de operaciones preocupantes.
+La LFPIORPI establece en su artículo 18 varias obligaciones para los sujetos obligados, incluyendo la realización de auditorías de PLD. Tras la reforma de 2025, la fracción XI exige la implementación de auditorías internas o externas para evaluar el cumplimiento de las políticas de PLD. Estas auditorías deben ser exhaustivas para detectar deficiencias en la aplicación de controles internos y en la identificación de operaciones preocupantes.
 
-Conforme a la misma ley, el umbral para ciertas actividades vulnerables se establece en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de $113.14 MXN. Por ejemplo, para actividades de desarrollo inmobiliario, la fracción V Bis del artículo 17 establece la recepción de recursos por al menos 8,025 UMAs, lo que equivale aproximadamente a $907,708 MXN, como punto de partida para la presentación de un aviso de actividad vulnerable.
+Conforme a la misma ley, el umbral para ciertas actividades vulnerables se establece en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de $117.31 MXN. Por ejemplo, para actividades de desarrollo inmobiliario, la fracción V Bis del artículo 17 establece la recepción de recursos por al menos 8,025 UMAs, lo que equivale aproximadamente a $941,777 MXN, como punto de partida para la presentación de un aviso de actividad vulnerable.
 
-Además, el artículo 18, fracción IV, exige la conservación de documentos durante un periodo de 10 años, lo que destaca la necesidad de un sistema robusto de archivo y recuperación de información como parte de las auditorías. Las multas por incumplimiento, según el artículo 54, oscilan entre 200 a 65,000 UMAs, es decir, de $22,628 a $7,354,100 MXN, o entre el 10% y el 100% del valor de la operación.
+Además, el artículo 18, fracción IV, exige la conservación de documentos durante un periodo de 10 años, lo que destaca la necesidad de un sistema robusto de archivo y recuperación de información como parte de las auditorías. Las multas por incumplimiento, según el artículo 54, oscilan entre 200 a 65,000 UMAs, es decir, de $23,462 a $7,625,150 MXN, o entre el 10% y el 100% del valor de la operación.
 
 ## Análisis práctico
 
@@ -54,9 +55,9 @@ Implementar una auditoría interna o externa en el contexto de PLD requiere un e
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de auditoría en PLD puede acarrear severas sanciones. Las multas, como se mencionó anteriormente, pueden llegar hasta los $7,354,100 MXN, dependiendo de la gravedad de la infracción. Además, el artículo 62 de la LFPIORPI prevé penas de prisión de 2 a 8 años por declaraciones falsas, lo que subraya la seriedad del cumplimiento.
+El incumplimiento de las obligaciones de auditoría en PLD puede acarrear severas sanciones. Las multas, como se mencionó anteriormente, pueden llegar hasta los $7,625,150 MXN, dependiendo de la gravedad de la infracción. Además, el artículo 62 de la LFPIORPI prevé penas de prisión de 2 a 8 años por declaraciones falsas, lo que subraya la seriedad del cumplimiento.
 
-En 2025, la UIF llevó a cabo operativos que resultaron en la suspensión de operaciones de varias empresas, tras detectar inconsistencias en sus reportes de actividades vulnerables. Un caso relevante fue el de una casa de cambio que no presentó avisos de operación preocupante en tiempo, resultando en una multa de 45,000 UMAs, equivalente a $5,091,300 MXN.
+En 2025, la UIF llevó a cabo operativos que resultaron en la suspensión de operaciones de varias empresas, tras detectar inconsistencias en sus reportes de actividades vulnerables. Un caso relevante fue el de una casa de cambio que no presentó avisos de operación preocupante en tiempo, resultando en una multa de 45,000 UMAs, equivalente a $5,279,850 MXN.
 
 Las consecuencias operativas incluyen desde la pérdida de reputación hasta la interrupción de actividades comerciales. Un sujeto obligado que no lleva a cabo auditorías efectivas corre el riesgo de ser excluido de relaciones de negocio con entidades financieras que requieren cumplimiento estricto de PLD como parte de sus políticas de aceptación de clientes.
 
