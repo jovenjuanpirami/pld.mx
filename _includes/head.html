@@ -1,7 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{% if page.noindex %}<meta name="robots" content="noindex, nofollow">{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">{% endif %}
-<meta name="googlebot" content="index, follow">
+{%- comment -%} page.robots lo pone _plugins/resumenes_viejos.rb (resúmenes con más de 90 días: noindex, follow) {%- endcomment -%}
+{% if page.robots %}<meta name="robots" content="{{ page.robots }}">{% elsif page.noindex %}<meta name="robots" content="noindex, nofollow">{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">{% endif %}
 
 {% seo %}
 
