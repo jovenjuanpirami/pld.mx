@@ -30,7 +30,7 @@ La Ley Federal para la Prevención e Identificación de Operaciones con Recursos
 
 En el Artículo 18, se especifican 11 fracciones de obligaciones, entre las cuales se incluye la obligación de aplicar medidas de DDR cuando se interactúa con clientes de alto riesgo. Estas medidas son adicionales a las de la debida diligencia estándar y deben ser documentadas y sustentadas en una Evaluación Basada en Riesgos (EBR) conforme a la Fracción VII. La obligación de realizar una EBR documentada es crítica para identificar y mitigar los riesgos asociados a cada cliente y operación.
 
-La LFPIORPI establece umbrales en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, el valor de la UMA es de $113.14 MXN. Por ejemplo, para transacciones bancarias que superen las 1,500 UMA (aproximadamente $169,710 MXN), es obligatorio realizar un análisis detallado del [beneficiario controlador](https://artu.ai/articles/beneficiario-controlador-y-dueno-beneficiario-en-mexico-el-dueno-real-que-tu-compliance-pld-no-puede-ignorar-%28kyc-software-lfpiorpi%29/?utm_source=pldmx&utm_medium=referral&utm_campaign=debida-diligencia-reforzada-en-pld-cuando-y-como-aplicarla), definido en la fracción III del Artículo 3 como cualquier persona que ejerza control efectivo directo o indirecto sobre el 25% del capital o votos.
+La LFPIORPI establece umbrales en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, el valor de la UMA es de $117.31 MXN. Por ejemplo, para transacciones bancarias que superen las 1,500 UMA (aproximadamente $175,965 MXN), es obligatorio realizar un análisis detallado del [beneficiario controlador](https://artu.ai/articles/beneficiario-controlador-y-dueno-beneficiario-en-mexico-el-dueno-real-que-tu-compliance-pld-no-puede-ignorar-%28kyc-software-lfpiorpi%29/?utm_source=pldmx&utm_medium=referral&utm_campaign=debida-diligencia-reforzada-en-pld-cuando-y-como-aplicarla), definido en la fracción III del Artículo 3 como cualquier persona que ejerza control efectivo directo o indirecto sobre el 25% del capital o votos.
 
 ## Análisis práctico
 
@@ -48,7 +48,7 @@ Implementar la debida diligencia reforzada en la práctica requiere un enfoque e
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de DDR puede derivar en sanciones severas, conforme al Artículo 54 de la LFPIORPI, que establece multas de 200 a 65,000 UMA, equivalentes a aproximadamente $22,628 a $7,354,100 MXN. Además, los delitos tipificados en los Artículos 62 y 63 prevén penas de prisión que oscilan entre 2 y 10 años por infracciones graves, como declarar falsamente o utilizar recursos de procedencia ilícita.
+El incumplimiento de las obligaciones de DDR puede derivar en sanciones severas, conforme al Artículo 54 de la LFPIORPI, que establece multas de 200 a 65,000 UMA, equivalentes a aproximadamente $23,462 a $7,625,150 MXN. Además, los delitos tipificados en los Artículos 62 y 63 prevén penas de prisión que oscilan entre 2 y 10 años por infracciones graves, como declarar falsamente o utilizar recursos de procedencia ilícita.
 
 Casos recientes, como el operativo de la UIF que resultó en la inmovilización de aproximadamente 5,000 millones de pesos en cuentas vinculadas a actividades ilícitas, demuestran las graves consecuencias del incumplimiento. Las implicaciones operativas incluyen la potencial pérdida de licencias, daño reputacional y la imposibilidad de operar en mercados internacionales.
 
@@ -71,9 +71,9 @@ Para mitigar riesgos y cumplir con las obligaciones de DDR, los sujetos obligado
 
 | Actividad Vulnerable | Umbral en UMA | Aproximado en MXN |
 |----------------------|--------------|------------------|
-| Transacciones bancarias | 1,500 UMA | $169,710 MXN |
+| Transacciones bancarias | 1,500 UMA | $175,965 MXN |
 | Venta de bienes raíces | 8,025 UMA | $907,396.50 MXN |
-| Operaciones con activos virtuales | 3,000 UMA | $339,420 MXN |
+| Operaciones con activos virtuales | 3,000 UMA | $351,930 MXN |
 
 ## Conclusión estratégica
 
@@ -82,7 +82,7 @@ La implementación de la debida diligencia reforzada es crucial para la mitigaci
 ## FAQ
 
 **1. ¿Cuándo es obligatorio aplicar la debida diligencia reforzada?**
-La debida diligencia reforzada es obligatoria al tratar con clientes de alto riesgo, tales como PEP, o al realizar transacciones que superen los umbrales establecidos por la LFPIORPI, como operaciones con activos virtuales que exceden las 3,000 UMA, aproximadamente $339,420 MXN. Además, es necesaria cuando las transacciones presentan características inusuales o complejas.
+La debida diligencia reforzada es obligatoria al tratar con clientes de alto riesgo, tales como PEP, o al realizar transacciones que superen los umbrales establecidos por la LFPIORPI, como operaciones con activos virtuales que exceden las 3,000 UMA, aproximadamente $351,930 MXN. Además, es necesaria cuando las transacciones presentan características inusuales o complejas.
 
 **2. ¿Cuál es la diferencia entre debida diligencia estándar y reforzada?**
 La debida diligencia estándar requiere la identificación y verificación básica de la identidad del cliente, mientras que la reforzada implica un análisis más profundo y detallado, incluyendo la verificación exhaustiva del origen de los fondos y la identificación del beneficiario controlador. Esto se aplica particularmente cuando hay indicios de riesgo elevado o irregularidades en la transacción.

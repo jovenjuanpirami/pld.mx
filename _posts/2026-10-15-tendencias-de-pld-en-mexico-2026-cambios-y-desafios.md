@@ -26,17 +26,17 @@ Pasemos ahora a explorar el marco legal detallado de estas reformas y cómo afec
 
 ## Marco legal detallado
 
-La LFPIORPI, vigente desde el 17 de octubre de 2012, ha sufrido reformas significativas, siendo la más reciente la del 16 de julio de 2025. Estas reformas incluyen cambios en las obligaciones de los sujetos obligados y la introducción de nuevos umbrales expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 113.14 pesos mexicanos.
+La LFPIORPI, vigente desde el 17 de octubre de 2012, ha sufrido reformas significativas, siendo la más reciente la del 16 de julio de 2025. Estas reformas incluyen cambios en las obligaciones de los sujetos obligados y la introducción de nuevos umbrales expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 117.31 pesos mexicanos.
 
 ### Artículos y fracciones relevantes
 
-El Artículo 17 de la LFPIORPI enumera 16 fracciones de actividades vulnerables. Una adición clave es la fracción V Bis, que incluye el desarrollo inmobiliario, es decir, la recepción de recursos para construcción, como una actividad vulnerable. Esto significa que cualquier desarrollo inmobiliario que reciba recursos por encima de 6,000 veces la UMA, aproximadamente 679,000 pesos, debe registrarse y reportarse adecuadamente.
+El Artículo 17 de la LFPIORPI enumera 16 fracciones de actividades vulnerables. Una adición clave es la fracción V Bis, que incluye el desarrollo inmobiliario, es decir, la recepción de recursos para construcción, como una actividad vulnerable. Esto significa que cualquier desarrollo inmobiliario que reciba recursos por encima de 6,000 veces la UMA, aproximadamente 703,860 pesos, debe registrarse y reportarse adecuadamente.
 
 Por su parte, el Artículo 18 ha ampliado sus fracciones de obligaciones de seis a once. Las nuevas incorporaciones incluyen la Evaluación Basada en Riesgos (EBR) documentada (fracción VII), el Manual de Políticas Internas PLD/FT (fracción VIII), y los mecanismos automatizados de monitoreo (fracción X), entre otros. Esta expansión obliga a los sujetos a implementar controles internos más robustos y detallados para cumplir con sus obligaciones regulatorias.
 
 ### Umbrales en UMA
 
-- **Operaciones en efectivo**: Por encima de 8,025 UMA, equivalentes a aproximadamente 908,098.50 pesos, deben ser notificadas como operaciones vulnerables.
+- **Operaciones en efectivo**: Por encima de 8,025 UMA, equivalentes a aproximadamente 941,412.75 pesos, deben ser notificadas como operaciones vulnerables.
 - **Activos virtuales**: La fracción XVI del Artículo 17 ahora considera cualquier operación con activos virtuales, independientemente de la jurisdicción de los ciudadanos mexicanos involucrados.
 
 Este marco legal detalla una estructura más rígida que busca alinearse con las recomendaciones del Grupo de Acción Financiera Internacional (GAFI), asegurando que México permanezca en conformidad con los estándares internacionales. Una vez entendido esto, vale la pena preguntarse cómo estas regulaciones se implementan en la práctica.
@@ -53,7 +53,7 @@ La implementación de estas normativas requiere que los sujetos obligados realic
 
 3. **Reportes al SAT**: Los avisos de actividades vulnerables deben ser enviados al SAT en formato XML conforme a los lineamientos establecidos. En caso de detectar una operación preocupante, el sujeto obligado tiene 24 horas para notificar a la UIF, según el Artículo 18, fracción VI, párrafo segundo.
 
-4. **Auditoría y revisión**: Es obligatorio realizar auditorías internas o externas para asegurar que los controles implementados sean efectivos y cumplan con el marco regulatorio. Esto es especialmente crítico considerando las sanciones establecidas en el Artículo 54, que pueden alcanzar hasta 65,000 UMA, lo que equivale aproximadamente a 7,354,100 pesos.
+4. **Auditoría y revisión**: Es obligatorio realizar auditorías internas o externas para asegurar que los controles implementados sean efectivos y cumplan con el marco regulatorio. Esto es especialmente crítico considerando las sanciones establecidas en el Artículo 54, que pueden alcanzar hasta 65,000 UMA, lo que equivale aproximadamente a 7,625,150 pesos.
 
 5. **Capacitación continua**: La fracción IX del Artículo 18 exige que los sujetos obligados capaciten a su personal anualmente sobre las regulaciones y prácticas de PLD.
 
@@ -61,7 +61,7 @@ La adopción de soluciones tecnológicas, como Artu, que ofrecen módulos de KYC
 
 ## Riesgos y consecuencias
 
-El incumplimiento de estas normas puede tener consecuencias severas para los sujetos obligados. Las sanciones estipuladas en el Artículo 54 de la LFPIORPI van desde 200 hasta 65,000 UMA, lo que representa multas desde 22,628 hasta 7,354,100 pesos, o entre el 10% y 100% del valor de la operación involucrada.
+El incumplimiento de estas normas puede tener consecuencias severas para los sujetos obligados. Las sanciones estipuladas en el Artículo 54 de la LFPIORPI van desde 200 hasta 65,000 UMA, lo que representa multas desde 23,462 hasta 7,625,150 pesos, o entre el 10% y 100% del valor de la operación involucrada.
 
 ### Casos documentados
 
@@ -101,9 +101,9 @@ Los sujetos obligados que implementan estas prácticas no solo cumplen con las n
 
 | Actividad Vulnerable | Umbral en UMA | Umbral en Pesos (MXN) |
 |----------------------|---------------|------------------------|
-| Efectivo             | 8,025         | 908,098.50             |
-| Activos Virtuales    | 6,000         | 679,000                |
-| Desarrollo Inmobiliario | 6,000     | 679,000                |
+| Efectivo             | 8,025         | 941,412.75             |
+| Activos Virtuales    | 6,000         | 703,860                |
+| Desarrollo Inmobiliario | 6,000     | 703,860                |
 
 La tabla anterior resume los umbrales clave para diferentes actividades vulnerables, destacando la importancia de que los sujetos obligados ajusten sus mecanismos de monitoreo para cumplir con estas cifras.
 

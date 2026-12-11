@@ -28,7 +28,7 @@ La LFPIORPI establece un marco legal robusto para combatir el lavado de dinero e
 
 El Artículo 18 detalla las obligaciones de los sujetos obligados, que ahora se dividen en 11 fracciones. Entre las nuevas obligaciones, destaca la Evaluación Basada en Riesgos (EBR) documentada (fracción VII), el Manual de Políticas Internas PLD/FT (fracción VIII), y la auditoría PLD, interna o externa (fracción XI). Estas obligaciones refuerzan la necesidad de implementar controles efectivos, adaptados al perfil de riesgo específico de cada entidad.
 
-Los umbrales para las actividades vulnerables se expresan en Unidades de Medida y Actualización (UMA). Por ejemplo, en operaciones inmobiliarias, el umbral es de 8,025 UMA, lo que equivale a aproximadamente 908,098.50 pesos para 2026, considerando que la UMA se sitúa en 113.14 pesos diarios. Las operaciones que superen este umbral deben ser reportadas a la UIF mediante los avisos correspondientes.
+Los umbrales para las actividades vulnerables se expresan en Unidades de Medida y Actualización (UMA). Por ejemplo, en operaciones inmobiliarias, el umbral es de 8,025 UMA, lo que equivale a aproximadamente 941,412.75 pesos para 2026, considerando que la UMA se sitúa en 117.31 pesos diarios. Las operaciones que superen este umbral deben ser reportadas a la UIF mediante los avisos correspondientes.
 
 ## Análisis práctico
 
@@ -48,7 +48,7 @@ El proceso de cumplimiento implica los siguientes pasos:
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI puede tener consecuencias severas para los sujetos obligados. Las sanciones administrativas, según el Artículo 54, pueden oscilar entre 200 y 65,000 UMA, lo que equivale a entre 22,628 y 7,354,100 pesos aproximadamente en 2026. Adicionalmente, el Artículo 62 establece penas de prisión de 2 a 8 años por declarar falsamente, mientras que el Artículo 63 sanciona con 4 a 10 años de prisión el uso de recursos de procedencia ilícita.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI puede tener consecuencias severas para los sujetos obligados. Las sanciones administrativas, según el Artículo 54, pueden oscilar entre 200 y 65,000 UMA, lo que equivale a entre 23,462 y 7,625,150 pesos aproximadamente en 2026. Adicionalmente, el Artículo 62 establece penas de prisión de 2 a 8 años por declarar falsamente, mientras que el Artículo 63 sanciona con 4 a 10 años de prisión el uso de recursos de procedencia ilícita.
 
 Un ejemplo documentado es el caso de una notaría en la Ciudad de México que, en 2025, fue multada con 45,000 UMA (aproximadamente 5.1 millones de pesos) por no reportar adecuadamente operaciones inmobiliarias que superaban el umbral de 8,025 UMA.
 

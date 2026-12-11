@@ -30,7 +30,7 @@ La reforma de la LFPIORPI publicada en el Diario Oficial de la Federación (DOF)
 
 Además, el Artículo 18 establece 11 fracciones de obligaciones para los sujetos obligados, entre las que destacan la Evaluación Basada en Riesgos (EBR) documentada, contenida en la Fracción VII, y la implementación de mecanismos automatizados de monitoreo, como se describe en la Fracción X. Estas medidas son esenciales para mitigar los riesgos inherentes al comercio electrónico.
 
-Los umbrales monetarios para reportar operaciones preocupantes se han redefinido en términos de la Unidad de Medida y Actualización (UMA), que para 2026 es de 113.14 pesos mexicanos diarios. Por ejemplo, las operaciones que superen las 3,210 veces el valor diario de la UMA, aproximadamente 363,353.4 pesos mexicanos, están sujetas a la presentación de avisos de actividad vulnerable.
+Los umbrales monetarios para reportar operaciones preocupantes se han redefinido en términos de la Unidad de Medida y Actualización (UMA), que para 2026 es de 117.31 pesos mexicanos diarios. Por ejemplo, las operaciones que superen las 3,210 veces el valor diario de la UMA, aproximadamente 376,565.10 pesos mexicanos, están sujetas a la presentación de avisos de actividad vulnerable.
 
 ## Análisis práctico
 
@@ -45,7 +45,7 @@ Un caso concreto podría ser el de una plataforma que maneja ventas de bienes de
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de PLD puede acarrear sanciones severas. El Artículo 54 de la LFPIORPI establece multas que van desde 200 hasta 65,000 unidades de medida y actualización (UMA), lo que equivale a multas que pueden oscilar entre 22,628 y 7,354,100 pesos mexicanos. Estas sanciones son aplicables a las plataformas de comercio electrónico que no reporten adecuadamente las operaciones sospechosas o que no implementen las medidas de control requeridas.
+El incumplimiento de las obligaciones de PLD puede acarrear sanciones severas. El Artículo 54 de la LFPIORPI establece multas que van desde 200 hasta 65,000 unidades de medida y actualización (UMA), lo que equivale a multas que pueden oscilar entre 23,462 y 7,625,150 pesos mexicanos. Estas sanciones son aplicables a las plataformas de comercio electrónico que no reporten adecuadamente las operaciones sospechosas o que no implementen las medidas de control requeridas.
 
 Un ejemplo reciente reportado por El Financiero en abril de 2026 involucró a una plataforma de comercio electrónico multada con 3 millones de pesos por no reportar adecuadamente transacciones sospechosas. Este tipo de sanciones no solo representan un golpe económico, sino que también afectan la reputación de la empresa ante consumidores y socios comerciales.
 
@@ -82,10 +82,10 @@ En conclusión, el cumplimiento de las obligaciones de PLD en el comercio electr
    La reforma amplía las obligaciones bajo el Artículo 18, incluyendo la necesidad de una Evaluación Basada en Riesgos documentada y mecanismos automatizados de monitoreo. Esto requiere que las plataformas integren nuevas tecnologías y procesos para cumplir con las normativas actuales.
 
 2. **¿Qué umbrales son relevantes para el comercio electrónico en 2026?**
-   Los umbrales relevantes, expresados en UMA, como por ejemplo 3,210 UMA (aproximadamente 363,353.4 pesos mexicanos), determinan cuándo una transacción debe ser reportada como actividad vulnerable. Estos umbrales deben ser monitoreados constantemente.
+   Los umbrales relevantes, expresados en UMA, como por ejemplo 3,210 UMA (aproximadamente 376,565.10 pesos mexicanos), determinan cuándo una transacción debe ser reportada como actividad vulnerable. Estos umbrales deben ser monitoreados constantemente.
 
 3. **¿Cuáles son las sanciones por incumplimiento de PLD en comercio electrónico?**
-   Las sanciones pueden variar de 200 a 65,000 UMA, lo que oscila entre 22,628 y 7,354,100 pesos mexicanos. Las sanciones incluyen la no presentación de avisos de actividades vulnerables y la falta de implementación de controles internos adecuados.
+   Las sanciones pueden variar de 200 a 65,000 UMA, lo que oscila entre 23,462 y 7,625,150 pesos mexicanos. Las sanciones incluyen la no presentación de avisos de actividades vulnerables y la falta de implementación de controles internos adecuados.
 
 4. **¿Qué prácticas se consideran avanzadas para la PLD en comercio electrónico?**
    Las mejores prácticas incluyen la automatización de procesos KYC, el monitoreo transaccional continuo, la revisión regular de la matriz de riesgo, y el uso de inteligencia artificial para detectar patrones inusuales de transacciones.

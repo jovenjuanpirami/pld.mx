@@ -42,7 +42,7 @@ Implementar un programa eficaz de prevención de lavado de dinero para las tarje
 
 2. **Monitoreo de Transacciones**: Con la obligación de implementar mecanismos automatizados de monitoreo según la fracción X del artículo 18, los emisores deben emplear sistemas que detecten patrones inusuales en el uso de tarjetas. Por ejemplo, si un cliente realiza transacciones que superan el umbral de cinco mil UMA (aproximadamente quinientos mil pesos), se debe generar un aviso de operación preocupante.
 
-3. **Presentación de Avisos**: Los sujetos obligados deben enviar avisos a la UIF sobre operaciones que excedan los umbrales establecidos. Para ilustrar, una empresa que maneja tarjetas de prepago y detecta una transacción de 520 mil pesos, debe presentar el aviso correspondiente dentro de las 24 horas posteriores a la operación.
+3. **Presentación de Avisos**: Los sujetos obligados deben enviar avisos a la UIF sobre operaciones que excedan los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) establecidos. Para ilustrar, una empresa que maneja tarjetas de prepago y detecta una transacción de 520 mil pesos, debe presentar el aviso correspondiente dentro de las 24 horas posteriores a la operación.
 
 4. **Capacitación del Personal**: La fracción IX del artículo 18 obliga a los sujetos obligados a realizar capacitaciones anuales para el personal sobre las prácticas de PLD. Esto asegura que todos los empleados estén al tanto de las políticas internas y sepan cómo identificar y manejar operaciones sospechosas.
 

@@ -30,7 +30,7 @@ La LFPIORPI, con sus reformas más recientes, establece un marco robusto para co
 
 El Artículo 18, que ahora contiene once fracciones de obligaciones, enfatiza la Evaluación Basada en Riesgos (EBR) documentada (fracción VII), la implementación de un Manual de Políticas Internas PLD/FT (fracción VIII) y la capacitación anual al personal (fracción IX). Además, se requiere que los sujetos obligados implementen mecanismos automatizados de monitoreo (fracción X) y realicen auditorías PLD (fracción XI), ya sea internas o externas.
 
-Los umbrales financieros para presentar avisos de actividades vulnerables ahora se expresan en Unidades de Medida y Actualización (UMA). Por ejemplo, en el caso de las operaciones inmobiliarias, el umbral es de 8,025 UMA, lo que equivale aproximadamente a novecientos mil pesos mexicanos en 2026, considerando que la UMA es de 113.14 pesos diarios.
+Los umbrales financieros para presentar avisos de actividades vulnerables ahora se expresan en Unidades de Medida y Actualización (UMA). Por ejemplo, en el caso de las operaciones inmobiliarias, el umbral es de 8,025 UMA, lo que equivale aproximadamente a novecientos mil pesos mexicanos en 2026, considerando que la UMA es de 117.31 pesos diarios.
 
 ## Análisis Práctico
 
@@ -46,7 +46,7 @@ Los pasos a seguir para cumplir adecuadamente con la LFPIORPI son los siguientes
 
 ## Riesgos y Consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI puede resultar en sanciones severas. El Artículo 54 menciona multas que van desde 200 hasta 65,000 UMA, es decir, entre aproximadamente 22,628 y 7,354,100 pesos mexicanos. Además, el uso de recursos de procedencia ilícita puede llevar a penas de prisión de cuatro a diez años, según el Artículo 63.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI puede resultar en sanciones severas. El Artículo 54 menciona multas que van desde 200 hasta 65,000 UMA, es decir, entre aproximadamente 23,462 y 7,625,150 pesos mexicanos. Además, el uso de recursos de procedencia ilícita puede llevar a penas de prisión de cuatro a diez años, según el Artículo 63.
 
 Un caso notable documentado por la UIF en 2025 involucró a una empresa de tecnología que no pudo identificar adecuadamente a sus beneficiarios controladores, resultando en una multa de 50,000 UMA, equivalente a aproximadamente 5.6 millones de pesos.
 

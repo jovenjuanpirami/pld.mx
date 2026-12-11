@@ -22,7 +22,7 @@ En el contexto regulatorio de México, los juegos con apuestas, concursos y sort
 
 La Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, conocida como LFPIORPI, publicada el 17 de octubre de 2012 y reformada sustancialmente el 16 de julio de 2025, establece un marco regulatorio específico para mitigar estos riesgos. La fracción I del Artículo 17 de la LFPIORPI clasifica actividades como juegos con apuesta, concursos y sorteos como actividades vulnerables, imponiendo obligaciones específicas a los sujetos obligados en este ámbito.
 
-Conforme a la última reforma del Diario Oficial de la Federación (DOF) mencionada anteriormente, los umbrales ahora se expresan en Unidad de Medida y Actualización (UMA), lo que ha modificado las obligaciones cuantitativas que los sujetos obligados deben cumplir. Este cambio busca una mayor precisión y adaptación a la inflación económica, estableciendo un estándar más dinámico y actualizado en el cumplimiento de la ley.
+Conforme a la última reforma del Diario Oficial de la Federación (DOF) mencionada anteriormente, los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) ahora se expresan en Unidad de Medida y Actualización (UMA), lo que ha modificado las obligaciones cuantitativas que los sujetos obligados deben cumplir. Este cambio busca una mayor precisión y adaptación a la inflación económica, estableciendo un estándar más dinámico y actualizado en el cumplimiento de la ley.
 
 Pasemos ahora a examinar el marco legal detallado que regula estas actividades bajo la LFPIORPI.
 
@@ -32,7 +32,7 @@ La LFPIORPI, en su Artículo 17, fracción I, establece que los juegos con apues
 
 ### Umbrales y Obligaciones
 
-El umbral para reportar actividades vulnerables en este sector está definido en 645 veces el valor diario de la UMA, lo que equivale aproximadamente a 73,000 pesos mexicanos en 2026, con la UMA valorada en 113.14 pesos diarios. Cuando las transacciones superan este umbral, los sujetos obligados deben presentar un aviso a la Unidad de Inteligencia Financiera (UIF) dentro de los primeros 17 días del mes siguiente a la operación.
+El umbral para reportar actividades vulnerables en este sector está definido en 645 veces el valor diario de la UMA, lo que equivale aproximadamente a 75,665 pesos mexicanos en 2026, con la UMA valorada en 117.31 pesos diarios. Cuando las transacciones superan este umbral, los sujetos obligados deben presentar un aviso a la Unidad de Inteligencia Financiera (UIF) dentro de los primeros 17 días del mes siguiente a la operación.
 
 Además, el Artículo 18 de la LFPIORPI, que tras la reforma de 2025 incluye 11 fracciones de obligaciones, impone a los sujetos obligados la implementación de una Evaluación Basada en Riesgos (EBR) documentada (fracción VII), la creación de un Manual de Políticas Internas PLD/FT (fracción VIII), y la capacitación anual al personal (fracción IX).
 
@@ -66,7 +66,7 @@ Supongamos que una empresa organiza un sorteo con un premio de un millón de pes
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI conlleva sanciones severas. Según el Artículo 54 de la ley, las multas pueden variar desde 200 hasta 65,000 veces el valor de la UMA, que equivale a multas de entre 22,628 y 7,354,100 pesos mexicanos aproximadamente.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI conlleva sanciones severas. Según el Artículo 54 de la ley, las multas pueden variar desde 200 hasta 65,000 veces el valor de la UMA, que equivale a multas de entre 23,462 y 7,625,150 pesos mexicanos aproximadamente.
 
 ### Casos Documentados
 
@@ -96,9 +96,9 @@ Para evitar sanciones y mejorar su cumplimiento, los sujetos obligados pueden ad
 
 | Actividad Vulnerable                | Umbral en UMA | Equivalente en Pesos (2026) |
 |-------------------------------------|---------------|-----------------------------|
-| Juegos con Apuesta                  | 645 UMA       | ~73,000 MXN                |
-| Concursos                           | 645 UMA       | ~73,000 MXN                |
-| Sorteos                             | 645 UMA       | ~73,000 MXN                |
+| Juegos con Apuesta                  | 645 UMA       | ~75,665 MXN                |
+| Concursos                           | 645 UMA       | ~75,665 MXN                |
+| Sorteos                             | 645 UMA       | ~75,665 MXN                |
 
 Esta tabla resume los umbrales para las actividades vulnerables relacionadas con juegos, concursos y sorteos, subrayando la importancia de una correcta identificación y reporte.
 
@@ -112,7 +112,7 @@ Recomiendo que las empresas en este sector no solo se enfoquen en cumplir con lo
 
 **¿Cuáles son las operaciones que deben reportarse bajo la fracción I del Artículo 17?**
 
-Las operaciones que deben reportarse son aquellas que excedan el umbral de 645 UMA, aproximadamente 73,000 pesos mexicanos en 2026. Esto incluye premios, apuestas y cualquier transacción asociada a juegos, concursos y sorteos que superen este monto.
+Las operaciones que deben reportarse son aquellas que excedan el umbral de 645 UMA, aproximadamente 75,665 pesos mexicanos en 2026. Esto incluye premios, apuestas y cualquier transacción asociada a juegos, concursos y sorteos que superen este monto.
 
 **¿La Evaluación Basada en Riesgos debe incluir a todos los participantes de un concurso o sorteo?**
 

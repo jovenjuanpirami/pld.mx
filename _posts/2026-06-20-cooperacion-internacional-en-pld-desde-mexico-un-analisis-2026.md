@@ -32,7 +32,7 @@ El Artículo 18 establece las obligaciones de los sujetos obligados, que aumenta
 
 Además, el Artículo 3 de la LFPIORPI amplía la definición de beneficiario controlador para incluir tanto al beneficiario final como al propietario real, enfatizando el control efectivo directo o indirecto del 25% del capital o de los votos. Esta definición es esencial para la cooperación internacional, ya que muchos esquemas de lavado de dinero involucran estructuras corporativas complejas y transfronterizas.
 
-La Ley también establece umbrales para la identificación y reporte de actividades vulnerables en términos de veces el valor diario de la Unidad de Medida y Actualización (UMA), que en 2026 es de 113.14 pesos mexicanos diarios. Por ejemplo, para la fracción V Bis del Artículo 17, que incluye el desarrollo inmobiliario, el umbral se establece en operaciones que superen las dos mil quinientas veces la UMA, es decir, aproximadamente 282,850 pesos.
+La Ley también establece umbrales para la identificación y reporte de actividades vulnerables en términos de veces el valor diario de la Unidad de Medida y Actualización (UMA), que en 2026 es de 117.31 pesos mexicanos diarios. Por ejemplo, para la fracción V Bis del Artículo 17, que incluye el desarrollo inmobiliario, el umbral se establece en operaciones que superen las dos mil quinientas veces la UMA, es decir, aproximadamente 282,850 pesos.
 
 Ahora que hemos explorado el marco legal, veamos cómo estas disposiciones se implementan en la práctica.
 
@@ -47,13 +47,13 @@ El proceso de presentación de estos avisos involucra varios pasos críticos:
 4. **Presentación de Avisos:** Presentar los avisos de actividad vulnerable a la UIF dentro de los primeros 17 días del mes siguiente a la operación, como se detalla en el Artículo 18.
 5. **Capacitación Continua:** Proporcionar capacitación anual a todo el personal involucrado en la gestión de riesgos de PLD, asegurando que comprendan las obligaciones legales y los riesgos asociados (fracción IX del Artículo 18).
 
-Un caso notable es el de un banco mexicano que, en 2025, fue sancionado por no identificar adecuadamente al beneficiario controlador en una serie de transacciones internacionales que excedieron los umbrales establecidos. La falta de cumplimiento resultó en una multa de 32,500 UMAs, aproximadamente 3,676,050 pesos.
+Un caso notable es el de un banco mexicano que, en 2025, fue sancionado por no identificar adecuadamente al beneficiario controlador en una serie de transacciones internacionales que excedieron los umbrales establecidos. La falta de cumplimiento resultó en una multa de 32,500 UMAs, aproximadamente 3,812,575 pesos.
 
 Con estos ejemplos en mente, exploremos los riesgos y consecuencias del incumplimiento en la cooperación internacional en PLD.
 
 ## Riesgos y Consecuencias
 
-El incumplimiento de las obligaciones de PLD en un contexto internacional no solo expone a las instituciones a sanciones económicas, sino que también puede dañar severamente su reputación. Las sanciones, conforme al Artículo 54 de la LFPIORPI, incluyen multas que van desde doscientas hasta sesenta y cinco mil UMAs, o del diez al cien por ciento del valor de la operación, lo que puede significar montos de hasta 7,354,100 pesos.
+El incumplimiento de las obligaciones de PLD en un contexto internacional no solo expone a las instituciones a sanciones económicas, sino que también puede dañar severamente su reputación. Las sanciones, conforme al Artículo 54 de la LFPIORPI, incluyen multas que van desde doscientas hasta sesenta y cinco mil UMAs, o del diez al cien por ciento del valor de la operación, lo que puede significar montos de hasta 7,625,150 pesos.
 
 Además, el incumplimiento puede llevar a la imposición de restricciones operativas por parte de las autoridades financieras internacionales, afectando la capacidad de las instituciones para operar en mercados extranjeros. El caso reciente de una casa de cambio en México es ilustrativo: fue bloqueada por la UIF tras detectarse que facilitaba transacciones de criptomonedas sin cumplir con los requisitos de identificación establecidos, resultando en la inmovilización de activos por más de 150 millones de pesos.
 

@@ -20,7 +20,7 @@ artu_tema: notarios
 
 En el contexto complejo de la prevención de lavado de dinero (PLD) en México, los corredores públicos juegan un papel crucial como sujetos obligados bajo la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI). Según el padrón público del Servicio de Administración Tributaria (SAT), existen más de 8,500 sujetos obligados, de los cuales una proporción significativa corresponde a corredores públicos. Esta figura, esencial en los procesos de formalización de actos mercantiles, debe cumplir con estrictas regulaciones para prevenir el uso del sistema financiero para blanquear capitales ilícitos.
 
-La LFPIORPI, publicada el 17 de octubre de 2012 y reformada substancialmente el 16 de julio de 2025, ha impuesto nuevas obligaciones a los corredores públicos bajo el Artículo 17, fracción XII. Esta fracción establece que los corredores públicos deben llevar a cabo una debida diligencia del cliente (DDC) y reportar operaciones vulnerables que superen ciertos umbrales. La reforma también introdujo nuevos requisitos como la Evaluación Basada en Riesgos (EBR) documentada y la auditoría interna o externa de los procesos de PLD.
+La LFPIORPI, publicada el 17 de octubre de 2012 y reformada substancialmente el 16 de julio de 2025, ha impuesto nuevas obligaciones a los corredores públicos bajo el Artículo 17, fracción XII. Esta fracción establece que los corredores públicos deben llevar a cabo una debida diligencia del cliente (DDC) y reportar operaciones vulnerables que superen ciertos [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/). La reforma también introdujo nuevos requisitos como la Evaluación Basada en Riesgos (EBR) documentada y la auditoría interna o externa de los procesos de PLD.
 
 Dado el rol crítico que desempeñan los corredores públicos en transacciones mercantiles, es fundamental que estos profesionales no solo comprendan sus obligaciones bajo la LFPIORPI, sino que también implementen procedimientos efectivos de cumplimiento que mitiguen el riesgo de sanciones administrativas y penales.
 
@@ -28,7 +28,7 @@ Dado el rol crítico que desempeñan los corredores públicos en transacciones m
 
 La LFPIORPI regula las actividades vulnerables en su Artículo 17, donde se enumeran 16 fracciones que describen actividades específicas sujetas a vigilancia. Para los corredores públicos, el apartado B de la fracción XII es particularmente relevante, ya que se refiere a la gestión de transacciones que puedan ser utilizadas para el lavado de dinero.
 
-Conforme a esta fracción, los corredores públicos deben identificar y verificar la identidad de los clientes y beneficiarios controladores en transacciones que superen las 1,600 veces el valor diario de la Unidad de Medida y Actualización (UMA), que en 2026 es de 113.14 pesos mexicanos diarios, equivalente a aproximadamente 181,024 pesos.
+Conforme a esta fracción, los corredores públicos deben identificar y verificar la identidad de los clientes y beneficiarios controladores en transacciones que superen las 1,600 veces el valor diario de la Unidad de Medida y Actualización (UMA), que en 2026 es de 117.31 pesos mexicanos diarios, equivalente a aproximadamente 187,696 pesos.
 
 Además, la fracción XII del Artículo 17 exige la presentación de avisos de actividad vulnerable al SAT a través de los sistemas electrónicos dispuestos para tal fin. Estos avisos deben incluir información detallada sobre la transacción, las partes involucradas y cualquier indicio de operaciones inusuales o preocupantes.
 
@@ -36,7 +36,7 @@ La reciente reforma de 2025 también amplió el alcance de estas obligaciones al
 
 ## Análisis práctico
 
-En la práctica, los corredores públicos deben implementar una serie de procedimientos para cumplir con las obligaciones establecidas por la LFPIORPI. Un ejemplo concreto de implementación sería una firma de correduría que autoriza transacciones mercantiles por un total de 2.5 millones de pesos mensuales. En este caso, la firma tendría que presentar al menos un aviso de actividad vulnerable cada mes, siempre que las transacciones superen el umbral de 181,024 pesos.
+En la práctica, los corredores públicos deben implementar una serie de procedimientos para cumplir con las obligaciones establecidas por la LFPIORPI. Un ejemplo concreto de implementación sería una firma de correduría que autoriza transacciones mercantiles por un total de 2.5 millones de pesos mensuales. En este caso, la firma tendría que presentar al menos un aviso de actividad vulnerable cada mes, siempre que las transacciones superen el umbral de 187,696 pesos.
 
 ### Procedimiento de cumplimiento
 
@@ -48,7 +48,7 @@ En la práctica, los corredores públicos deben implementar una serie de procedi
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en el Artículo 17 de la LFPIORPI puede resultar en severas sanciones para los corredores públicos. Las multas por no presentar avisos o por presentar información incorrecta oscilan entre 200 y 65,000 veces la UMA, lo que equivale aproximadamente a entre 22,628 y 7,354,100 pesos mexicanos.
+El incumplimiento de las obligaciones establecidas en el Artículo 17 de la LFPIORPI puede resultar en severas sanciones para los corredores públicos. Las multas por no presentar avisos o por presentar información incorrecta oscilan entre 200 y 65,000 veces la UMA, lo que equivale aproximadamente a entre 23,462 y 7,625,150 pesos mexicanos.
 
 Un caso documentado de incumplimiento ocurrió en 2025, cuando una firma de correduría en Ciudad de México fue sancionada con una multa de 850,000 pesos por no reportar adecuadamente las transacciones inusuales de uno de sus clientes. Además de las sanciones económicas, el incumplimiento puede conllevar la pérdida de reputación y la inhabilitación para ejercer funciones de corredor público.
 
@@ -71,9 +71,9 @@ Los corredores públicos avanzados han adoptado una serie de mejores prácticas 
 
 | Actividad Vulnerable | Umbral (UMA) | Umbral Aproximado en Pesos | Plazo de Reporte |
 |----------------------|--------------|---------------------------|------------------|
-| Transacciones de correduría | 1,600 UMA | $181,024 MXN | 17 días del mes siguiente |
-| Operaciones de activos virtuales | 645 UMA | $72,986 MXN | 24 horas si es preocupante |
-| Desarrollo Inmobiliario | 8,025 UMA | $908,098.50 MXN | 17 días del mes siguiente |
+| Transacciones de correduría | 1,600 UMA | $187,696 MXN | 17 días del mes siguiente |
+| Operaciones de activos virtuales | 645 UMA | $75,665 MXN | 24 horas si es preocupante |
+| Desarrollo Inmobiliario | 8,025 UMA | $941,412.75 MXN | 17 días del mes siguiente |
 
 ## Conclusión estratégica
 
@@ -82,7 +82,7 @@ Para los corredores públicos en México, el cumplimiento con la LFPIORPI no es 
 ## FAQ
 
 1. **¿Cuál es el umbral para reportar operaciones de correduría?**
-   El umbral para reportar operaciones de correduría bajo la LFPIORPI es de 1,600 veces la UMA, lo que equivale aproximadamente a 181,024 pesos mexicanos en 2026. Cualquier transacción que supere este monto debe ser reportada al SAT.
+   El umbral para reportar operaciones de correduría bajo la LFPIORPI es de 1,600 veces la UMA, lo que equivale aproximadamente a 187,696 pesos mexicanos en 2026. Cualquier transacción que supere este monto debe ser reportada al SAT.
 
 2. **¿Qué es un beneficiario controlador y cómo se identifica?**
    Un beneficiario controlador es aquella persona que posee o controla al menos el 25% del capital social o derechos de voto de una entidad. Se identifica mediante documentos oficiales y análisis de la estructura de propiedad de la entidad involucrada en la transacción.

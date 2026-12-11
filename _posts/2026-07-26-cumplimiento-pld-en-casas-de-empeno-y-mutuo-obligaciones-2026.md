@@ -20,13 +20,13 @@ artu_tema: prestamos
 
 Las casas de empeño y las operaciones de mutuo desempeñan un papel crucial en el ecosistema financiero de México, sirviendo a una población que a menudo no tiene acceso a servicios bancarios tradicionales. Según el padrón público del SAT, existen más de 1,200 casas de empeño registradas como sujetos obligados bajo la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI). Estos establecimientos, junto con las operaciones de mutuo, deben cumplir estrictamente con las regulaciones de Prevención de Lavado de Dinero (PLD) para mitigar riesgos asociados al financiamiento ilícito.
 
-Desde la última reforma de la LFPIORPI publicada en el Diario Oficial de la Federación (DOF) el 16 de julio de 2025, el marco regulador para estas actividades ha experimentado cambios significativos, especialmente en lo que respecta a la fracción IV del Artículo 17. Esta fracción detalla específicamente a las casas de empeño y las operaciones de mutuo como actividades vulnerables, imponiendo nuevas obligaciones y umbrales para la presentación de avisos, que ahora se expresan en la Unidad de Medida y Actualización (UMA).
+Desde la última reforma de la LFPIORPI publicada en el Diario Oficial de la Federación (DOF) el 16 de julio de 2025, el marco regulador para estas actividades ha experimentado cambios significativos, especialmente en lo que respecta a la fracción IV del Artículo 17. Esta fracción detalla específicamente a las casas de empeño y las operaciones de mutuo como actividades vulnerables, imponiendo nuevas obligaciones y [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) para la presentación de avisos, que ahora se expresan en la Unidad de Medida y Actualización (UMA).
 
-Entender el impacto de estas modificaciones es crucial para los sujetos obligados. En 2026, la UMA se estableció en 113.14 pesos diarios, lo que redefine los umbrales monetarios aplicables. Este artículo ofrece un análisis exhaustivo del marco legal actualizado, prácticas de cumplimiento, riesgos operacionales y mejores prácticas dentro del contexto de PLD para casas de empeño y operaciones de mutuo.
+Entender el impacto de estas modificaciones es crucial para los sujetos obligados. En 2026, la UMA se estableció en 117.31 pesos diarios, lo que redefine los umbrales monetarios aplicables. Este artículo ofrece un análisis exhaustivo del marco legal actualizado, prácticas de cumplimiento, riesgos operacionales y mejores prácticas dentro del contexto de PLD para casas de empeño y operaciones de mutuo.
 
 ## Marco legal detallado
 
-La LFPIORPI, en su Artículo 17, fracción IV, identifica a las casas de empeño y las operaciones de mutuo como actividades vulnerables sujetas a obligaciones específicas de PLD. Estas actividades deben observar umbrales específicos para la presentación de avisos al SAT. Para 2026, cualquier operación de mutuo que exceda las 645 veces el valor diario de la UMA, es decir, aproximadamente 72,960 pesos mexicanos, está sujeta a reporte obligatorio.
+La LFPIORPI, en su Artículo 17, fracción IV, identifica a las casas de empeño y las operaciones de mutuo como actividades vulnerables sujetas a obligaciones específicas de PLD. Estas actividades deben observar umbrales específicos para la presentación de avisos al SAT. Para 2026, cualquier operación de mutuo que exceda las 645 veces el valor diario de la UMA, es decir, aproximadamente 75,665 pesos mexicanos, está sujeta a reporte obligatorio.
 
 La fracción IV establece que las casas de empeño deben llevar un registro detallado de cada operación, incluyendo la identificación completa del cliente, conforme a los lineamientos de la debida diligencia del cliente (DDC). Esta obligación está alineada con la fracción IX del Artículo 18, que requiere la capacitación anual del personal para asegurar el cumplimiento adecuado.
 
@@ -36,13 +36,13 @@ Otra obligación crítica es la conservación de documentos, detallada en la fra
 
 La implementación práctica de estas regulaciones implica un conjunto de pasos específicos que las casas de empeño y las operaciones de mutuo deben seguir para asegurar el cumplimiento. Primero, es esencial realizar una Evaluación Basada en Riesgos (EBR), como lo requiere la fracción VII del Artículo 18. Esta evaluación permite a los sujetos obligados clasificar el riesgo de sus clientes y transacciones, ajustando su diligencia debida en consecuencia.
 
-Un ejemplo práctico es el caso de una casa de empeño que acepta un mutuo por 80,000 pesos. Dado que supera el umbral de 72,960 pesos, la operación debe ser registrada y se debe presentar un aviso al SAT dentro de los 17 días hábiles del mes siguiente. Esta casa de empeño debe haber previamente identificado al cliente utilizando un procedimiento de DDC robusto, documentando la identificación oficial, comprobante de domicilio y, de ser necesario, verificando si el cliente es una Persona Políticamente Expuesta (PEP).
+Un ejemplo práctico es el caso de una casa de empeño que acepta un mutuo por 80,000 pesos. Dado que supera el umbral de 75,665 pesos, la operación debe ser registrada y se debe presentar un aviso al SAT dentro de los 17 días hábiles del mes siguiente. Esta casa de empeño debe haber previamente identificado al cliente utilizando un procedimiento de DDC robusto, documentando la identificación oficial, comprobante de domicilio y, de ser necesario, verificando si el cliente es una Persona Políticamente Expuesta (PEP).
 
 El uso de software de cumplimiento como Artu puede automatizar muchas de estas tareas, reduciendo el riesgo de error humano y asegurando que los avisos se presenten a tiempo. Artu permite a las casas de empeño integrar sus sistemas de identificación de clientes y monitoreo transaccional, facilitando la generación de reportes XML que cumplen con los requerimientos del SAT.
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de PLD puede resultar en severas sanciones para las casas de empeño y las operaciones de mutuo. Conforme al Artículo 54 de la LFPIORPI, las multas pueden variar de 200 a 65,000 veces el valor diario de la UMA, lo que equivale a montos desde 22,628 hasta 7,354,100 pesos. Además, el uso de recursos de procedencia ilícita puede resultar en penas de prisión de 4 a 10 años, según el Artículo 63.
+El incumplimiento de las obligaciones de PLD puede resultar en severas sanciones para las casas de empeño y las operaciones de mutuo. Conforme al Artículo 54 de la LFPIORPI, las multas pueden variar de 200 a 65,000 veces el valor diario de la UMA, lo que equivale a montos desde 23,462 hasta 7,625,150 pesos. Además, el uso de recursos de procedencia ilícita puede resultar en penas de prisión de 4 a 10 años, según el Artículo 63.
 
 Un caso documentado en 2025 involucró a una cadena de casas de empeño que recibió una multa de 3 millones de pesos por no cumplir con la obligación de presentar avisos. Este incidente subraya la importancia de un cumplimiento riguroso y la implementación de controles internos efectivos.
 
@@ -68,7 +68,7 @@ Adoptar mejores prácticas es esencial para que las casas de empeño y las opera
 
 | Umbral (en UMA) | Equivalente en pesos (2026) | Obligación |
 |----------------|-----------------------------|------------|
-| 645 UMA        | 72,960 MXN                 | Reporte de operación de mutuo |
+| 645 UMA        | 75,665 MXN                 | Reporte de operación de mutuo |
 | N/A            | N/A                        | Capacitación anual |
 | N/A            | N/A                        | Conservación de documentos por 10 años |
 
@@ -81,13 +81,13 @@ Las casas de empeño deben considerar invertir en capacitación continua, audito
 ## FAQ
 
 **¿Qué cambios recientes se han implementado en la LFPIORPI respecto a las casas de empeño?**
-La reforma de la LFPIORPI publicada el 16 de julio de 2025 introdujo cambios significativos en las obligaciones de las casas de empeño, especialmente en el Artículo 17, fracción IV. Ahora deben presentar avisos para operaciones de mutuo que superen las 645 UMA, aproximadamente 72,960 pesos en 2026, y cumplir con obligaciones adicionales como la evaluación basada en riesgos y la capacitación anual del personal.
+La reforma de la LFPIORPI publicada el 16 de julio de 2025 introdujo cambios significativos en las obligaciones de las casas de empeño, especialmente en el Artículo 17, fracción IV. Ahora deben presentar avisos para operaciones de mutuo que superen las 645 UMA, aproximadamente 75,665 pesos en 2026, y cumplir con obligaciones adicionales como la evaluación basada en riesgos y la capacitación anual del personal.
 
 **¿Cómo afecta la UMA a las obligaciones de PLD para casas de empeño?**
-La UMA, establecida en 113.14 pesos para 2026, es utilizada para calcular los umbrales monetarios para la presentación de avisos de operaciones sospechosas. Por ejemplo, las operaciones de mutuo que exceden las 645 UMA requieren un aviso al SAT. Esto asegura una actualización constante de los umbrales acorde al costo de vida en México.
+La UMA, establecida en 117.31 pesos para 2026, es utilizada para calcular los umbrales monetarios para la presentación de avisos de operaciones sospechosas. Por ejemplo, las operaciones de mutuo que exceden las 645 UMA requieren un aviso al SAT. Esto asegura una actualización constante de los umbrales acorde al costo de vida en México.
 
 **¿Cuáles son las sanciones por no cumplir con las obligaciones PLD?**
-Las sanciones pueden incluir multas que oscilan entre 22,628 y 7,354,100 pesos mexicanos, dependiendo de la gravedad del incumplimiento. Además, el uso de recursos de procedencia ilícita puede conllevar penas de prisión de 4 a 10 años. Esto subraya la importancia del cumplimiento riguroso con las regulaciones de PLD.
+Las sanciones pueden incluir multas que oscilan entre 23,462 y 7,625,150 pesos mexicanos, dependiendo de la gravedad del incumplimiento. Además, el uso de recursos de procedencia ilícita puede conllevar penas de prisión de 4 a 10 años. Esto subraya la importancia del cumplimiento riguroso con las regulaciones de PLD.
 
 **¿Qué papel juega la tecnología en el cumplimiento de PLD para casas de empeño?**
 La tecnología, como la proporcionada por Artu, es crucial para automatizar procesos de identificación de clientes, monitoreo de transacciones y generación de reportes. Esta automatización no solo mejora la eficiencia, sino que también asegura el cumplimiento normativo y reduce el riesgo de errores humanos.

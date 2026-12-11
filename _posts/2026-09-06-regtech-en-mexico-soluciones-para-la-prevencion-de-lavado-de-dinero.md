@@ -42,7 +42,7 @@ La reforma de 2025 introdujo cambios significativos en el Artículo 18, aumentan
 
 - **Auditoría PLD:** Puede ser interna o externa, asegurando la efectividad de las políticas y procedimientos implementados (Art. 18, fracción XI).
 
-Con el cambio de referencia de los umbrales de salarios mínimos a veces el valor de la Unidad de Medida y Actualización (UMA), los valores se ajustaron para el año 2026. La UMA se estableció en 113.14 pesos diarios, lo que implica que, por ejemplo, una operación considerada vulnerable a partir de 645 UMA equivaldría aproximadamente a 72,973 pesos.
+Con el cambio de referencia de los umbrales de salarios mínimos a veces el valor de la Unidad de Medida y Actualización (UMA), los valores se ajustaron para el año 2026. La UMA se estableció en 117.31 pesos diarios, lo que implica que, por ejemplo, una operación considerada vulnerable a partir de 645 UMA equivaldría aproximadamente a 75,665 pesos.
 
 La LFPIORPI también amplió la definición de Beneficiario Controlador, según la fracción III del Artículo 3, para incluir tanto al beneficiario final como al propietario real que ejerza control efectivo directo o indirecto sobre al menos el 25% del capital o derechos de voto.
 
@@ -68,7 +68,7 @@ El uso de RegTech no solo agiliza estos procesos, sino que también reduce el ri
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI puede tener serias repercusiones para los sujetos obligados. Las sanciones administrativas establecidas en el Artículo 54 de la LFPIORPI oscilan entre 200 y 65,000 veces la UMA, lo que equivale aproximadamente a multas de entre 22,628 y 7,354,100 pesos.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI puede tener serias repercusiones para los sujetos obligados. Las sanciones administrativas establecidas en el Artículo 54 de la LFPIORPI oscilan entre 200 y 65,000 veces la UMA, lo que equivale aproximadamente a multas de entre 23,462 y 7,625,150 pesos.
 
 Además de las multas, el incumplimiento puede resultar en sanciones penales. Según el Artículo 62, declarar falsamente en relación a las obligaciones de PLD puede resultar en penas de prisión de dos a ocho años. Asimismo, el uso de recursos de procedencia ilícita, como se establece en el Artículo 63, conlleva penas más severas de cuatro a diez años de prisión.
 
@@ -132,7 +132,7 @@ Sí, la reforma de 2025 al Artículo 18 de la LFPIORPI establece que las auditor
 
 4. **¿Qué sanciones podrían enfrentar las empresas por no cumplir con las obligaciones de la LFPIORPI?**
 
-Las sanciones por incumplimiento de la LFPIORPI pueden incluir multas de 200 a 65,000 UMA, que equivalen aproximadamente a entre 22,628 y 7,354,100 pesos. Además, las sanciones penales pueden implicar penas de prisión de dos a diez años, dependiendo de la gravedad de la infracción.
+Las sanciones por incumplimiento de la LFPIORPI pueden incluir multas de 200 a 65,000 UMA, que equivalen aproximadamente a entre 23,462 y 7,625,150 pesos. Además, las sanciones penales pueden implicar penas de prisión de dos a diez años, dependiendo de la gravedad de la infracción.
 
 5. **¿Es necesario actualizar la matriz de riesgo regularmente?**
 

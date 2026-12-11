@@ -31,7 +31,7 @@ La reforma de 2025 a la LFPIORPI incluyó cambios significativos en el tratamien
 - **Aviso de actividad vulnerable**: Presentar un aviso al Servicio de Administración Tributaria (SAT) cuando se realicen operaciones que excedan ciertos montos, expresados en Unidad de Medida y Actualización (UMA).
 - **Evaluación Basada en Riesgos (EBR)**: Implementar una EBR documentada para identificar y evaluar los riesgos asociados con sus operaciones, como se establece en la fracción VII del artículo 18.
 
-El umbral para las operaciones con activos virtuales se establece en 645 UMA, lo que equivale aproximadamente a 73,000 pesos mexicanos para 2026. Las plataformas deben reportar operaciones que superen esta cantidad al SAT a través de avisos en formato XML, asegurando que cada transacción sospechosa se registre y analice adecuadamente.
+El umbral para las operaciones con activos virtuales se establece en 210 UMA, lo que equivale aproximadamente a 73,000 pesos mexicanos para 2026. Las plataformas deben reportar operaciones que superen esta cantidad al SAT a través de avisos en formato XML, asegurando que cada transacción sospechosa se registre y analice adecuadamente.
 
 ## Análisis práctico
 
@@ -42,7 +42,7 @@ Implementar estas obligaciones requiere un enfoque sistemático para garantizar 
 3. **Monitoreo transaccional**: Implementar sistemas automatizados que analicen patrones de transacciones para identificar operaciones inusuales o sospechosas.
 4. **Reportes automáticos**: Configurar el software para generar automáticamente los reportes necesarios para el SAT cuando se detecten operaciones que superen el umbral establecido.
 
-Por ejemplo, si una plataforma registra 200 transacciones mensuales que superan el umbral de 645 UMA, se requerirá presentar 200 avisos al SAT, detallando cada operación y su contexto. Este proceso no solo protege a la plataforma del riesgo regulatorio, sino que también contribuye a la integridad del sistema financiero mexicano.
+Por ejemplo, si una plataforma registra 200 transacciones mensuales que superan el umbral de 210 UMA, se requerirá presentar 200 avisos al SAT, detallando cada operación y su contexto. Este proceso no solo protege a la plataforma del riesgo regulatorio, sino que también contribuye a la integridad del sistema financiero mexicano.
 
 ## Riesgos y consecuencias
 
@@ -70,7 +70,7 @@ Las plataformas de activos virtuales avanzadas están adoptando una serie de pr�
 
 | Obligación | Antes de la Reforma 2025 | Después de la Reforma 2025 |
 |------------|--------------------------|----------------------------|
-| Umbral para Aviso | 1,600 UMA | 645 UMA |
+| Umbral para Aviso | 1,600 UMA | 210 UMA |
 | Evaluación Basada en Riesgos | No requerida | Requerida |
 | Manual de Políticas Internas | Opcional | Obligatorio |
 
@@ -85,7 +85,7 @@ Pasemos ahora a las preguntas más frecuentes sobre este tema.
 ## FAQ OBLIGATORIO — 5 preguntas específicas del tema
 
 1. **¿Cómo determina una plataforma de activos virtuales las señales de alerta?**
-   Las señales de alerta se determinan a través de sistemas de monitoreo que analizan patrones de transacciones en busca de actividades inusuales, como transacciones repetitivas justo por debajo del umbral de aviso, transferencias a jurisdicciones de alto riesgo, o cambios abruptos en el comportamiento transaccional de un cliente.
+   Las señales de alerta se determinan a través de sistemas de monitoreo que analizan patrones de transacciones en busca de actividades inusuales, como transacciones repetitivas justo por debajo del [umbral de aviso](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/), transferencias a jurisdicciones de alto riesgo, o cambios abruptos en el comportamiento transaccional de un cliente.
 
 2. **¿Qué papel juega el Beneficiario Controlador en las plataformas de activos virtuales?**
    El Beneficiario Controlador, definido en la fracción III del artículo 3 de la LFPIORPI, es crucial para identificar a la persona que controla directa o indirectamente más del 25% de una entidad o sus votos. Esto es esencial para prevenir que individuos oculten su identidad al realizar operaciones con activos virtuales.

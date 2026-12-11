@@ -36,7 +36,7 @@ La LFPIORPI establece un conjunto de obligaciones que los sujetos obligados debe
 
 La elección entre una auditoría interna o externa depende de varios factores, incluyendo la complejidad de las operaciones del sujeto obligado, la amplitud de los riesgos identificados y la capacidad interna para llevar a cabo una auditoría imparcial. Según la LFPIORPI, no se especifica un umbral en UMA para determinar cuándo se debe realizar una [auditoría externa](https://artu.ai/articles/auditoria-interna-vs-externa-pld-cuando-aplica-cada-una/?utm_source=pldmx&utm_medium=referral&utm_campaign=auditoria-en-pld-interna-o-externa-cuando-y-como-aplicar) en lugar de una interna; sin embargo, se espera que las empresas con operaciones más complejas o con mayor exposición al riesgo opten por auditorías externas para una evaluación más objetiva.
 
-Los umbrales expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA) son clave para entender las obligaciones de cumplimiento. Para 2026, el valor de la UMA es de 113.14 pesos mexicanos diarios. Esto es relevante cuando se considera el tamaño de las operaciones que requieren evaluación, ya que las operaciones que superan ciertos umbrales pueden indicar un aumento en el riesgo y, por tanto, en la necesidad de auditorías más rigurosas.
+Los umbrales expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA) son clave para entender las obligaciones de cumplimiento. Para 2026, el valor de la UMA es de 117.31 pesos mexicanos diarios. Esto es relevante cuando se considera el tamaño de las operaciones que requieren evaluación, ya que las operaciones que superan ciertos umbrales pueden indicar un aumento en el riesgo y, por tanto, en la necesidad de auditorías más rigurosas.
 
 Además, el Artículo 3, Fracción XII Bis, de la LFPIORPI, enfatiza el papel del Representante Encargado de Cumplimiento, quien es responsable de coordinar las auditorías internas y asegurarse de que los resultados se utilicen para mejorar los controles y la mitigación de riesgos.
 
@@ -64,7 +64,7 @@ Estos pasos son esenciales para asegurar que las auditorías cumplan con su prop
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de auditoría en PLD puede resultar en sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas por no realizar auditorías adecuadas van de 200 a 65,000 veces el valor de la UMA, lo que equivale a entre 22,628 y 7,354,100 pesos mexicanos aproximadamente.
+El incumplimiento de las obligaciones de auditoría en PLD puede resultar en sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas por no realizar auditorías adecuadas van de 200 a 65,000 veces el valor de la UMA, lo que equivale a entre 23,462 y 7,625,150 pesos mexicanos aproximadamente.
 
 Un caso documentado de incumplimiento ocurrió en 2025, cuando una casa de cambio fue sancionada con una multa de 2 millones de pesos por no haber llevado a cabo auditorías internas adecuadas, lo que resultó en la falta de identificación de operaciones preocupantes que involucraban transferencias internacionales de alto valor.
 

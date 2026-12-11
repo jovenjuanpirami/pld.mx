@@ -85,7 +85,7 @@ Para maximizar la efectividad de los procesos de verificación de identidad y as
 |---------------------------|---------------|--------------------------|
 | Juegos de apuestas        | 805 UMA       | 90,000 MXN               |
 | Desarrollo inmobiliario   | 1,605 UMA     | 180,000 MXN              |
-| Servicios de blindaje     | 1,000 UMA     | 113,140 MXN              |
+| Servicios de blindaje     | 1,000 UMA     | 117,310 MXN              |
 
 Esta tabla muestra los umbrales para diferentes actividades vulnerables según la LFPIORPI en 2026, ilustrando el alcance financiero de las obligaciones de reporte.
 

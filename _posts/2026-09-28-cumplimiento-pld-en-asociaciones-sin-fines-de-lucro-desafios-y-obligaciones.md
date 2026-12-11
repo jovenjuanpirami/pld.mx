@@ -26,7 +26,7 @@ La reforma de 2025 introdujo nuevas obligaciones para los sujetos obligados, hac
 
 ## Marco legal detallado
 
-La Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI) establece en su Artículo 17, fracción XI, que las asociaciones sin fines de lucro son sujetos obligados cuando reciben donativos que superan cierto umbral. Según la última reforma, este umbral se expresa en veces el valor diario de la Unidad de Medida y Actualización (UMA). En 2026, el valor de la UMA es de 113.14 pesos mexicanos diarios, por lo que, por ejemplo, un donativo que exceda las 1,500 veces la UMA (aproximadamente 169,710 pesos) debe ser reportado.
+La Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI) establece en su Artículo 17, fracción XI, que las asociaciones sin fines de lucro son sujetos obligados cuando reciben donativos que superan cierto umbral. Según la última reforma, este umbral se expresa en veces el valor diario de la Unidad de Medida y Actualización (UMA). En 2026, el valor de la UMA es de 117.31 pesos mexicanos diarios, por lo que, por ejemplo, un donativo que exceda las 1,500 veces la UMA (aproximadamente 175,965 pesos) debe ser reportado.
 
 El Artículo 18, que detalla las obligaciones de los sujetos obligados, ahora incluye 11 fracciones, entre las que destacan:
 
@@ -39,7 +39,7 @@ Estas obligaciones requieren que las asociaciones sin fines de lucro adopten un 
 
 ## Análisis práctico
 
-En la práctica, las asociaciones sin fines de lucro deben seguir un proceso meticuloso para cumplir con las obligaciones de PLD. Supongamos que una organización recibe un donativo de 200,000 pesos, que equivale a aproximadamente 1,767 veces la UMA. Esta operación supera el umbral establecido, por lo que la asociación debe presentar un aviso de actividad vulnerable al SAT dentro de los primeros 17 días del mes siguiente.
+En la práctica, las asociaciones sin fines de lucro deben seguir un proceso meticuloso para cumplir con las obligaciones de PLD. Supongamos que una organización recibe un donativo de 207,287 pesos, que equivale a aproximadamente 1,767 veces la UMA. Esta operación supera el umbral establecido, por lo que la asociación debe presentar un aviso de actividad vulnerable al SAT dentro de los primeros 17 días del mes siguiente.
 
 Para implementar efectivamente las obligaciones de PLD, las asociaciones deben:
 
@@ -55,7 +55,7 @@ Para implementar efectivamente las obligaciones de PLD, las asociaciones deben:
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de PLD puede acarrear sanciones significativas para las asociaciones sin fines de lucro. Según el Artículo 54 de la LFPIORPI, las multas pueden variar entre 200 y 65,000 veces la UMA, lo que equivale a entre 22,628 y 7,354,100 pesos mexicanos, o entre el 10% y el 100% del valor de la operación en cuestión.
+El incumplimiento de las obligaciones de PLD puede acarrear sanciones significativas para las asociaciones sin fines de lucro. Según el Artículo 54 de la LFPIORPI, las multas pueden variar entre 200 y 65,000 veces la UMA, lo que equivale a entre 23,462 y 7,625,150 pesos mexicanos, o entre el 10% y el 100% del valor de la operación en cuestión.
 
 Un caso documentado es el de una ONG que fue multada con casi 5 millones de pesos por no reportar un donativo internacional que excedía el umbral establecido. Además de las sanciones económicas, el incumplimiento puede resultar en la pérdida de confianza de donantes y colaboradores, dañando la reputación de la organización y su capacidad para operar eficazmente.
 
@@ -87,11 +87,11 @@ Para mitigar riesgos y asegurar el cumplimiento, las asociaciones sin fines de l
 
 | Actividad | Umbral en UMA | Valor Aproximado en MXN |
 |-----------|---------------|------------------------|
-| Recepción de donativos | 1,500 UMA | ~$169,710 MXN |
-| Transferencias internacionales | 2,000 UMA | ~$226,280 MXN |
-| Operaciones con criptomonedas | 800 UMA | ~$90,512 MXN |
+| Recepción de donativos | 1,500 UMA | ~$175,965 MXN |
+| Transferencias internacionales | 2,000 UMA | ~$234,620 MXN |
+| Operaciones con criptomonedas | 800 UMA | ~$93,848 MXN |
 
-Estos umbrales indican el punto a partir del cual las asociaciones sin fines de lucro deben presentar avisos al SAT, reflejando la importancia de una gestión eficaz de los donativos recibidos.
+Estos [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) indican el punto a partir del cual las asociaciones sin fines de lucro deben presentar avisos al SAT, reflejando la importancia de una gestión eficaz de los donativos recibidos.
 
 ## Conclusión estratégica
 
@@ -100,10 +100,10 @@ Para las asociaciones sin fines de lucro en México, el cumplimiento de las obli
 ## FAQ
 
 1. **¿Las asociaciones sin fines de lucro deben reportar todos los donativos?**
-   Las asociaciones sin fines de lucro deben reportar los donativos que superen el umbral de 1,500 veces la UMA, que en 2026 equivale a aproximadamente 169,710 pesos mexicanos. Estas operaciones se consideran actividades vulnerables bajo la LFPIORPI y requieren la presentación de un aviso al SAT.
+   Las asociaciones sin fines de lucro deben reportar los donativos que superen el umbral de 1,500 veces la UMA, que en 2026 equivale a aproximadamente 175,965 pesos mexicanos. Estas operaciones se consideran actividades vulnerables bajo la LFPIORPI y requieren la presentación de un aviso al SAT.
 
 2. **¿Qué sucede si no se reporta un donativo que excede el umbral?**
-   No reportar un donativo que excede el umbral puede resultar en sanciones significativas, que van desde multas de 22,628 hasta 7,354,100 pesos mexicanos, según el Artículo 54 de la LFPIORPI. Además, puede haber consecuencias reputacionales y operativas para la organización.
+   No reportar un donativo que excede el umbral puede resultar en sanciones significativas, que van desde multas de 23,462 hasta 7,625,150 pesos mexicanos, según el Artículo 54 de la LFPIORPI. Además, puede haber consecuencias reputacionales y operativas para la organización.
 
 3. **¿Cómo puede una asociación sin fines de lucro implementar la EBR?**
    La implementación de una Evaluación Basada en Riesgos (EBR) requiere un análisis detallado de las actividades y donativos de la asociación para identificar posibles riesgos de lavado de dinero. Esto incluye clasificar los donativos por su origen, valor y frecuencia, y aplicar controles más estrictos a las transacciones de alto riesgo.

@@ -26,7 +26,7 @@ El impacto de la reforma es amplio, afectando a más de 8,500 sujetos obligados 
 ## Marco legal detallado  
 La reforma de 2025 a la LFPIORPI introduce cambios significativos en varios artículos y fracciones que rigen las obligaciones de los sujetos obligados. El Artículo 17, por ejemplo, mantiene sus 16 fracciones de actividades vulnerables, pero ahora incluye en la Fracción V Bis el desarrollo inmobiliario, específicamente la recepción de recursos para la construcción. Esto implica que las empresas involucradas en proyectos de desarrollo inmobiliario deben cumplir con nuevas obligaciones de reporte cuando reciben fondos que superan ciertos umbrales.  
   
-En términos de umbrales, estos se han actualizado para expresarse en veces el valor diario de la UMA, lo cual es crucial para la adaptación de los sujetos obligados. La UMA para 2026 es de 113.14 pesos mexicanos diarios. Por ejemplo, cualquier transacción que exceda las 3,210 veces la UMA, es decir, aproximadamente 363,000 pesos, en el caso de actividades de juegos con apuestas, debe ser reportada como actividad vulnerable.  
+En términos de umbrales, estos se han actualizado para expresarse en veces el valor diario de la UMA, lo cual es crucial para la adaptación de los sujetos obligados. La UMA para 2026 es de 117.31 pesos mexicanos diarios. Por ejemplo, cualquier transacción que exceda las 3,210 veces la UMA, es decir, aproximadamente 376,565 pesos, en el caso de actividades de juegos con apuestas, debe ser reportada como actividad vulnerable.  
   
 El Artículo 18, que detalla las obligaciones de los sujetos obligados, se ha expandido de 6 a 11 fracciones. Las nuevas obligaciones incluyen:  
   
@@ -39,7 +39,7 @@ El Artículo 18, que detalla las obligaciones de los sujetos obligados, se ha ex
 Estos cambios reflejan un enfoque más riguroso en la prevención del lavado de dinero, obligando a los sujetos obligados a adoptar medidas proactivas en lugar de reactivas.  
   
 ## Análisis práctico  
-Implementar estos cambios en la práctica puede presentar desafíos significativos para los sujetos obligados, especialmente aquellos que operan en sectores con un alto volumen de transacciones diarias. Consideremos el caso de una inmobiliaria que maneja múltiples proyectos al mismo tiempo. Supongamos que esta inmobiliaria vende un promedio de 12 unidades mensuales, cada una por un valor de 2.8 millones de pesos. En este escenario, la empresa estaría obligada a presentar avisos de actividad vulnerable por cada transacción que supere el umbral de las 8,025 veces la UMA, equivalente a aproximadamente 908,098.50 pesos. Esto implica un esfuerzo considerable en términos de recursos administrativos y tecnológicos para asegurar el cumplimiento oportuno.  
+Implementar estos cambios en la práctica puede presentar desafíos significativos para los sujetos obligados, especialmente aquellos que operan en sectores con un alto volumen de transacciones diarias. Consideremos el caso de una inmobiliaria que maneja múltiples proyectos al mismo tiempo. Supongamos que esta inmobiliaria vende un promedio de 12 unidades mensuales, cada una por un valor de 2.8 millones de pesos. En este escenario, la empresa estaría obligada a presentar avisos de actividad vulnerable por cada transacción que supere el umbral de las 8,025 veces la UMA, equivalente a aproximadamente 941,412.75 pesos. Esto implica un esfuerzo considerable en términos de recursos administrativos y tecnológicos para asegurar el cumplimiento oportuno.  
   
 El proceso para cumplir con estas obligaciones involucra varios pasos críticos:  
   
@@ -53,7 +53,7 @@ El proceso para cumplir con estas obligaciones involucra varios pasos críticos:
 El uso de tecnologías avanzadas, como sistemas de inteligencia artificial para el monitoreo automatizado, puede significativamente aumentar la eficiencia y reducir los errores humanos en estos procesos.  
   
 ## Riesgos y consecuencias  
-El incumplimiento de las nuevas disposiciones de la LFPIORPI acarrea sanciones severas, tanto en términos económicos como legales. El Artículo 54 establece multas que van desde las 200 hasta las 65,000 veces la UMA, lo que equivale a sanciones entre 22,628 y 7,354,100 pesos mexicanos. Estas multas pueden aplicarse por no presentar los avisos de operaciones preocupantes en el plazo de 24 horas establecido por el Artículo 18, fracción VI, párrafo segundo.  
+El incumplimiento de las nuevas disposiciones de la LFPIORPI acarrea sanciones severas, tanto en términos económicos como legales. El Artículo 54 establece multas que van desde las 200 hasta las 65,000 veces la UMA, lo que equivale a sanciones entre 23,462 y 7,625,150 pesos mexicanos. Estas multas pueden aplicarse por no presentar los avisos de operaciones preocupantes en el plazo de 24 horas establecido por el Artículo 18, fracción VI, párrafo segundo.  
   
 Un caso reciente reportado por El Financiero en abril de 2026 destaca a una empresa de corretaje que enfrentó una multa de más de 5 millones de pesos por no actualizar su Evaluación Basada en Riesgos conforme a las nuevas disposiciones. Este ejemplo subraya la importancia crítica de mantener la documentación al día y asegurar que todos los aspectos del cumplimiento estén alineados con la normativa vigente.  
   
@@ -104,7 +104,7 @@ La reforma 2025 a la LFPIORPI representa un cambio significativo en el marco reg
    La definición ampliada en el Artículo 3, fracción III, incluye ahora tanto al beneficiario final como al propietario real, requiriendo que las empresas identifiquen a las personas con control efectivo directo o indirecto del 25% o más del capital o derechos de voto. Esto puede requerir ajustes en los procedimientos de debida diligencia del cliente (DDC).  
   
 3. **¿Qué sanciones enfrentan las empresas por no cumplir con la capacitación anual del personal?**  
-   No cumplir con la capacitación anual, como exige el Artículo 18, fracción IX, puede resultar en sanciones que van desde las 200 hasta las 65,000 UMAs, dependiendo de la gravedad y recurrencia del incumplimiento. Las multas pueden alcanzar hasta los 7,354,100 pesos mexicanos.  
+   No cumplir con la capacitación anual, como exige el Artículo 18, fracción IX, puede resultar en sanciones que van desde las 200 hasta las 65,000 UMAs, dependiendo de la gravedad y recurrencia del incumplimiento. Las multas pueden alcanzar hasta los 7,625,150 pesos mexicanos.  
   
 4. **¿Los nuevos umbrales en UMA afectan todas las actividades vulnerables?**  
    Sí, la reforma establece que los umbrales para todas las actividades vulnerables ahora deben calcularse en veces la UMA, lo que representa un cambio importante en comparación con el uso anterior de salarios mínimos. Esto afecta el cálculo de cuándo se deben reportar ciertas transacciones.  

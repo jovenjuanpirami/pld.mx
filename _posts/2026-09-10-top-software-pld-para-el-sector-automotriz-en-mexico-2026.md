@@ -41,7 +41,7 @@ Antes de comparar plataformas conviene tener claro el trabajo que el sistema deb
 
 - Expediente del comprador en el momento de la venta, sin recapturar datos.
 - Control de pagos en efectivo frente a los límites del artículo 32.
-- Acumulación de pagos por cliente para detectar cuándo se alcanza el umbral de aviso.
+- Acumulación de pagos por cliente para detectar cuándo se alcanza el [umbral de aviso](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/).
 - Avisos mensuales e informes en ceros en el formato del SPPLD.
 
 {% include ranking.html giro="automotriz" %}

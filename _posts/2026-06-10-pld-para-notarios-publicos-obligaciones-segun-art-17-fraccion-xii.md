@@ -26,7 +26,7 @@ El registro de sujetos obligados ante el Servicio de Administración Tributaria 
 
 ## Marco legal detallado
 
-El Artículo 17 de la LFPIORPI, en su fracción XII, establece que los notarios públicos tienen la obligación de reportar cualquier operación que supere los umbrales establecidos en veces el valor de la Unidad de Medida y Actualización (UMA). Para el año 2026, el valor diario de la UMA es de $113.14 MXN. Por ejemplo, una compraventa de inmuebles cuya operación supere las 8,025 veces la UMA, equivalente aproximadamente a 908,098.50 pesos, debe ser reportada por el notario al SAT como una operación vulnerable.
+El Artículo 17 de la LFPIORPI, en su fracción XII, establece que los notarios públicos tienen la obligación de reportar cualquier operación que supere los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) establecidos en veces el valor de la Unidad de Medida y Actualización (UMA). Para el año 2026, el valor diario de la UMA es de $117.31 MXN. Por ejemplo, una compraventa de inmuebles cuya operación supere las 8,025 veces la UMA, equivalente aproximadamente a 941,412.75 pesos, debe ser reportada por el notario al SAT como una operación vulnerable.
 
 La fracción XII del Artículo 17 especifica que los notarios deben presentar un aviso cuando autoricen actos jurídicos relacionados con la constitución o transmisión de derechos sobre inmuebles, siempre que el monto de la operación sea igual o superior al umbral mencionado. Este aviso debe ser presentado dentro de los primeros 17 días hábiles del mes siguiente al que se realizó la operación, conforme al Artículo 18 fracción VI de la LFPIORPI.
 
@@ -50,7 +50,7 @@ El procedimiento que el notario debe seguir es el siguiente:
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas por la LFPIORPI puede tener consecuencias severas para los notarios públicos. De acuerdo con el Artículo 54, las sanciones pueden incluir multas que van desde 200 hasta 65,000 veces la UMA, lo que se traduce en sanciones entre 22,628 y 7,354,100 pesos para 2026, o un porcentaje del valor de la operación, variando entre el 10% y el 100%.
+El incumplimiento de las obligaciones establecidas por la LFPIORPI puede tener consecuencias severas para los notarios públicos. De acuerdo con el Artículo 54, las sanciones pueden incluir multas que van desde 200 hasta 65,000 veces la UMA, lo que se traduce en sanciones entre 23,462 y 7,625,150 pesos para 2026, o un porcentaje del valor de la operación, variando entre el 10% y el 100%.
 
 Un caso documentado es el de un notario en la Ciudad de México que fue sancionado con una multa de 3 millones de pesos por no reportar adecuadamente varias operaciones de compraventa de inmuebles que excedían los umbrales establecidos. Este tipo de sanciones no solo impactan financieramente a la notaría, sino que también afectan su reputación y pueden llevar a la suspensión de su licencia para operar.
 
@@ -95,7 +95,7 @@ Los notarios deben considerar estas obligaciones no solo como un mandato legal, 
 Los notarios deben reportar operaciones que superen los umbrales establecidos en la LFPIORPI, realizar una Evaluación Basada en Riesgos, mantener un Manual de Políticas Internas, capacitar anualmente a su personal, implementar mecanismos automatizados de monitoreo y realizar auditorías de PLD.
 
 **2. ¿Qué sucede si un notario no reporta una operación vulnerable?**
-El incumplimiento puede resultar en multas de hasta 65,000 UMA, equivalentes a 7,354,100 pesos, o procesos legales que pueden llevar a penas de prisión de 4 a 10 años.
+El incumplimiento puede resultar en multas de hasta 65,000 UMA, equivalentes a 7,625,150 pesos, o procesos legales que pueden llevar a penas de prisión de 4 a 10 años.
 
 **3. ¿Cómo afecta la reforma de 2025 a las obligaciones de los notarios?**
 La reforma introduce nuevas obligaciones como la EBR documentada, el manual de políticas internas y la implementación de mecanismos automatizados. Esto requiere un ajuste significativo en los procesos internos de las notarías.

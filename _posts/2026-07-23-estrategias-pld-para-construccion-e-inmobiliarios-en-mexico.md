@@ -82,7 +82,7 @@ Las empresas del sector de construcción e inmobiliario que implementan práctic
 | Desarrollo Inmobiliario     | 8,025         | 908,098.50               | Aviso de actividad vulnerable, DDC, EBR    |
 | Construcción de Inmuebles   | 8,025         | 908,098.50               | Manual PLD, capacitación anual, auditoría  |
 
-Los umbrales y obligaciones detalladas en esta tabla subrayan la importancia de un control riguroso y la implementación de procesos internos efectivos para asegurar el cumplimiento de la LFPIORPI.
+Los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) y obligaciones detalladas en esta tabla subrayan la importancia de un control riguroso y la implementación de procesos internos efectivos para asegurar el cumplimiento de la LFPIORPI.
 
 ## Conclusión estratégica
 

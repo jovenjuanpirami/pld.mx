@@ -34,7 +34,7 @@ El enfoque en el beneficiario controlador, detallado en la Fracción III del Art
 
 La inclusión de actividades relacionadas con el desarrollo inmobiliario en la nueva Fracción V Bis del Artículo 17 también merece atención. Este cambio obliga a las empresas del sector a presentar avisos de actividad vulnerable cuando reciban recursos para la construcción, una medida que busca cerrar brechas en las transacciones inmobiliarias que tradicionalmente han estado vulnerables al lavado de dinero.
 
-En cuanto a los umbrales, ahora expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), se ha establecido que operaciones que superen ciertas veces la UMA deben ser reportadas. Por ejemplo, para el 2026, con un valor de la UMA en 113.14 pesos, una operación que exceda las 8,025 veces la UMA, aproximadamente novecientos mil pesos, requiere un aviso de operación vulnerable. 
+En cuanto a los umbrales, ahora expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), se ha establecido que operaciones que superen ciertas veces la UMA deben ser reportadas. Por ejemplo, para el 2026, con un valor de la UMA en 117.31 pesos, una operación que exceda las 8,025 veces la UMA, aproximadamente novecientos mil pesos, requiere un aviso de operación vulnerable. 
 
 Una vez entendido esto, vale la pena preguntarse cómo se está implementando este marco legal en la práctica.
 
@@ -96,10 +96,10 @@ Pasemos ahora a una tabla que resume los umbrales de reporte para las actividade
 
 | Actividad Vulnerable                           | Umbral (UMA) | Umbral Aproximado en Pesos |
 |-----------------------------------------------|--------------|----------------------------|
-| Juegos, sorteos y apuestas                    | 2,000 UMA    | 226,280 pesos              |
-| Tarjetas de crédito, servicios prepagados     | 1,000 UMA    | 113,140 pesos              |
-| Desarrollo inmobiliario                       | 8,025 UMA    | 908,098 pesos              |
-| Activos virtuales                             | 1,500 UMA    | 169,710 pesos              |
+| Juegos, sorteos y apuestas                    | 2,000 UMA    | 234,620 pesos              |
+| Tarjetas de crédito, servicios prepagados     | 1,000 UMA    | 117,310 pesos              |
+| Desarrollo inmobiliario                       | 8,025 UMA    | 941,413 pesos              |
+| Activos virtuales                             | 1,500 UMA    | 175,965 pesos              |
 
 Estos umbrales son cruciales para los sujetos obligados, ya que determinan cuándo deben presentarse avisos de actividad vulnerable a las autoridades. 
 

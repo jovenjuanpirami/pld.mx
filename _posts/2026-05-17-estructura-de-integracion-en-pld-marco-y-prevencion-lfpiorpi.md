@@ -28,15 +28,15 @@ La reforma de 2025 a la LFPIORPI introdujo nuevas obligaciones y definiciones qu
 
 La LFPIORPI, desde su publicación en 2012 y con la reforma de julio de 2025, establece un marco legal robusto para combatir el lavado de dinero. El Artículo 17 enumera las actividades vulnerables en 16 fracciones, donde la correcta identificación y reporte de estas actividades es crucial para evitar la formación de estructuras de integración.
 
-Uno de los cambios más significativos en las reformas recientes es el uso de la Unidad de Medida y Actualización (UMA) como referencia para umbrales, en lugar del salario mínimo. En 2026, la UMA está fijada en $113.14 MXN diarios. Por ejemplo, la Fracción V Bis del Artículo 17 incluye el desarrollo inmobiliario como actividad vulnerable, un sector clave donde la estructura de integración puede proliferar si no se controla adecuadamente.
+Uno de los cambios más significativos en las reformas recientes es el uso de la Unidad de Medida y Actualización (UMA) como referencia para umbrales, en lugar del salario mínimo. En 2026, la UMA está fijada en $117.31 MXN diarios. Por ejemplo, la Fracción V Bis del Artículo 17 incluye el desarrollo inmobiliario como actividad vulnerable, un sector clave donde la estructura de integración puede proliferar si no se controla adecuadamente.
 
 Las obligaciones ampliadas en el Artículo 18, que ahora incluye 11 fracciones, requieren que los sujetos obligados implementen una Evaluación Basada en Riesgos (EBR) documentada, un Manual de Políticas Internas PLD/FT, y [mecanismos automatizados](https://artu.ai/articles/acuerdo-115-2026-reglas-caracter-general-lfpiorpi/?utm_source=pldmx&utm_medium=referral&utm_campaign=estructura-de-integracion-en-pld-marco-y-prevencion-lfpiorpi) de monitoreo. Estas obligaciones buscan asegurar que las entidades puedan identificar patrones de comportamiento anómalos que podrían indicar el uso de estructuras de integración para el lavado de dinero.
 
-Los umbrales de reporte para actividades vulnerables, tales como el manejo de activos virtuales, se establecen en función de la UMA. Por ejemplo, para operaciones en efectivo que superen las 645 UMA (aproximadamente $72,988 MXN), los sujetos obligados deben presentar un aviso a la Unidad de Inteligencia Financiera (UIF) dentro de los 24 horas, conforme al Artículo 18, fracción VI, párrafo segundo.
+Los umbrales de reporte para actividades vulnerables, tales como el manejo de activos virtuales, se establecen en función de la UMA. Por ejemplo, para operaciones en efectivo que superen las 645 UMA (aproximadamente $75,665 MXN), los sujetos obligados deben presentar un aviso a la Unidad de Inteligencia Financiera (UIF) dentro de los 24 horas, conforme al Artículo 18, fracción VI, párrafo segundo.
 
 ## Análisis práctico
 
-En la práctica, implementar controles contra la estructura de integración requiere una estrategia detallada y proactiva. Supongamos que una empresa de bienes raíces, dedicada a la venta de unidades habitacionales, realiza transacciones que superan el umbral de 8,025 UMA, lo cual equivale a aproximadamente $908,000 MXN. Esta empresa debe no solo reportar estas transacciones, sino también investigar cualquier indicio de estructura de integración.
+En la práctica, implementar controles contra la estructura de integración requiere una estrategia detallada y proactiva. Supongamos que una empresa de bienes raíces, dedicada a la venta de unidades habitacionales, realiza transacciones que superan el umbral de 8,025 UMA, lo cual equivale a aproximadamente $941,413 MXN. Esta empresa debe no solo reportar estas transacciones, sino también investigar cualquier indicio de estructura de integración.
 
 Proporcionar un paso a paso para el cumplimiento implica los siguientes procedimientos:
 
@@ -52,9 +52,9 @@ Proporcionar un paso a paso para el cumplimiento implica los siguientes procedim
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI puede resultar en severas sanciones. Según el Artículo 54, las multas para quienes no cumplan con las disposiciones pueden variar entre 200 a 65,000 UMA, lo que equivale a $22,628 hasta $7,354,100 MXN. Además, el uso de recursos de procedencia ilícita se penaliza con penas de prisión de cuatro a diez años, como establece el Artículo 63.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI puede resultar en severas sanciones. Según el Artículo 54, las multas para quienes no cumplan con las disposiciones pueden variar entre 200 a 65,000 UMA, lo que equivale a $23,462 hasta $7,625,150 MXN. Además, el uso de recursos de procedencia ilícita se penaliza con penas de prisión de cuatro a diez años, como establece el Artículo 63.
 
-Un caso emblemático es el de una institución financiera multada con 30,000 UMA (aproximadamente $3,393,000 MXN) por no reportar operaciones sospechosas que facilitaban la estructura de integración. Este ejemplo subraya la importancia de contar con un sistema robusto de cumplimiento PLD.
+Un caso emblemático es el de una institución financiera multada con 30,000 UMA (aproximadamente $3,519,300 MXN) por no reportar operaciones sospechosas que facilitaban la estructura de integración. Este ejemplo subraya la importancia de contar con un sistema robusto de cumplimiento PLD.
 
 Las implicaciones operativas del incumplimiento también incluyen daño reputacional, pérdida de confianza de los clientes e incluso la revocación de licencias para operar. En un mercado donde la confianza es crucial, los sujetos obligados no pueden permitirse fallas en su sistema de prevención de lavado de dinero.
 
@@ -86,8 +86,8 @@ Para mitigar los riesgos asociados con la estructura de integración, los sujeto
 
 | Actividad Vulnerable | Umbral en UMA | Equivalente en Pesos MXN (2026) |
 |----------------------|--------------|---------------------------------|
-| Operaciones en efectivo con activos virtuales | 645 UMA | $72,988 MXN |
-| Desarrollo inmobiliario | 8,025 UMA | $908,000 MXN |
+| Operaciones en efectivo con activos virtuales | 645 UMA | $75,665 MXN |
+| Desarrollo inmobiliario | 8,025 UMA | $941,413 MXN |
 | Juegos y sorteos | 1,605 UMA | $181,746 MXN |
 
 Los umbrales presentados en esta tabla destacan la importancia de conocer los límites específicos que determinan cuándo una operación debe ser reportada como actividad vulnerable.

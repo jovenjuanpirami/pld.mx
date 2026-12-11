@@ -24,7 +24,7 @@ La Ley Federal para la Prevención e Identificación de Operaciones con Recursos
 Con la última reforma, las obligaciones de los sujetos obligados han aumentado de seis a once fracciones en el Artículo 18, estableciendo requisitos más estrictos de cumplimiento que incluyen, entre otros, la Evaluación Basada en Riesgos (EBR) documentada, la implementación de un Manual de Políticas Internas PLD/FT, y auditorías de cumplimiento internas o externas. Para las empresas del sector construcción, cumplir con estas obligaciones es esencial no solo para evitar sanciones, sino también para salvaguardar su reputación y mantener la confianza de inversores y clientes.  
 
 ## Marco legal detallado  
-La LFPIORPI establece un marco claro para identificar y mitigar las actividades de lavado de dinero en el sector de la construcción y desarrollo inmobiliario. El Artículo 17, fracción V Bis, especifica que las actividades relacionadas con el desarrollo inmobiliario, en particular la recepción de recursos para la construcción, son consideradas actividades vulnerables. Estos sujetos obligados deben presentar avisos al Servicio de Administración Tributaria (SAT) cuando las transacciones superan ciertos umbrales establecidos en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, el valor de la UMA es de 113.14 pesos diarios. Relacionado: [Software de PLD para inmobiliarias](https://artu.ai/pld-inmobiliarias/?utm_source=pldmx&utm_medium=referral&utm_campaign=cumplimiento-pld-en-construccion-obligaciones-y-estrategias).
+La LFPIORPI establece un marco claro para identificar y mitigar las actividades de lavado de dinero en el sector de la construcción y desarrollo inmobiliario. El Artículo 17, fracción V Bis, especifica que las actividades relacionadas con el desarrollo inmobiliario, en particular la recepción de recursos para la construcción, son consideradas actividades vulnerables. Estos sujetos obligados deben presentar avisos al Servicio de Administración Tributaria (SAT) cuando las transacciones superan ciertos [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) establecidos en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, el valor de la UMA es de 117.31 pesos diarios. Relacionado: [Software de PLD para inmobiliarias](https://artu.ai/pld-inmobiliarias/?utm_source=pldmx&utm_medium=referral&utm_campaign=cumplimiento-pld-en-construccion-obligaciones-y-estrategias).
 
 Las obligaciones del Artículo 18 de la LFPIORPI se han ampliado significativamente con la última reforma. Ahora, los sujetos obligados deben cumplir con once fracciones, incluyendo:  
 
@@ -34,7 +34,7 @@ Las obligaciones del Artículo 18 de la LFPIORPI se han ampliado significativame
 - **Mecanismos automatizados de monitoreo**: Estos sistemas deben ser capaces de detectar y generar alertas sobre operaciones inusuales o preocupantes.  
 - **Auditoría PLD (interna o externa)**: Las auditorías deben evaluar el cumplimiento de las obligaciones PLD y la eficacia de los controles internos.  
 
-Los umbrales de reporte son críticos para el cumplimiento. Por ejemplo, si una empresa de construcción recibe pagos superiores a 8,025 veces la UMA (aproximadamente 908,098.50 pesos) para un proyecto, debe presentar un aviso al SAT.  
+Los umbrales de reporte son críticos para el cumplimiento. Por ejemplo, si una empresa de construcción recibe pagos superiores a 8,025 veces la UMA (aproximadamente 941,412.75 pesos) para un proyecto, debe presentar un aviso al SAT.  
 
 ## Análisis práctico  
 Implementar las obligaciones de la LFPIORPI en el sector de la construcción y desarrollo inmobiliario puede parecer complejo, pero es esencial para el cumplimiento normativo y la mitigación de riesgos. A continuación, se detalla un proceso paso a paso sobre cómo las empresas de este sector pueden cumplir con las regulaciones.  
@@ -54,7 +54,7 @@ Un ejemplo práctico sería una desarrolladora inmobiliaria que vende 12 unidade
 6. **Auditorías y revisiones**: Las revisiones periódicas del cumplimiento PLD deben ser parte integral de la estrategia de la empresa. Estas auditorías pueden ser internas, realizadas por un equipo designado dentro de la empresa, o externas, llevadas a cabo por consultores especializados en cumplimiento.  
 
 ## Riesgos y consecuencias  
-El incumplimiento de las obligaciones establecidas en la LFPIORPI puede tener consecuencias significativas para las empresas del sector de la construcción. Las sanciones, como se especifica en el Artículo 54, pueden incluir multas que van desde 200 hasta 65,000 veces la UMA, lo que equivale a aproximadamente 22,628 a 7,354,100 pesos. Además, las empresas podrían enfrentar sanciones de hasta el 100% del valor de la operación no reportada.  
+El incumplimiento de las obligaciones establecidas en la LFPIORPI puede tener consecuencias significativas para las empresas del sector de la construcción. Las sanciones, como se especifica en el Artículo 54, pueden incluir multas que van desde 200 hasta 65,000 veces la UMA, lo que equivale a aproximadamente 23,462 a 7,625,150 pesos. Además, las empresas podrían enfrentar sanciones de hasta el 100% del valor de la operación no reportada.  
 
 Un caso documentado por la Unidad de Inteligencia Financiera (UIF) involucra a una empresa constructora que no reportó adecuadamente transacciones sospechosas, resultando en una multa de 50,000 UMA y una investigación extensa que afectó gravemente su reputación y sus relaciones comerciales.  
 
@@ -83,9 +83,9 @@ Para mitigar los riesgos de lavado de dinero y asegurar el cumplimiento normativ
 
 | Actividad Vulnerable                | Umbral en UMA | Aproximado en Pesos (2026) |  
 |-------------------------------------|---------------|----------------------------|  
-| Recepción de recursos para construcción | 8,025         | 908,098.50 MXN             |  
-| Venta de inmuebles                  | 8,025         | 908,098.50 MXN             |  
-| Operaciones con activos virtuales   | 8,025         | 908,098.50 MXN             |  
+| Recepción de recursos para construcción | 8,025         | 941,412.75 MXN             |  
+| Venta de inmuebles                  | 8,025         | 941,412.75 MXN             |  
+| Operaciones con activos virtuales   | 8,025         | 941,412.75 MXN             |  
 
 Estos umbrales son críticos para determinar cuándo se deben presentar avisos al SAT, y su correcta aplicación es fundamental para el cumplimiento.  
 

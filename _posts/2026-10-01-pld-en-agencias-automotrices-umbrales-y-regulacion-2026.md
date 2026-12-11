@@ -20,7 +20,7 @@ artu_tema: automotriz
 
 El sector automotriz en México es un pilar económico de gran relevancia, representando alrededor del 3.8% del Producto Interno Bruto nacional. En 2025, se vendieron más de un millón de vehículos en el país, según la Asociación Mexicana de Distribuidores de Automotores (AMDA). Este volumen de ventas posiciona a las agencias automotrices como actores clave en la prevención del lavado de dinero, debido al alto valor de las transacciones involucradas. En este contexto, la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, conocida como LFPIORPI, desempeña un papel crucial.
 
-Tras la reforma publicada en el Diario Oficial de la Federación el 16 de julio de 2025, se establecieron nuevos umbrales para las actividades vulnerables, expresados en Unidades de Medida y Actualización (UMA). Específicamente para las agencias automotrices, los umbrales se fijaron en 3,210 UMA y 6,420 UMA, equivalentes a aproximadamente 363,000 y 726,000 pesos mexicanos, respectivamente, utilizando el valor diario de la UMA de 113.14 pesos en 2026.
+Tras la reforma publicada en el Diario Oficial de la Federación el 16 de julio de 2025, se establecieron nuevos [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) para las actividades vulnerables, expresados en Unidades de Medida y Actualización (UMA). Específicamente para las agencias automotrices, los umbrales se fijaron en 3,210 UMA y 6,420 UMA, equivalentes a aproximadamente 376,565 y 753,130 pesos mexicanos, respectivamente, utilizando el valor diario de la UMA de 117.31 pesos en 2026.
 
 Este cambio regula de manera más estricta las operaciones susceptibles de ser utilizadas para el lavado de dinero, obligando a las agencias automotrices a fortalecer sus mecanismos de cumplimiento. La actualización de estos umbrales forma parte de un esfuerzo más amplio por parte de las autoridades mexicanas para alinear la normativa nacional con las recomendaciones internacionales del Grupo de Acción Financiera (GAFI).
 
@@ -28,11 +28,11 @@ Este cambio regula de manera más estricta las operaciones susceptibles de ser u
 
 La LFPIORPI, publicada originalmente el 17 de octubre de 2012 y reformada sustancialmente el 16 de julio de 2025, establece un marco regulatorio claro para las actividades vulnerables, incluyendo las realizadas por agencias automotrices. Según el Artículo 17, fracción VIII, las operaciones de compra-[venta de vehículos](https://artu.ai/articles/guia-sistema-automatizado-pld-vehiculos-aereos-maritimos-terrestres/?utm_source=pldmx&utm_medium=referral&utm_campaign=pld-en-agencias-automotrices-umbrales-y-regulacion-2026) son consideradas actividades vulnerables cuando superan ciertos umbrales.
 
-Conforme al Artículo 17, las agencias automotrices deben presentar un [aviso de actividad vulnerable](https://artu.ai/avisos-sppld/?utm_source=pldmx&utm_medium=referral&utm_campaign=pld-en-agencias-automotrices-umbrales-y-regulacion-2026) cuando realicen transacciones que superen los 3,210 UMA, es decir, aproximadamente 363,000 pesos mexicanos. Este aviso debe ser presentado al SAT dentro de los primeros 17 días del mes siguiente a la operación.
+Conforme al Artículo 17, las agencias automotrices deben presentar un [aviso de actividad vulnerable](https://artu.ai/avisos-sppld/?utm_source=pldmx&utm_medium=referral&utm_campaign=pld-en-agencias-automotrices-umbrales-y-regulacion-2026) cuando realicen transacciones que superen los 3,210 UMA, es decir, aproximadamente 376,565 pesos mexicanos. Este aviso debe ser presentado al SAT dentro de los primeros 17 días del mes siguiente a la operación.
 
 Adicionalmente, el Artículo 18 detalla las obligaciones que deben cumplir las agencias, incluyendo la debida diligencia del cliente (DDC) y la identificación del beneficiario controlador. La identificación del beneficiario controlador resulta especialmente relevante tras la reforma de 2025, que amplió su definición en la fracción III del Artículo 3, considerando a cualquier persona con control efectivo directo o indirecto del 25% del capital o derechos de voto.
 
-El marco legal también establece umbrales de 6,420 UMA (726,000 pesos mexicanos) para operaciones que requieren medidas adicionales de identificación y verificación, como ocurre con las personas políticamente expuestas (PEP), definidas en la fracción IX Bis del Artículo 3.
+El marco legal también establece umbrales de 6,420 UMA (753,130 pesos mexicanos) para operaciones que requieren medidas adicionales de identificación y verificación, como ocurre con las personas políticamente expuestas (PEP), definidas en la fracción IX Bis del Artículo 3.
 
 ## Análisis práctico
 
@@ -50,7 +50,7 @@ Implementar las disposiciones de la LFPIORPI en el día a día de una agencia au
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones bajo la LFPIORPI puede acarrear severas sanciones para las agencias automotrices. Según el Artículo 54, las multas pueden oscilar entre 200 y 65,000 UMA, lo que se traduce en aproximadamente entre 22,628 y 7,354,100 pesos mexicanos. Estas sanciones pueden aplicarse tanto por no presentar avisos de actividad vulnerable como por no implementar las medidas de debida diligencia del cliente adecuadamente.
+El incumplimiento de las obligaciones bajo la LFPIORPI puede acarrear severas sanciones para las agencias automotrices. Según el Artículo 54, las multas pueden oscilar entre 200 y 65,000 UMA, lo que se traduce en aproximadamente entre 23,462 y 7,625,150 pesos mexicanos. Estas sanciones pueden aplicarse tanto por no presentar avisos de actividad vulnerable como por no implementar las medidas de debida diligencia del cliente adecuadamente.
 
 Históricamente, la Unidad de Inteligencia Financiera (UIF), bajo la dirección de Omar Reyes Colmenares desde 2024, ha intensificado los operativos para detectar y sancionar el lavado de dinero en el sector automotriz. En 2025, un caso notorio involucró a una agencia que no presentó avisos correspondientes a transacciones por más de 10 millones de pesos, resultando en una multa significativa y la suspensión temporal de sus operaciones.
 
@@ -80,8 +80,8 @@ Las agencias automotrices más avanzadas en cumplimiento PLD están implementand
 
 | Umbral (UMA) | Equivalente en MXN (aprox.) | Obligación                                    |
 |--------------|------------------------------|-----------------------------------------------|
-| 3,210        | 363,000                      | Presentación de aviso al SAT                  |
-| 6,420        | 726,000                      | Medidas adicionales para PEPs y Beneficiarios |
+| 3,210        | 376,565                      | Presentación de aviso al SAT                  |
+| 6,420        | 753,130                      | Medidas adicionales para PEPs y Beneficiarios |
 
 La tabla anterior resume los umbrales clave para las agencias automotrices y las obligaciones que conllevan. Estos umbrales son críticos para determinar las acciones de cumplimiento necesarias.
 

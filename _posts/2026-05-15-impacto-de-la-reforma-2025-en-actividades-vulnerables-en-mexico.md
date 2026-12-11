@@ -30,7 +30,7 @@ La reforma de 2025 a la LFPIORPI introduce cambios significativos en varios art�
 
 El Artículo 18, que detalla las obligaciones de los sujetos obligados, ha sido ampliado considerablemente, pasando de 6 a 11 fracciones. Entre las nuevas obligaciones, la Fracción VII introduce la Evaluación Basada en Riesgos (EBR) documentada, un requerimiento crítico para que las entidades puedan identificar y gestionar adecuadamente sus riesgos de lavado de dinero. La Fracción VIII exige la existencia de un Manual de Políticas Internas PLD/FT, mientras que la Fracción IX requiere capacitación anual al personal, asegurando que todos los miembros de la organización estén actualizados con los procedimientos más recientes.
 
-Los umbrales para las actividades vulnerables también se han ajustado y ahora se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 113.14 pesos mexicanos. Por ejemplo, para las actividades relacionadas con la compra-venta de bienes inmuebles, el umbral se establece en 8,025 veces la UMA, lo que equivale aproximadamente a 908,098.50 pesos. Estos umbrales definen las transacciones que deben ser reportadas a las autoridades competentes, como el SAT y la Unidad de Inteligencia Financiera (UIF).
+Los umbrales para las actividades vulnerables también se han ajustado y ahora se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 117.31 pesos mexicanos. Por ejemplo, para las actividades relacionadas con la compra-venta de bienes inmuebles, el umbral se establece en 8,025 veces la UMA, lo que equivale aproximadamente a 941,412.75 pesos. Estos umbrales definen las transacciones que deben ser reportadas a las autoridades competentes, como el SAT y la Unidad de Inteligencia Financiera (UIF).
 
 A continuación, exploraremos cómo estas disposiciones legales se implementan en la práctica dentro de los sectores afectados y qué procedimientos deben seguir los sujetos obligados para cumplir con sus obligaciones.
 
@@ -46,7 +46,7 @@ Pasemos ahora a discutir los riesgos y las consecuencias del incumplimiento con 
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones bajo la reforma 2025 puede resultar en severas sanciones para los sujetos obligados. Según el Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 veces la UMA, lo que equivale a sanciones que van desde 22,628 hasta 7,354,100 pesos. Además, el Artículo 62 establece penas de prisión de 2 a 8 años para aquellos que declaren falsamente en los reportes obligatorios, y el Artículo 63 prescribe penas de 4 a 10 años para quienes utilicen recursos provenientes de actividades ilícitas.
+El incumplimiento de las obligaciones bajo la reforma 2025 puede resultar en severas sanciones para los sujetos obligados. Según el Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 veces la UMA, lo que equivale a sanciones que van desde 23,462 hasta 7,625,150 pesos. Además, el Artículo 62 establece penas de prisión de 2 a 8 años para aquellos que declaren falsamente en los reportes obligatorios, y el Artículo 63 prescribe penas de 4 a 10 años para quienes utilicen recursos provenientes de actividades ilícitas.
 
 Un ejemplo reciente de las consecuencias del incumplimiento es el caso de una empresa de bienes raíces que fue sancionada con una multa de 5 millones de pesos por no reportar adecuadamente las operaciones de compra-venta de propiedades que superaban el umbral establecido. Este caso resalta la importancia de contar con sistemas adecuados de monitoreo y reporte para evitar sanciones que puedan comprometer la viabilidad financiera de la empresa.
 
@@ -99,7 +99,7 @@ Recomendamos a las empresas revisar y actualizar sus procedimientos internos de 
    Según la Fracción X del Artículo 18, los sujetos obligados deben implementar mecanismos automatizados de monitoreo para detectar operaciones sospechosas. Esto implica el uso de software avanzado que puede analizar grandes volúmenes de transacciones en tiempo real, facilitando la detección temprana de irregularidades y la generación de reportes precisos.
 
 4. **¿Cuáles son las sanciones por incumplimiento de las nuevas obligaciones?**
-   Las sanciones por incumplimiento pueden incluir multas de 200 a 65,000 UMAs, equivalentes a entre 22,628 y 7,354,100 pesos, y penas de prisión de 2 a 10 años dependiendo de la gravedad de la infracción, según los Artículos 54, 62 y 63 de la LFPIORPI.
+   Las sanciones por incumplimiento pueden incluir multas de 200 a 65,000 UMAs, equivalentes a entre 23,462 y 7,625,150 pesos, y penas de prisión de 2 a 10 años dependiendo de la gravedad de la infracción, según los Artículos 54, 62 y 63 de la LFPIORPI.
 
 5. **¿Cómo puede Artu facilitar el cumplimiento de la LFPIORPI?**
    Artu ofrece un sistema de compliance 360 que cubre todas las obligaciones del Artículo 18 de la LFPIORPI. Con módulos para KYC, monitoreo transaccional, y generación de reportes XML, Artu permite a los sujetos obligados automatizar sus procesos de cumplimiento, mejorando la eficiencia y reduciendo el riesgo de sanciones.

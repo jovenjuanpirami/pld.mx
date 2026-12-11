@@ -29,9 +29,9 @@ Pasemos ahora a desglosar en detalle el marco legal aplicable a los [notarios p�
 
 ## Marco legal detallado
 
-El Artículo 17 de la LFPIORPI establece un listado exhaustivo de actividades vulnerables, y la fracción XII se refiere específicamente a las operaciones realizadas por notarios públicos. De acuerdo con la ley, los notarios están obligados a identificar y reportar operaciones que excedan ciertos umbrales, expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, el valor de la UMA es de 113.14 pesos mexicanos diarios.
+El Artículo 17 de la LFPIORPI establece un listado exhaustivo de actividades vulnerables, y la fracción XII se refiere específicamente a las operaciones realizadas por notarios públicos. De acuerdo con la ley, los notarios están obligados a identificar y reportar operaciones que excedan ciertos [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/), expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, el valor de la UMA es de 117.31 pesos mexicanos diarios.
 
-En términos específicos, las operaciones que involucren montos superiores a 8,025 UMA —equivalentes a aproximadamente 908,098.50 pesos mexicanos— deben ser reportadas a las autoridades competentes. Este umbral es crucial para la presentación de los avisos de actividades vulnerables, y cualquier transacción que lo supere debe ser debidamente documentada y reportada dentro de los plazos establecidos por la ley.
+En términos específicos, las operaciones que involucren montos superiores a 8,025 UMA —equivalentes a aproximadamente 941,412.75 pesos mexicanos— deben ser reportadas a las autoridades competentes. Este umbral es crucial para la presentación de los avisos de actividades vulnerables, y cualquier transacción que lo supere debe ser debidamente documentada y reportada dentro de los plazos establecidos por la ley.
 
 Adicionalmente, el Artículo 18 de la LFPIORPI, reformado en 2025, añade nuevas obligaciones para los sujetos obligados, incluyendo a los notarios. Estas incluyen la implementación de una Evaluación Basada en Riesgos (EBR) documentada, la elaboración de un Manual de Políticas Internas de PLD/FT, y la capacitación anual del personal, entre otras. La fracción VII del mismo artículo, por ejemplo, especifica que la EBR debe considerar todos los factores de riesgo relevantes, asegurando que las políticas de cumplimiento sean adecuadas y efectivas.
 
@@ -57,7 +57,7 @@ La implementación eficiente de estos procedimientos permite a los notarios cump
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas por la LFPIORPI puede resultar en sanciones severas para los notarios públicos. Según el Artículo 54 de la ley, las multas pueden oscilar entre 200 y 65,000 UMA, lo que equivale a montos entre 22,628 y 7,354,100 pesos mexicanos aproximadamente. Además, el uso de recursos de procedencia ilícita, conforme al Artículo 63, puede conllevar penas de prisión de 4 a 10 años.
+El incumplimiento de las obligaciones establecidas por la LFPIORPI puede resultar en sanciones severas para los notarios públicos. Según el Artículo 54 de la ley, las multas pueden oscilar entre 200 y 65,000 UMA, lo que equivale a montos entre 23,462 y 7,625,150 pesos mexicanos aproximadamente. Además, el uso de recursos de procedencia ilícita, conforme al Artículo 63, puede conllevar penas de prisión de 4 a 10 años.
 
 En 2025, la Unidad de Inteligencia Financiera (UIF) reportó varios casos donde notarios fueron sancionados por no presentar los avisos de actividades vulnerables en el plazo estipulado, resultando en multas significativas y la suspensión temporal de sus prácticas. Estos casos resaltan la necesidad de que los notarios no solo conozcan sus obligaciones, sino que implementen controles efectivos para asegurar el cumplimiento.
 
@@ -89,8 +89,8 @@ Estas prácticas no solo aseguran el cumplimiento con las regulaciones, sino que
 
 | Actividad Vulnerable | Umbral en UMA | Umbral en Pesos Mexicanos |
 |----------------------|--------------|--------------------------|
-| Compra-venta de inmuebles | 8,025 UMA | $908,098.50 MXN aproximadamente |
-| Operaciones con monedas virtuales | 1,605 UMA | $181,619.70 MXN aproximadamente |
+| Compra-venta de inmuebles | 8,025 UMA | $941,412.75 MXN aproximadamente |
+| Operaciones con monedas virtuales | 1,605 UMA | $188,282.55 MXN aproximadamente |
 
 Esta tabla ilustra los umbrales críticos que los notarios deben considerar al evaluar las operaciones que supervisan. El cumplimiento preciso y oportuno es esencial para evitar sanciones.
 

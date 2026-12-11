@@ -1,98 +1,91 @@
 ---
 layout: post
-title: "GAFI y México: Evaluaciones Mutuas y Cumplimiento 2026"
-description: "Análisis detallado del estado de cumplimiento de México con el GAFI en 2026, incluyendo la implementación de la LFPIORPI."
+title: "GAFI y México 2026: la evaluación mutua y qué sigue"
+description: "El GAFI adoptó en octubre de 2026 la evaluación mutua de México y publicará el informe el 17 de diciembre. Cronología, resultados de 2018 y qué cambia."
 date: 2026-10-02
+last_modified_at: 2026-12-11
 categories:
   - cumplimiento
 tags:
   - GAFI
+  - GAFILAT
+  - evaluación mutua
   - México
-  - cumplimiento
-  - LFPIORPI
-  - evaluaciones mutuas
+  - UIF
 image: /assets/images/posts/2026-10-02-gafi-y-mexico-evaluaciones-mutuas-y-cumplimiento-2026.svg
 author: Equipo PLD.mx
 artu_tema: lfpiorpi
+refresh: false
 ---
 
-## Introducción analítica
+El Grupo de Acción Financiera Internacional (GAFI) discutió y adoptó la **evaluación mutua de México** en la Plenaria que terminó el 30 de octubre de 2026, y el informe, con las calificaciones de cumplimiento técnico y de efectividad, se publicará el **17 de diciembre de 2026**. Es la primera evaluación completa del país desde la de 2017-2018 y la hicieron en conjunto el GAFI y el GAFILAT.
 
-La relación entre México y el Grupo de Acción Financiera Internacional (GAFI) es clave para entender el marco de prevención de lavado de dinero en el país. En 2026, México se encuentra bajo un escrutinio internacional más riguroso tras la última ronda de evaluaciones mutuas del GAFI, cuyas visitas in situ comenzaron en marzo y cuyos resultados se publicaron en octubre del mismo año. Según datos del GAFI, 2025 vio un incremento del 55.8% en el uso de criptomonedas para actividades ilícitas en México, lo que refleja un desafío significativo en la adaptación de las medidas de prevención. La Unidad de Inteligencia Financiera (UIF) ha jugado un papel protagónico en estas evaluaciones, reportando la inmovilización de aproximadamente cinco mil millones de pesos mexicanos (MDP) desde 2024, un esfuerzo que ha sido crucial para mejorar la percepción del cumplimiento en México.
+<div class="recuadro" markdown="1">
 
-El contexto regulatorio ha experimentado cambios sustanciales. La Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI) fue reformada el 16 de julio de 2025, introduciendo nuevas obligaciones para los sujetos obligados. Estos cambios buscan alinear las prácticas nacionales con las recomendaciones del GAFI, en un esfuerzo por mejorar la detección y prevención del lavado de dinero y el financiamiento del terrorismo.
+**Actualización del 11 de diciembre de 2026.** Las calificaciones aún no son públicas. Actualizaremos esta página cuando el GAFI publique el informe.
 
-## Marco legal detallado
+</div>
 
-La LFPIORPI, desde su reforma en 2025, presenta un marco legal robusto que busca mitigar los riesgos asociados con el lavado de dinero y el financiamiento del terrorismo. El artículo 17 de la ley enumera dieciséis fracciones de [actividades vulnerables](https://artu.ai/software-pld-para-actividades-vulnerables/?utm_source=pldmx&utm_medium=referral&utm_campaign=gafi-y-mexico-evaluaciones-mutuas-y-cumplimiento-2026), mientras que el artículo 18, tras la reforma, ahora contiene once fracciones de obligaciones para los sujetos obligados. Este artículo detalla obligaciones como la Evaluación Basada en Riesgos (EBR), documentada en la fracción VII, y la implementación de un Manual de Políticas Internas PLD/FT, según la fracción VIII. Los umbrales para la presentación de avisos se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que en 2026 es de 113.14 pesos mexicanos. Por ejemplo, para las actividades de desarrollo inmobiliario, la recepción de recursos para la construcción que exceda de 8,025 veces la UMA, aproximadamente novecientos mil pesos, debe ser reportada.
+## Cronología de la evaluación
 
-Además, el artículo 18 también introduce mecanismos automatizados de monitoreo y auditorías PLD, que pueden ser internas o externas. Estas obligaciones buscan fortalecer el control interno y la vigilancia constante sobre las operaciones de los sujetos obligados, reforzando así la capacidad de identificar y reportar actividades sospechosas de manera oportuna.
+| Fecha | Qué pasó | Fuente |
+|---|---|---|
+| 11 al 13 de marzo de 2025 | La UIF, el GAFI y el GAFILAT impartieron en el Banco de México un curso de preevaluación | [UIF](https://www.gob.mx/uif/prensa/realiza-uif-gafi-y-gafilat-curso-pre-evaluacion-de-mexico-ante-el-gafi) |
+| Marzo de 2026 | Visita del equipo evaluador a México, con autoridades y sector privado | [UIF, 20-oct-2026](https://www.gob.mx/uif/prensa/la-secretaria-de-hacienda-a-traves-de-la-uif-informa-sobre-el-avance-de-la-evaluacion-mutua-de-mexico-ante-el-gafi) |
+| 26 al 30 de octubre de 2026 | Reuniones de trabajo y Plenaria del GAFI, donde se discutió y adoptó el informe | [UIF, 20-oct-2026](https://www.gob.mx/uif/prensa/la-secretaria-de-hacienda-a-traves-de-la-uif-informa-sobre-el-avance-de-la-evaluacion-mutua-de-mexico-ante-el-gafi) |
+| 17 de diciembre de 2026 | Publicación del informe con las calificaciones | [UIF](https://www.gob.mx/uif/prensa/mexico-concluyo-la-evaluacion-mutua-del-gafi-y-reafirma-su-compromiso-contra-el-lavado-de-dinero) |
 
-## Análisis práctico
+Según la UIF, la evaluación revisa «el marco normativo, las capacidades institucionales, los resultados alcanzados por las autoridades competentes y el desempeño de los participantes del sector financiero y no financiero». El sector no financiero incluye a quienes realizan actividades vulnerables.
 
-La implementación de estas normativas en la práctica representa un desafío tanto técnico como operativo para los sujetos obligados. Consideremos el caso de una inmobiliaria que mensualmente vende 12 unidades con un valor total de 2.8 millones de pesos mexicanos. Dicha empresa debe presentar un aviso de actividad vulnerable por cada operación que supere el umbral establecido en la LFPIORPI, lo que implica la elaboración de al menos doce avisos mensuales. Este procedimiento no solo requiere un sistema de monitoreo eficaz, sino también una adecuada capacitación del personal para garantizar el cumplimiento oportuno de estas obligaciones.
+## Qué califica el GAFI
 
-El proceso paso a paso para cumplir con la LFPIORPI incluye las siguientes fases:
+Cada evaluación mutua tiene dos partes:
 
-1. **Identificación y Verificación del Cliente:** La inmobiliaria debe llevar a cabo una debida diligencia del cliente (DDC) para identificar el beneficiario controlador, conforme a lo dispuesto en el artículo 3, fracción III de la LFPIORPI.
+- **Cumplimiento técnico:** si las leyes y normas del país siguen las 40 Recomendaciones del GAFI. Cada una se califica como cumplida, mayormente cumplida, parcialmente cumplida o no cumplida.
+- **Efectividad:** si el sistema funciona en la práctica, medido en 11 resultados inmediatos. Cada uno se califica como alto, sustancial, moderado o bajo.
 
-2. **Monitoreo de Transacciones:** Utilizar mecanismos automatizados para rastrear operaciones que puedan ser consideradas sospechosas o que excedan los umbrales establecidos. Esto se alinea con la fracción X del artículo 18.
+## Cómo le fue a México en la evaluación anterior
 
-3. **Reporte de Avisos:** Una vez que una operación califica como actividad vulnerable, se debe presentar un aviso de actividad vulnerable de acuerdo con los plazos estipulados, generalmente dentro de los 17 días naturales del mes siguiente al que se realizó la operación.
+El informe anterior se adoptó en la Plenaria de noviembre de 2017 y se publicó en enero de 2018, después de una visita in situ en febrero y marzo de 2017. En efectividad, México no obtuvo ningún resultado «alto»:
 
-4. **Capacitación Continua:** El personal debe recibir capacitación anual conforme a la fracción IX del artículo 18, para mantenerse actualizado con las mejores prácticas y los cambios normativos.
+| Calificación | Resultados inmediatos |
+|---|---|
+| Sustancial | 1 (riesgo y coordinación), 2 (cooperación internacional), 10 (financiamiento al terrorismo: medidas preventivas y sanciones financieras) y 11 (sanciones financieras por proliferación) |
+| Moderado | 3 (supervisión), 5 (personas morales y estructuras jurídicas), 6 (inteligencia financiera) y 9 (investigación y procesamiento del financiamiento al terrorismo) |
+| Bajo | 4 (medidas preventivas), 7 (investigación y procesamiento del lavado de dinero) y 8 (decomiso) |
 
-5. **Auditorías Internas:** Realizar auditorías internas al menos una vez al año para evaluar la efectividad del sistema de control interno, tal como se exige en la fracción XI del artículo 18.
+México quedó en seguimiento intensificado. En junio de 2021 pidió recalificar 7 de las 16 recomendaciones que tenía como parcialmente cumplidas y mejoró en 6, según la UIF; en 2022 la UIF informó la mejora de otras dos.
 
-## Riesgos y consecuencias
+## Qué significa para quien realiza actividades vulnerables
 
-El incumplimiento de las obligaciones impuestas por la LFPIORPI puede acarrear graves consecuencias. Las multas oscilan entre doscientas y sesenta y cinco mil veces la UMA, lo que equivale a multas que van desde aproximadamente veintidós mil seiscientos veintiocho hasta siete millones trescientos cincuenta y cuatro mil cien pesos mexicanos. Además, la ley prevé penas de prisión de dos a ocho años por declaraciones falsas (artículo 62) y de cuatro a diez años por el uso de recursos de procedencia ilícita (artículo 63).
+El informe no crea obligaciones por sí mismo: describe qué tan bien funciona el sistema y deja «acciones recomendadas» que el país debe atender. Lo que sí cambió en 2025 y 2026 ya está vigente:
 
-Entre los casos documentados recientes, destaca el de una entidad financiera que fue sancionada con una multa de tres millones de pesos por no haber implementado adecuadamente los mecanismos de debida diligencia y por no haber reportado operaciones sospechosas que superaban los umbrales establecidos. Este caso ilustra no solo las sanciones económicas directas, sino también el daño reputacional y las implicaciones operativas que conlleva el incumplimiento.
+- La reforma a la LFPIORPI del 16 de julio de 2025, que añadió obligaciones como la evaluación basada en riesgo, el manual, la capacitación anual, los mecanismos automatizados y la auditoría (artículo 18, fracciones VII a XI).
+- Las Reglas de Carácter General reformadas por el Acuerdo 115/2026, en vigor desde el 30 de noviembre de 2026, que la Secretaría de Hacienda presentó «en apego al marco jurídico vigente y a los estándares internacionales del Grupo de Acción Financiera Internacional (GAFI)». Sus fechas están en el [calendario del Acuerdo 115/2026](/calendario-acuerdo-115-2026/).
 
-## Mejores prácticas
+En 2018, la calificación más baja recayó en las medidas preventivas (resultado inmediato 4), que abarcan la identificación de clientes y los avisos de los sujetos obligados. Si el nuevo informe vuelve a señalar debilidades ahí, es razonable esperar más supervisión sobre esas obligaciones. Revisa que tu [manual de políticas internas](/cumplimiento/2026/08/08/manual-de-politicas-internas-pld-contenido-obligatorio-en-2026/) y tu evaluación de riesgo estén al día.
 
-Los sujetos obligados más avanzados en el cumplimiento de la LFPIORPI han adoptado diversas mejores prácticas para mitigar riesgos y garantizar el cumplimiento normativo. Estas prácticas incluyen:
+Si quieres repasar qué te exige hoy la ley, la [guía de la LFPIORPI](https://artu.ai/lfpiorpi/?utm_source=pldmx&utm_medium=referral&utm_campaign=gafi-y-mexico-evaluaciones-mutuas-y-cumplimiento-2026) resume las obligaciones por actividad.
 
-- **Integración de la Evaluación Basada en Riesgos (EBR):** Incorporar una matriz de riesgo robusta que se actualice regularmente para reflejar cambios en las operaciones y el entorno regulatorio.
+## Preguntas frecuentes
 
-- **Automatización de Procesos:** Implementación de soluciones tecnológicas avanzadas para el monitoreo continuo de transacciones y el procesamiento de avisos de actividad vulnerable.
+**¿Cuándo se publican los resultados de México?**
+El 17 de diciembre de 2026, según la UIF.
 
-- **Capacitación Especializada:** Ofrecer programas de capacitación específicos para cada área de la empresa, asegurando que todo el personal esté consciente de sus responsabilidades y del impacto de la LFPIORPI en sus funciones diarias.
+**¿Quién evaluó a México?**
+El GAFI y el GAFILAT, de forma conjunta. La visita del equipo evaluador fue en marzo de 2026.
 
-- **Revisión y Actualización de Políticas Internas:** Mantener un Manual de Políticas Internas PLD/FT que se revise al menos anualmente para asegurar que esté alineado con las normativas vigentes y las recomendaciones del GAFI.
+**¿Cuál fue el resultado de 2018?**
+Ningún resultado de efectividad «alto»: cuatro sustanciales, cuatro moderados y tres bajos, entre ellos las medidas preventivas, la investigación del lavado de dinero y el decomiso.
 
-- **Colaboración con Autoridades:** Establecer canales de comunicación efectivos con la UIF y otras autoridades relevantes para facilitar el reporte y seguimiento de operaciones sospechosas.
+**¿El informe cambia mis obligaciones?**
+No directamente. Las obligaciones salen de la LFPIORPI, su Reglamento y las Reglas de Carácter General; el informe puede motivar cambios posteriores.
 
-## Comparativa de Obligaciones Antes y Después de la Reforma 2025
+## Fuentes
 
-| Obligación                       | Antes de 2025 | Después de 2025                              |
-|---------------------------------|---------------|---------------------------------------------|
-| Evaluación Basada en Riesgos    | No requerida  | Requerida (Fracción VII, Art. 18)            |
-| Manual de Políticas Internas    | Básico        | Detallado (Fracción VIII, Art. 18)           |
-| Capacitación Anual              | No obligatoria| Obligatoria (Fracción IX, Art. 18)           |
-| Mecanismos Automatizados        | No especificado| Obligatorios (Fracción X, Art. 18)          |
-| Auditoría PLD                   | Opcional      | Obligatoria (Fracción XI, Art. 18)           |
-
-## Conclusión estratégica
-
-De cara al futuro, los sujetos obligados en México deben priorizar la implementación de un enfoque basado en riesgos para cumplir con las demandas del GAFI y la LFPIORPI. La integración de soluciones tecnológicas que faciliten el monitoreo continuo y la automatización de procesos será crucial para mantenerse al día con las obligaciones regulatorias. Además, la formación continua del personal y la revisión regular del manual de políticas internas serán fundamentales para fortalecer el cumplimiento y mitigar riesgos potenciales.
-
-Los actores del sector deben aprovechar las mejores prácticas y colaborar estrechamente con las autoridades reguladoras para garantizar que las estrategias de cumplimiento evolucionen junto con el cambiante panorama regulatorio. Solamente a través de un enfoque proactivo y adaptativo podrán las empresas mantener su integridad y contribuir eficazmente a la prevención del lavado de dinero en México.
-
-## FAQ
-
-1. **¿Cómo afecta la [reforma de la LFPIORPI](https://artu.ai/lfpiorpi/?utm_source=pldmx&utm_medium=referral&utm_campaign=gafi-y-mexico-evaluaciones-mutuas-y-cumplimiento-2026) de 2025 a las obligaciones de mi empresa?**
-   La reforma de 2025 amplía significativamente las obligaciones de los sujetos obligados, introduciendo requisitos como la Evaluación Basada en Riesgos documentada, la implementación de un Manual de Políticas Internas detallado, y la capacitación anual del personal. También se requiere el uso de mecanismos automatizados para el monitoreo y la auditoría regular de los procesos PLD.
-
-2. **¿Qué sucede si mi empresa no cumple con las nuevas obligaciones de la LFPIORPI?**
-   El incumplimiento puede resultar en sanciones severas, incluyendo multas que van desde veintidós mil seiscientos veintiocho hasta siete millones trescientos cincuenta y cuatro mil cien pesos mexicanos, además de penas de prisión por declarar falsamente o usar recursos ilícitos. También hay un riesgo de daño reputacional significativo.
-
-3. **¿Debo actualizar mi matriz de riesgo cada vez que mi empresa incorpora un nuevo producto o servicio?**
-   Sí, es una buena práctica actualizar la matriz de riesgo cada vez que se introducen nuevos productos o servicios, ya que esto puede cambiar el perfil de riesgo de la empresa. La Evaluación Basada en Riesgos debe ser un documento vivo que se ajuste a las circunstancias cambiantes.
-
-4. **¿La implementación de mecanismos automatizados de monitoreo es obligatoria para todos los sujetos obligados?**
-   Sí, después de la reforma de 2025, la implementación de mecanismos automatizados de monitoreo es obligatoria para todos los sujetos obligados, según la fracción X del artículo 18. Esto facilita el seguimiento y reporte de operaciones sospechosas y actividades vulnerables.
-
-5. **¿Cómo puedo asegurarme de que mi empresa cumpla con las obligaciones de capacitación anual?**
-   La clave es establecer un programa de capacitación continua que sea adaptativo a los cambios regulatorios y a las particularidades de la empresa. Puede ser útil colaborar con asociaciones como ACAMS México o la Asociación Mexicana de Oficiales de Cumplimiento para acceder a recursos y formaciones especializadas.
+- [UIF: México concluyó la evaluación mutua del GAFI](https://www.gob.mx/uif/prensa/mexico-concluyo-la-evaluacion-mutua-del-gafi-y-reafirma-su-compromiso-contra-el-lavado-de-dinero) (publicación el 17 de diciembre de 2026).
+- [UIF: avance de la evaluación mutua de México ante el GAFI, 20 de octubre de 2026](https://www.gob.mx/uif/prensa/la-secretaria-de-hacienda-a-traves-de-la-uif-informa-sobre-el-avance-de-la-evaluacion-mutua-de-mexico-ante-el-gafi).
+- [GAFILAT: Informe de Evaluación Mutua de México, enero de 2018](https://biblioteca.gafilat.org/wp-content/uploads/2024/07/IEM-Mexico-2018.pdf).
+- [UIF: proceso de evaluación de México ante el GAFI, junio de 2021](https://www.gob.mx/uif/prensa/comunicado-029-proceso-de-evaluacion-de-mexico-ante-el-gafi).
+- [UIF: mejoramos la calificación en 2 recomendaciones del GAFI, 2022](https://www.gob.mx/uif/documentos/mejoramos-la-calificacion-en-2-recomendaciones-del-grupo-de-accion-financiera-internacional).
+- [SHCP: publicación de las Reglas de Carácter General de la LFPIORPI, 10 de agosto de 2026](https://www.gob.mx/uif/prensa/shcp-fortalece-el-regimen-nacional-para-la-prevencion-del-lavado-de-dinero-con-la-publicacion-de-las-rcg-de-la-lfpiorpi).

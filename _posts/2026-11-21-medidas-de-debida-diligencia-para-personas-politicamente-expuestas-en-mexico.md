@@ -31,7 +31,7 @@ El Artículo 18 de la LFPIORPI, reformado en 2025, detalla las obligaciones de l
 - **Fracción VIII**: Desarrollo de un Manual de Políticas Internas que considere procedimientos específicos para la identificación y mitigación de riesgos asociados a PEPs.
 - **Fracción IX**: Capacitación anual al personal sobre riesgos asociados a PEPs y actualizaciones normativas.
 
-Los umbrales monetarios para transacciones vigiladas, establecidos en múltiplos de la Unidad de Medida y Actualización (UMA), actualmente fijada en 113.14 pesos mexicanos diarios para el año 2026, también son aplicables a las operaciones realizadas por PEPs, requiriendo un seguimiento exhaustivo cuando superan las 3,000 UMAs, equivalentes a aproximadamente 339,420 pesos mexicanos.
+Los umbrales monetarios para transacciones vigiladas, establecidos en múltiplos de la Unidad de Medida y Actualización (UMA), actualmente fijada en 117.31 pesos mexicanos diarios para el año 2026, también son aplicables a las operaciones realizadas por PEPs, requiriendo un seguimiento exhaustivo cuando superan las 3,000 UMAs, equivalentes a aproximadamente 351,930 pesos mexicanos.
 
 ## Análisis práctico  
 En la práctica, la identificación y monitoreo de PEPs implica varios pasos críticos. Un banco que maneja cuentas de PEPs, por ejemplo, debe implementar un proceso sistemático para la identificación inicial y la verificación continua del estatus de sus clientes como PEPs. El procedimiento incluye:
@@ -44,7 +44,7 @@ En la práctica, la identificación y monitoreo de PEPs implica varios pasos cr�
 Un caso ilustrativo es el de una institución financiera que, al detectar un incremento inusual en el volumen de transacciones de un cliente identificado como PEP, debe realizar un análisis detallado de la fuente de los fondos y, si es necesario, presentar un aviso de operación preocupante a la UIF en un plazo no mayor a 24 horas, conforme al Artículo 18, fracción VI, párrafo segundo de la LFPIORPI.
 
 ## Riesgos y consecuencias  
-El incumplimiento de las obligaciones relativas al manejo de PEPs conlleva riesgos significativos para los sujetos obligados. Las sanciones estipuladas en el Artículo 54 de la LFPIORPI incluyen multas que van desde 200 hasta 65,000 UMAs, lo que equivale a un rango de aproximadamente 22,628 a 7,354,100 pesos mexicanos. Además, el incumplimiento puede resultar en pérdidas reputacionales y riesgos legales que afecten la operación del sujeto obligado.
+El incumplimiento de las obligaciones relativas al manejo de PEPs conlleva riesgos significativos para los sujetos obligados. Las sanciones estipuladas en el Artículo 54 de la LFPIORPI incluyen multas que van desde 200 hasta 65,000 UMAs, lo que equivale a un rango de aproximadamente 23,462 a 7,625,150 pesos mexicanos. Además, el incumplimiento puede resultar en pérdidas reputacionales y riesgos legales que afecten la operación del sujeto obligado.
 
 Un ejemplo reciente documentado por la UIF involucra a una casa de bolsa que fue sancionada con una multa de aproximadamente 1,500,000 pesos mexicanos por no haber implementado medidas adecuadas de DDC para un grupo de clientes que incluía a varias PEPs. Este caso resalta la importancia de contar con controles internos robustos para mitigar los riesgos asociados al manejo de estos clientes.
 
@@ -87,7 +87,7 @@ Ante el creciente escrutinio regulador y la importancia estratégica de gestiona
    Los sujetos obligados deben implementar medidas de debida diligencia del cliente (DDC) mejoradas, incluyendo una evaluación basada en riesgos específica para PEPs, mantener un manual de políticas internas actualizado que aborde los riesgos asociados a PEPs, y garantizar la capacitación anual del personal sobre estos temas. También deben utilizar mecanismos automatizados para el monitoreo de transacciones.
 
 3. **¿Cuáles son las sanciones por incumplir con las obligaciones relativas a PEPs?**  
-   El incumplimiento puede resultar en multas que oscilan entre 200 y 65,000 UMAs, lo que equivale a aproximadamente 22,628 a 7,354,100 pesos mexicanos. Además de las sanciones económicas, los sujetos obligados pueden enfrentar riesgos reputacionales y operativos significativos, incluyendo la imposibilidad de operar en mercados internacionales.
+   El incumplimiento puede resultar en multas que oscilan entre 200 y 65,000 UMAs, lo que equivale a aproximadamente 23,462 a 7,625,150 pesos mexicanos. Además de las sanciones económicas, los sujetos obligados pueden enfrentar riesgos reputacionales y operativos significativos, incluyendo la imposibilidad de operar en mercados internacionales.
 
 4. **¿Cómo pueden los sujetos obligados mejorar sus prácticas de identificación de PEPs?**  
    Los sujetos obligados pueden mejorar sus prácticas adoptando tecnologías avanzadas de monitoreo, integrando plataformas que cruzan datos de diversas fuentes para una identificación más precisa de PEPs, y ofreciendo capacitación continua a su personal para mantenerlo actualizado sobre los riesgos y cambios normativos relacionados con PEPs.

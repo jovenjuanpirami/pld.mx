@@ -32,7 +32,7 @@ La inclusión de la auditoría PLD en la fracción XI del artículo 18 de la LFP
 
 El artículo 18, en su fracción XI, especifica que los sujetos obligados deben llevar a cabo una auditoría de sus sistemas de prevención de lavado de dinero al menos una vez al año. Esta auditoría puede ser ejecutada por auditores internos o externos, siempre que tengan la independencia y las competencias necesarias para evaluar objetivamente el sistema implementado.
 
-Los umbrales para la aplicación de estas auditorías se establecen en la ley misma. Actualmente, la Unidad de Medida y Actualización (UMA) de 2026 se utiliza como referencia económica, con un valor diario de 113.14 pesos mexicanos. Así, si una entidad tiene operaciones que superan un determinado umbral en UMAs, está obligada a realizar estas auditorías. Este umbral puede variar dependiendo de la actividad vulnerable específica.
+Los umbrales para la aplicación de estas auditorías se establecen en la ley misma. Actualmente, la Unidad de Medida y Actualización (UMA) de 2026 se utiliza como referencia económica, con un valor diario de 117.31 pesos mexicanos. Así, si una entidad tiene operaciones que superan un determinado umbral en UMAs, está obligada a realizar estas auditorías. Este umbral puede variar dependiendo de la actividad vulnerable específica.
 
 Es importante destacar que el incumplimiento de esta obligación puede resultar en sanciones significativas, que van desde multas hasta la suspensión de actividades, dependiendo de la gravedad de la infracción.
 
@@ -56,9 +56,9 @@ La realización de estos pasos no solo asegura el cumplimiento con la LFPIORPI, 
 
 ## Riesgos y consecuencias
 
-El incumplimiento de la obligación de realizar una auditoría PLD puede acarrear sanciones severas para los sujetos obligados. Según el artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 veces la UMA, lo que equivale aproximadamente entre 22,628 y 7,354,100 pesos mexicanos. Además, en casos graves, se pueden imponer sanciones que representen entre el 10% y el 100% del valor de la operación no reportada o mal gestionada.
+El incumplimiento de la obligación de realizar una auditoría PLD puede acarrear sanciones severas para los sujetos obligados. Según el artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 veces la UMA, lo que equivale aproximadamente entre 23,462 y 7,625,150 pesos mexicanos. Además, en casos graves, se pueden imponer sanciones que representen entre el 10% y el 100% del valor de la operación no reportada o mal gestionada.
 
-Un caso documentado que ilustra las consecuencias de no cumplir con las auditorías PLD es el de una entidad financiera que fue sancionada en 2025 con una multa de 50,000 UMAs, equivalente a aproximadamente 5,657,000 pesos, por no haber realizado la auditoría anual. Este caso subraya la importancia de no subestimar esta obligación.
+Un caso documentado que ilustra las consecuencias de no cumplir con las auditorías PLD es el de una entidad financiera que fue sancionada en 2025 con una multa de 50,000 UMAs, equivalente a aproximadamente 5,865,500 pesos, por no haber realizado la auditoría anual. Este caso subraya la importancia de no subestimar esta obligación.
 
 Además de las sanciones económicas, el incumplimiento también puede llevar a consecuencias operativas significativas. Estas incluyen la pérdida de reputación, la suspensión de actividades comerciales y la posible intervención de la Unidad de Inteligencia Financiera (UIF) para investigar el alcance de las deficiencias.
 
@@ -121,7 +121,7 @@ No, la auditoría PLD no reemplaza otros controles internos. En cambio, compleme
 
 **¿Qué sucede si no completo la auditoría PLD en el plazo establecido?**
 
-El incumplimiento de completar la auditoría PLD dentro del plazo establecido puede resultar en sanciones financieras severas, como multas de hasta 65,000 UMAs (aproximadamente 7,354,100 pesos mexicanos), así como sanciones operativas como la suspensión de actividades. Además, puede afectar negativamente la reputación de la organización y su relación con las autoridades regulatorias.
+El incumplimiento de completar la auditoría PLD dentro del plazo establecido puede resultar en sanciones financieras severas, como multas de hasta 65,000 UMAs (aproximadamente 7,625,150 pesos mexicanos), así como sanciones operativas como la suspensión de actividades. Además, puede afectar negativamente la reputación de la organización y su relación con las autoridades regulatorias.
 
 **¿Puedo usar software PLD para facilitar la auditoría?**
 

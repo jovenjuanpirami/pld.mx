@@ -23,7 +23,7 @@ En el complejo entorno regulatorio mexicano, la figura del responsable encargado
 
 La reforma de 2025 introdujo nuevas obligaciones para los sujetos obligados, como la Evaluación Basada en Riesgos (EBR) documentada y la auditoría de PLD, incrementando la responsabilidad del encargado de cumplimiento. Además, se amplió la definición de beneficiario controlador, lo que afecta la forma en que los sujetos obligados deben verificar la identidad de sus clientes. Estas modificaciones han recalibrado el enfoque de los sujetos obligados hacia un cumplimiento más proactivo y riguroso.
 
-Además, la creciente digitalización y el uso de activos virtuales han añadido capas de complejidad al cumplimiento normativo. Con el crecimiento del lavado de dinero a través de criptomonedas en un 55.8% en 2025, según SILIKN, la necesidad de un cumplimiento efectivo se ha intensificado. En este contexto, designar adecuadamente al responsable de cumplimiento no solo asegura la conformidad regulatoria, sino que también protege a las empresas de sanciones significativas que pueden oscilar entre 200 y 65,000 veces el valor diario de la UMA, es decir, desde aproximadamente 22,628 hasta 7,354,100 pesos mexicanos.
+Además, la creciente digitalización y el uso de activos virtuales han añadido capas de complejidad al cumplimiento normativo. Con el crecimiento del lavado de dinero a través de criptomonedas en un 55.8% en 2025, según SILIKN, la necesidad de un cumplimiento efectivo se ha intensificado. En este contexto, designar adecuadamente al responsable de cumplimiento no solo asegura la conformidad regulatoria, sino que también protege a las empresas de sanciones significativas que pueden oscilar entre 200 y 65,000 veces el valor diario de la UMA, es decir, desde aproximadamente 23,462 hasta 7,625,150 pesos mexicanos.
 
 ## Marco legal detallado
 
@@ -33,7 +33,7 @@ Este responsable es una figura clave para la implementación de las políticas d
 
 La fracción XI del Artículo 18 establece la obligatoriedad de realizar auditorías internas o externas, para lo cual el responsable de cumplimiento debe coordinar y asegurar que se lleven a cabo correctamente. Además, la fracción VII demanda una Evaluación Basada en Riesgos documentada, la cual debe ser elaborada bajo la dirección del encargado de cumplimiento, identificando y ponderando factores de riesgo asociados a las actividades vulnerables descritas en el Artículo 17.
 
-Con respecto a los umbrales, la LFPIORPI define que las actividades vulnerables deben reportarse una vez que excedan ciertos montos expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para el año 2026, el valor diario de la UMA es de 113.14 pesos mexicanos, lo que implica que, por ejemplo, una operación que supere las 8,025 UMA, aproximadamente 908,098.50 pesos, requeriría ser reportada.
+Con respecto a los umbrales, la LFPIORPI define que las actividades vulnerables deben reportarse una vez que excedan ciertos montos expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para el año 2026, el valor diario de la UMA es de 117.31 pesos mexicanos, lo que implica que, por ejemplo, una operación que supere las 8,025 UMA, aproximadamente 941,412.75 pesos, requeriría ser reportada.
 
 ## Análisis práctico
 
@@ -49,7 +49,7 @@ Por ejemplo, una inmobiliaria que vende 12 unidades por 2.8 millones de pesos me
 
 ## Riesgos y consecuencias
 
-No designar un responsable de cumplimiento o hacerlo de manera incorrecta puede acarrear sanciones significativas. Según el Artículo 54 de la LFPIORPI, las multas por incumplimiento pueden variar de 200 a 65,000 veces el valor diario de la UMA. Esto se traduce en sanciones que oscilan entre 22,628 y 7,354,100 pesos mexicanos aproximadamente, lo que puede impactar severamente las finanzas de cualquier organización.
+No designar un responsable de cumplimiento o hacerlo de manera incorrecta puede acarrear sanciones significativas. Según el Artículo 54 de la LFPIORPI, las multas por incumplimiento pueden variar de 200 a 65,000 veces el valor diario de la UMA. Esto se traduce en sanciones que oscilan entre 23,462 y 7,625,150 pesos mexicanos aproximadamente, lo que puede impactar severamente las finanzas de cualquier organización.
 
 Un ejemplo documentado es el caso de una empresa de servicios financieros que fue multada con 15,000 UMA por no haber presentado los avisos de actividad vulnerable dentro del plazo estipulado. La multa ascendió a más de 1.6 millones de pesos, destacando la importancia de tener un responsable de cumplimiento eficaz que supervise estos procesos.
 
@@ -99,7 +99,7 @@ Es crucial que las organizaciones inviertan en la capacitación continua y en la
    La notificación al SAT se realiza a través del portal de actividades vulnerables. Se debe enviar documentación que acredite al responsable, como su currículum vitae y certificaciones relevantes.
 
 3. **¿Qué sanciones se aplican por no designar un responsable de cumplimiento?**
-   Las sanciones por no designar un responsable de cumplimiento pueden oscilar entre 200 y 65,000 UMA, es decir, entre 22,628 y 7,354,100 pesos mexicanos, según el Artículo 54 de la LFPIORPI.
+   Las sanciones por no designar un responsable de cumplimiento pueden oscilar entre 200 y 65,000 UMA, es decir, entre 23,462 y 7,625,150 pesos mexicanos, según el Artículo 54 de la LFPIORPI.
 
 4. **¿Qué cambios introdujo la reforma de 2025 respecto al responsable de cumplimiento?**
    La reforma de 2025 añadió obligaciones como la Evaluación Basada en Riesgos documentada, el Manual de Políticas Internas PLD/FT, la capacitación anual, y la auditoría PLD, todas bajo la supervisión del responsable de cumplimiento.

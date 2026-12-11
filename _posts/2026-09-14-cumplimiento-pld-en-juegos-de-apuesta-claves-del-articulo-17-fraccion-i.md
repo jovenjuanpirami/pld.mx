@@ -34,7 +34,7 @@ La fracción I del Artículo 17 de la LFPIORPI establece que los juegos con apue
 - **Mecanismos Automatizados de Monitoreo:** Conforme a la fracción X, los sujetos obligados deben contar con sistemas automatizados que permitan el monitoreo continuo de las transacciones para detectar y reportar operaciones inusuales o preocupantes.
 - **Conservación de Documentos:** Como establece la fracción IV del Artículo 18, los registros y documentos relacionados con las operaciones deben conservarse por un periodo mínimo de diez años.
 
-El umbral para reportar operaciones relevantes en este sector se expresa en unidades de medida y actualización (UMA). En 2026, el valor diario de la UMA es de 113.14 pesos mexicanos. Esto implica que cualquier operación que supere las 645 veces la UMA, es decir, aproximadamente 73,000 pesos, debe ser reportada al SAT.
+El umbral para reportar operaciones relevantes en este sector se expresa en unidades de medida y actualización (UMA). En 2026, el valor diario de la UMA es de 117.31 pesos mexicanos. Esto implica que cualquier operación que supere las 645 veces la UMA, es decir, aproximadamente 75,665 pesos, debe ser reportada al SAT.
 
 ## Análisis práctico
 
@@ -52,11 +52,11 @@ Implementar las obligaciones de la LFPIORPI en el sector de juegos con apuesta r
 
 6. **Reporte y Conservación de Documentos:** Las empresas deben establecer mecanismos para reportar operaciones relevantes y preocupantes al SAT en los plazos establecidos, y mantener un archivo organizado de todos los documentos relacionados durante al menos diez años.
 
-Un ejemplo práctico sería una plataforma de apuestas en línea que procesa transacciones mensuales por valor de 500,000 pesos. Dicha plataforma tendría que presentar al menos siete avisos de operaciones relevantes al mes, basándose en los umbrales actuales de la UMA.
+Un ejemplo práctico sería una plataforma de apuestas en línea que procesa transacciones mensuales por valor de 500,000 pesos. Dicha plataforma tendría que presentar al menos siete avisos de operaciones relevantes al mes, basándose en los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) actuales de la UMA.
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas por la LFPIORPI puede tener consecuencias severas para los operadores de juegos con apuesta. Según el Artículo 54 de la ley, las sanciones pueden incluir multas que oscilan entre 200 y 65,000 unidades de medida y actualización (UMA), lo que equivale aproximadamente a entre 22,628 y 7,354,100 pesos mexicanos. Además, el Artículo 62 establece penas de prisión de dos a ocho años por la declaración falsa de operaciones.
+El incumplimiento de las obligaciones establecidas por la LFPIORPI puede tener consecuencias severas para los operadores de juegos con apuesta. Según el Artículo 54 de la ley, las sanciones pueden incluir multas que oscilan entre 200 y 65,000 unidades de medida y actualización (UMA), lo que equivale aproximadamente a entre 23,462 y 7,625,150 pesos mexicanos. Además, el Artículo 62 establece penas de prisión de dos a ocho años por la declaración falsa de operaciones.
 
 Un caso notable de incumplimiento ocurrió en 2025, cuando un casino en Monterrey fue sancionado con una multa de tres millones de pesos por no cumplir con sus obligaciones de reporte de operaciones relevantes. Este tipo de sanciones no solo afectan financieramente a las empresas, sino que también pueden dañar su reputación y credibilidad en el mercado.
 
@@ -113,7 +113,7 @@ Las actividades que se consideran vulnerables incluyen cualquier forma de juegos
 Los sujetos obligados deben cumplir con varias obligaciones, como la realización de una Evaluación Basada en Riesgos (EBR), el desarrollo de un manual de políticas internas, la capacitación anual del personal, la implementación de mecanismos automatizados de monitoreo y la realización de auditorías PLD. Estas obligaciones buscan asegurar que las empresas identifiquen, mitiguen y reporten riesgos de lavado de dinero de manera efectiva.
 
 **3. ¿Qué sanciones específicas pueden enfrentar las empresas por incumplimiento de las obligaciones PLD?**
-El incumplimiento de las obligaciones establecidas por la LFPIORPI puede resultar en sanciones severas, que incluyen multas de entre 22,628 y 7,354,100 pesos mexicanos, según el Artículo 54. Además, los responsables pueden enfrentar penas de prisión de dos a ocho años por declaraciones falsas o uso de recursos de procedencia ilícita. Las entidades también pueden sufrir la suspensión de operaciones o la revocación de licencias.
+El incumplimiento de las obligaciones establecidas por la LFPIORPI puede resultar en sanciones severas, que incluyen multas de entre 23,462 y 7,625,150 pesos mexicanos, según el Artículo 54. Además, los responsables pueden enfrentar penas de prisión de dos a ocho años por declaraciones falsas o uso de recursos de procedencia ilícita. Las entidades también pueden sufrir la suspensión de operaciones o la revocación de licencias.
 
 **4. ¿Cómo puede una empresa implementar un sistema efectivo de monitoreo automatizado?**
 Para implementar un sistema efectivo de monitoreo automatizado, las empresas deben seleccionar una solución tecnológica que ofrezca capacidades de análisis en tiempo real y detección de patrones inusuales. Herramientas como Artu proporcionan módulos de monitoreo transaccional que pueden integrarse fácilmente en los sistemas existentes, asegurando el cumplimiento continuo con las regulaciones PLD y facilitando la generación de reportes requeridos.

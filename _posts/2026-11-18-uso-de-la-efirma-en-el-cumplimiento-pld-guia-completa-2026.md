@@ -27,7 +27,7 @@ La creciente digitalización y la adopción de tecnologías avanzadas en los pro
 
 ## Marco legal detallado
 
-La e.firma se encuentra regulada en el contexto de la LFPIORPI como un mecanismo seguro para la autenticación de documentos electrónicos, especialmente en lo que respecta a los avisos de operaciones vulnerables y el registro de sujetos obligados. Según el artículo 18 de la LFPIORPI, los sujetos obligados deben presentar avisos al SAT cuando realicen operaciones que superen los umbrales establecidos. Estos umbrales se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de $113.14 MXN diarios.
+La e.firma se encuentra regulada en el contexto de la LFPIORPI como un mecanismo seguro para la autenticación de documentos electrónicos, especialmente en lo que respecta a los avisos de operaciones vulnerables y el registro de sujetos obligados. Según el artículo 18 de la LFPIORPI, los sujetos obligados deben presentar avisos al SAT cuando realicen operaciones que superen los umbrales establecidos. Estos umbrales se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de $117.31 MXN diarios.
 
 Por ejemplo, la fracción XI del artículo 18 establece la obligación de presentar avisos de operación preocupante dentro de las 24 horas siguientes a la identificación de la misma. La e.firma garantiza que estos avisos sean autentificados digitalmente, asegurando la integridad y la no repudio de la información enviada.
 
@@ -86,7 +86,7 @@ Las mejores prácticas para el uso de la e.firma en el cumplimiento de PLD se ce
 | Desarrollo Inmobiliario              | 20,000       | $2,262,800            |
 | Juegos y Sorteos                     | 645          | $72,842               |
 | Obras de Arte                        | 25,000       | $2,828,500            |
-| Vehículos y Maquinaria               | 8,025        | $908,098.50           |
+| Vehículos y Maquinaria               | 8,025        | $941,412.75           |
 
 Esta tabla destaca algunos de los umbrales relevantes para las actividades vulnerables bajo la LFPIORPI. Estos umbrales son críticos para determinar cuándo se deben presentar avisos al SAT utilizando la e.firma.
 

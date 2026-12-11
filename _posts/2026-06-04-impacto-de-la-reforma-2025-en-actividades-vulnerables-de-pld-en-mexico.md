@@ -22,7 +22,7 @@ La reforma a la Ley Federal para la Prevención e Identificación de Operaciones
 
 El mercado mexicano ha experimentado un crecimiento en actividades vulnerables, impulsado por el aumento de transacciones económicas y la diversificación de servicios financieros. En este contexto, la reforma 2025 amplía las obligaciones de los sujetos obligados, incorporando nuevas fracciones al Artículo 18 de la LFPIORPI, que ahora cuenta con 11 obligaciones, en comparación con las 6 anteriores. Entre las nuevas responsabilidades destacan la Evaluación Basada en Riesgos (EBR) documentada, la implementación de mecanismos automatizados de monitoreo y la auditoría interna o externa del sistema de prevención de lavado de dinero.
 
-Los cambios regulatorios también afectan los umbrales para las actividades vulnerables, ahora expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 se ha establecido en $113.14 MXN diarios. Este ajuste de umbrales busca mantener la proporcionalidad y la actualización económica de las obligaciones en un entorno inflacionario. La reforma no solo modifica aspectos técnicos, sino que también refuerza el enfoque preventivo, obligando a los sujetos a adoptar políticas internas más robustas y a capacitar a su personal de manera continua.
+Los cambios regulatorios también afectan los umbrales para las actividades vulnerables, ahora expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 se ha establecido en $117.31 MXN diarios. Este ajuste de umbrales busca mantener la proporcionalidad y la actualización económica de las obligaciones en un entorno inflacionario. La reforma no solo modifica aspectos técnicos, sino que también refuerza el enfoque preventivo, obligando a los sujetos a adoptar políticas internas más robustas y a capacitar a su personal de manera continua.
 
 ## Marco legal detallado
 
@@ -36,7 +36,7 @@ El Artículo 18, que detalla las obligaciones de los sujetos obligados, se ha ex
 - **Fracción X**: **Mecanismos automatizados de monitoreo**. Incorpora tecnología avanzada para la detección y reporte de operaciones inusuales.
 - **Fracción XI**: **Auditoría PLD (interna o externa)**. Exige una revisión periódica de los sistemas y procesos de PLD para garantizar su eficacia.
 
-En cuanto a los umbrales, se han ajustado a expresarse en UMA, facilitando así su actualización. Por ejemplo, para actividades como la compraventa de bienes inmuebles, el umbral es de 8,025 UMA, equivalentes a aproximadamente 908,098.50 pesos mexicanos. Este cambio refleja la necesidad de adaptarse a la inflación y mantener la relevancia económica de los umbrales.
+En cuanto a los umbrales, se han ajustado a expresarse en UMA, facilitando así su actualización. Por ejemplo, para actividades como la compraventa de bienes inmuebles, el umbral es de 8,025 UMA, equivalentes a aproximadamente 941,412.75 pesos mexicanos. Este cambio refleja la necesidad de adaptarse a la inflación y mantener la relevancia económica de los umbrales.
 
 ## Análisis práctico
 
@@ -63,7 +63,7 @@ Este enfoque no solo asegura el cumplimiento normativo, sino que también mejora
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las nuevas obligaciones establecidas por la reforma 2025 puede acarrear sanciones severas para los sujetos obligados. Según el Artículo 54 de la LFPIORPI, las multas por no cumplir con las disposiciones varían entre 200 y 65,000 veces la UMA, es decir, entre 22,628 y 7,354,100 pesos mexicanos aproximadamente. La gravedad de estas sanciones subraya la importancia de adherirse estrictamente a los nuevos requisitos.
+El incumplimiento de las nuevas obligaciones establecidas por la reforma 2025 puede acarrear sanciones severas para los sujetos obligados. Según el Artículo 54 de la LFPIORPI, las multas por no cumplir con las disposiciones varían entre 200 y 65,000 veces la UMA, es decir, entre 23,462 y 7,625,150 pesos mexicanos aproximadamente. La gravedad de estas sanciones subraya la importancia de adherirse estrictamente a los nuevos requisitos.
 
 Un caso documentado de incumplimiento ocurrió en 2025, cuando una entidad financiera fue sancionada con una multa de 1,000,000 de pesos por no haber reportado adecuadamente las operaciones inusuales detectadas por su sistema interno de monitoreo. Este caso ejemplifica cómo la falta de mecanismos adecuados puede resultar en consecuencias financieras significativas y dañar la reputación de la entidad.
 
@@ -119,11 +119,11 @@ Recomiendo a las organizaciones realizar una revisión exhaustiva de sus políti
 
 2. **¿Cómo afecta la reforma a los umbrales de las actividades vulnerables?**
    
-   Los umbrales ahora se expresan en veces el valor diario de la UMA, que para 2026 es de $113.14 MXN diarios. Por ejemplo, para la compraventa de bienes inmuebles, el umbral es de 8,025 UMA, lo que equivale a aproximadamente 908,098.50 pesos mexicanos. Este ajuste asegura que los umbrales se mantengan relevantes y actualizados económicamente.
+   Los umbrales ahora se expresan en veces el valor diario de la UMA, que para 2026 es de $117.31 MXN diarios. Por ejemplo, para la compraventa de bienes inmuebles, el umbral es de 8,025 UMA, lo que equivale a aproximadamente 941,412.75 pesos mexicanos. Este ajuste asegura que los umbrales se mantengan relevantes y actualizados económicamente.
 
 3. **¿Qué sanciones enfrentan los sujetos obligados por incumplir las nuevas disposiciones?**
    
-   Las sanciones pueden incluir multas que oscilan entre 200 y 65,000 UMA, es decir, entre 22,628 y 7,354,100 pesos mexicanos. Además, existen penas de prisión de 2 a 8 años por presentar declaraciones falsas y de 4 a 10 años por el uso de recursos ilícitos, según los Artículos 62 y 63 de la LFPIORPI.
+   Las sanciones pueden incluir multas que oscilan entre 200 y 65,000 UMA, es decir, entre 23,462 y 7,625,150 pesos mexicanos. Además, existen penas de prisión de 2 a 8 años por presentar declaraciones falsas y de 4 a 10 años por el uso de recursos ilícitos, según los Artículos 62 y 63 de la LFPIORPI.
 
 4. **¿La Evaluación Basada en Riesgos sustituye al Manual de Políticas Internas?**
    

@@ -30,7 +30,7 @@ La Evaluación Basada en Riesgos está formalmente establecida en la fracción V
 
 Conforme al Artículo 18, las obligaciones ahora constan de 11 fracciones, ampliadas desde las 6 anteriores a la reforma. Las fracciones VII a XI incorporan requisitos específicos que abarcan desde la implementación de mecanismos automatizados de monitoreo hasta la realización de auditorías PLD, internas o externas.
 
-Los umbrales para la determinación de la actividad vulnerable se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA) en lugar del salario mínimo general. En 2026, el valor diario de la UMA es de $113.14 MXN. Por ejemplo, para actividades vinculadas al desarrollo inmobiliario, cualquier operación que supere las 1,600 veces el valor de la UMA (equivalente a aproximadamente $181,024 MXN) debe ser reportada como actividad vulnerable.
+Los umbrales para la determinación de la actividad vulnerable se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA) en lugar del salario mínimo general. En 2026, el valor diario de la UMA es de $117.31 MXN. Por ejemplo, para actividades vinculadas al desarrollo inmobiliario, cualquier operación que supere las 1,600 veces el valor de la UMA (equivalente a aproximadamente $187,696 MXN) debe ser reportada como actividad vulnerable.
 
 La EBR debe contemplar factores de riesgo como el tipo de cliente, la geografía, el canal de distribución y el tipo de producto o servicio ofrecido. Esto implica que los sujetos obligados deben desarrollar una matriz de riesgo personalizada que se ajuste a su perfil operativo específico.
 
@@ -54,7 +54,7 @@ Implementar una Evaluación Basada en Riesgos efectiva requiere un enfoque siste
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en la fracción VII del Artículo 18 puede acarrear severas sanciones. Según el Artículo 54 de la LFPIORPI, las multas por incumplimiento varían de 200 a 65,000 UMAs, lo que en 2026 se traduce en montos de $22,628 a $7,354,100 MXN, o hasta el 100% del valor de la operación en cuestión.
+El incumplimiento de las obligaciones establecidas en la fracción VII del Artículo 18 puede acarrear severas sanciones. Según el Artículo 54 de la LFPIORPI, las multas por incumplimiento varían de 200 a 65,000 UMAs, lo que en 2026 se traduce en montos de $23,462 a $7,625,150 MXN, o hasta el 100% del valor de la operación en cuestión.
 
 Un caso notable documentado por la UIF en 2025 involucró a una entidad financiera que no documentó adecuadamente su EBR, resultando en una multa de $3,500,000 MXN tras detectarse operaciones sin el debido monitoreo. Este ejemplo subraya la importancia de implementar un enfoque de riesgo robusto y regularmente actualizado.
 

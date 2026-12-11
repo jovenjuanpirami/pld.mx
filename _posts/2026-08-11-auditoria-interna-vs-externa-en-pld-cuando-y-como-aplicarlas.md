@@ -30,7 +30,7 @@ La LFPIORPI establece un marco claro para la realización de auditorías PLD, es
 
 La decisión de optar por una auditoría interna o externa depende de varios factores, incluyendo el tamaño de la empresa, la complejidad de sus operaciones y el nivel de riesgo identificado en su Evaluación Basada en Riesgos (EBR). La EBR, ahora obligatoria bajo la Fracción VII del Artículo 18, debe documentarse y actualizarse regularmente para reflejar cambios en el perfil de riesgo de la entidad.
 
-Los umbrales para determinar la necesidad de una auditoría se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que en 2026 está fijado en $113.14 MXN. Por ejemplo, las operaciones que superen las 8,025 UMA (alrededor de $908,098.50 MXN) requieren una atención especial y deben ser revisadas durante las auditorías para asegurar el cumplimiento de las obligaciones de presentación de avisos.
+Los umbrales para determinar la necesidad de una auditoría se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que en 2026 está fijado en $117.31 MXN. Por ejemplo, las operaciones que superen las 8,025 UMA (alrededor de $941,412.75 MXN) requieren una atención especial y deben ser revisadas durante las auditorías para asegurar el cumplimiento de las obligaciones de presentación de avisos.
 
 Una vez entendido esto, vale la pena preguntarse cómo se implementan estas auditorías en la práctica.
 
@@ -56,9 +56,9 @@ Ahora bien, ¿cuáles son los riesgos y consecuencias de no cumplir con estas ob
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de auditoría PLD puede acarrear severas sanciones, tanto económicas como penales, según lo estipulado en el Artículo 54 de la LFPIORPI. Las multas pueden oscilar entre 200 y 65,000 UMA, lo que equivale a aproximadamente $22,628 a $7,354,100 MXN. En situaciones de incumplimiento deliberado, los responsables podrían enfrentar sanciones penales bajo el Artículo 62, que contempla penas de prisión de 2 a 8 años por declaraciones falsas.
+El incumplimiento de las obligaciones de auditoría PLD puede acarrear severas sanciones, tanto económicas como penales, según lo estipulado en el Artículo 54 de la LFPIORPI. Las multas pueden oscilar entre 200 y 65,000 UMA, lo que equivale a aproximadamente $23,462 a $7,625,150 MXN. En situaciones de incumplimiento deliberado, los responsables podrían enfrentar sanciones penales bajo el Artículo 62, que contempla penas de prisión de 2 a 8 años por declaraciones falsas.
 
-En 2025, la Unidad de Inteligencia Financiera (UIF), bajo la dirección de Omar Reyes Colmenares, reportó múltiples sanciones a entidades financieras por fallas en sus auditorías internas, lo que subraya la importancia de este proceso. Un caso notable fue la sanción a un banco de capital extranjero que, debido a omisiones en su auditoría interna, enfrentó una multa de 50,000 UMA, cerca de $5,657,000 MXN, y tuvo que implementar un plan de acción correctivo bajo supervisión de la Comisión Nacional Bancaria y de Valores (CNBV).
+En 2025, la Unidad de Inteligencia Financiera (UIF), bajo la dirección de Omar Reyes Colmenares, reportó múltiples sanciones a entidades financieras por fallas en sus auditorías internas, lo que subraya la importancia de este proceso. Un caso notable fue la sanción a un banco de capital extranjero que, debido a omisiones en su auditoría interna, enfrentó una multa de 50,000 UMA, cerca de $5,865,500 MXN, y tuvo que implementar un plan de acción correctivo bajo supervisión de la Comisión Nacional Bancaria y de Valores (CNBV).
 
 Las implicaciones operativas del incumplimiento van más allá de las multas económicas. Las empresas enfrentan riesgos reputacionales que pueden dañar su posición en el mercado y su relación con clientes e inversores. Además, fallas en la auditoría pueden facilitar actividades ilícitas que, de no ser detectadas, podrían involucrar a la empresa en procesos legales más complejos.
 
@@ -112,7 +112,7 @@ La auditoría interna es realizada por el personal de la propia empresa y se cen
 
 **3. ¿Qué sanciones aplican por no realizar auditorías PLD?**
 
-El incumplimiento de las obligaciones de auditoría PLD puede conllevar multas significativas, que varían entre 200 y 65,000 UMA, según el Artículo 54 de la LFPIORPI, lo que equivale aproximadamente a $22,628 y $7,354,100 MXN. Además, las entidades podrían enfrentar sanciones penales si se detectan irregularidades significativas, incluyendo penas de prisión para los responsables.
+El incumplimiento de las obligaciones de auditoría PLD puede conllevar multas significativas, que varían entre 200 y 65,000 UMA, según el Artículo 54 de la LFPIORPI, lo que equivale aproximadamente a $23,462 y $7,625,150 MXN. Además, las entidades podrían enfrentar sanciones penales si se detectan irregularidades significativas, incluyendo penas de prisión para los responsables.
 
 **4. ¿Cómo determina una empresa si necesita auditoría externa en PLD?**
 

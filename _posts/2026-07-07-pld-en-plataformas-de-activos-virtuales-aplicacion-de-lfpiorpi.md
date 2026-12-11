@@ -28,7 +28,7 @@ La reforma de la LFPIORPI en 2025 incorporó cambios significativos. La fracció
 
 Conforme al Artículo 18, las plataformas deben implementar mecanismos robustos de Evaluación Basada en Riesgos (EBR), documentar sus políticas internas en un manual específico y realizar capacitaciones anuales. Además, deben establecer sistemas automatizados de monitoreo para detectar operaciones preocupantes y realizar auditorías internas o externas. Estas obligaciones, detalladas en las fracciones VII a XI del Artículo 18, buscan fortalecer el marco de prevención de lavado de dinero.
 
-Los umbrales para reportar operaciones se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, el valor de la UMA es de 113.14 pesos mexicanos diarios. Por ejemplo, cualquier operación de activos virtuales que exceda las 645 UMA (aproximadamente 73,000 pesos mexicanos) debe ser reportada a la UIF.
+Los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) para reportar operaciones se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, el valor de la UMA es de 117.31 pesos mexicanos diarios. Por ejemplo, cualquier operación de activos virtuales que exceda las 210 UMA (aproximadamente 24,635 pesos mexicanos) debe ser reportada a la UIF.
 
 ## Análisis práctico
 
@@ -42,7 +42,7 @@ El reporte de operaciones inusuales, conforme a lo estipulado, debe realizarse d
 
 ## Riesgos y consecuencias
 
-El incumplimiento de estas obligaciones conlleva sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 UMA, lo que equivale aproximadamente a entre 22,628 y 7,354,100 pesos mexicanos. Además, los responsables pueden enfrentar penas de prisión de 2 a 8 años por declarar falsamente, conforme al Artículo 62, y de 4 a 10 años por el uso de recursos de procedencia ilícita, según el Artículo 63.
+El incumplimiento de estas obligaciones conlleva sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 UMA, lo que equivale aproximadamente a entre 23,462 y 7,625,150 pesos mexicanos. Además, los responsables pueden enfrentar penas de prisión de 2 a 8 años por declarar falsamente, conforme al Artículo 62, y de 4 a 10 años por el uso de recursos de procedencia ilícita, según el Artículo 63.
 
 Un caso reciente involucró a una plataforma que no reportó operaciones sospechosas en tiempo y forma, resultando en una multa de 50,000 UMA. Este ejemplo subraya la necesidad de un cumplimiento estricto y proactivo de las disposiciones legales.
 
@@ -89,7 +89,7 @@ Es esencial que estas plataformas inviertan en tecnología avanzada y capacitaci
 
 3. **¿Cuáles son las sanciones por incumplimiento de la fracción XVI?**
    
-   Las sanciones por incumplimiento pueden incluir multas de entre 22,628 y 7,354,100 pesos mexicanos, dependiendo de la gravedad de la infracción. Además, los responsables pueden enfrentar penas de prisión de 2 a 8 años por declaración falsa y de 4 a 10 años por uso de recursos de procedencia ilícita, según los Artículos 62 y 63 de la LFPIORPI.
+   Las sanciones por incumplimiento pueden incluir multas de entre 23,462 y 7,625,150 pesos mexicanos, dependiendo de la gravedad de la infracción. Además, los responsables pueden enfrentar penas de prisión de 2 a 8 años por declaración falsa y de 4 a 10 años por uso de recursos de procedencia ilícita, según los Artículos 62 y 63 de la LFPIORPI.
 
 4. **¿Qué deben hacer las plataformas para cumplir con la LFPIORPI?**
    

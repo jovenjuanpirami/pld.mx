@@ -30,7 +30,7 @@ La LFPIORPI es la piedra angular del marco legal mexicano para la prevención de
 
 Entre las nuevas obligaciones, la fracción VII del Artículo 18 establece la necesidad de una Evaluación Basada en Riesgos (EBR) documentada, una herramienta crucial para la identificación de riesgos específicos asociados a las actividades de los sujetos obligados. La fracción X requiere la implementación de mecanismos automatizados de monitoreo, esenciales para el control efectivo de las transacciones sospechosas. Además, la fracción XI exige la realización de auditorías PLD, ya sea internas o externas, para verificar el cumplimiento efectivo de las políticas internas.
 
-Los umbrales para el reporte de actividades vulnerables ahora están expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 113.14 pesos diarios. Por ejemplo, una operación de compra de bienes inmuebles que supere las 8,025 UMA, equivalente a aproximadamente 908,098.50 pesos, debe ser reportada como actividad vulnerable. Este cambio busca alinear los valores con la inflación y proporcionar un marco más estable para el cumplimiento.
+Los umbrales para el reporte de actividades vulnerables ahora están expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 117.31 pesos diarios. Por ejemplo, una operación de compra de bienes inmuebles que supere las 8,025 UMA, equivalente a aproximadamente 941,412.75 pesos, debe ser reportada como actividad vulnerable. Este cambio busca alinear los valores con la inflación y proporcionar un marco más estable para el cumplimiento.
 
 Estas reformas reflejan un esfuerzo por robustecer el marco regulatorio a la luz de las recomendaciones internacionales y las necesidades del mercado local. Una vez entendido esto, vale la pena preguntarse cómo se implementan estas disposiciones en la práctica.
 
@@ -50,9 +50,9 @@ La implementación de estos procedimientos no solo asegura el cumplimiento regul
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI puede acarrear sanciones severas. Conforme al Artículo 54, las multas pueden oscilar entre 200 y 65,000 UMA, lo que equivale a montos que van desde aproximadamente 22,628 pesos hasta 7,354,100 pesos. Además, las multas pueden alcanzar hasta el 100% del valor de la operación no reportada o mal reportada.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI puede acarrear sanciones severas. Conforme al Artículo 54, las multas pueden oscilar entre 200 y 65,000 UMA, lo que equivale a montos que van desde aproximadamente 23,462 pesos hasta 7,625,150 pesos. Además, las multas pueden alcanzar hasta el 100% del valor de la operación no reportada o mal reportada.
 
-Un caso ejemplar es el de una institución financiera sancionada en 2025 por no identificar correctamente al beneficiario controlador en múltiples transacciones, lo que resultó en una multa de 50,000 UMA, aproximadamente 5,657,000 pesos. Este caso subraya la importancia de un cumplimiento riguroso y documentado.
+Un caso ejemplar es el de una institución financiera sancionada en 2025 por no identificar correctamente al beneficiario controlador en múltiples transacciones, lo que resultó en una multa de 50,000 UMA, aproximadamente 5,865,500 pesos. Este caso subraya la importancia de un cumplimiento riguroso y documentado.
 
 Las implicaciones operativas del incumplimiento no se limitan a las sanciones económicas. También incluyen el daño reputacional, la pérdida de confianza de los clientes y, en casos extremos, la revocación de licencias para operar. La Auditoría PLD, como se establece en la fracción XI del Artículo 18, es una herramienta esencial para prevenir tales consecuencias, ya que permite a los sujetos obligados identificar y corregir fallas antes de que sean detectadas por las autoridades.
 
@@ -84,7 +84,7 @@ Estas prácticas no solo aseguran el cumplimiento con la normativa vigente, sino
 
 | Actividad Vulnerable                                        | Umbral en UMA | Equivalente en pesos mexicanos (aproximado) |
 |-------------------------------------------------------------|---------------|---------------------------------------------|
-| Compra de bienes inmuebles                                  | 8,025 UMA     | $908,098.50 MXN                            |
+| Compra de bienes inmuebles                                  | 8,025 UMA     | $941,412.75 MXN                            |
 | Juegos y sorteos                                            | 3,210 UMA     | $363,839.40 MXN                            |
 | Tarjetas de crédito y servicios financieros no bancarios    | 1,605 UMA     | $181,919.70 MXN                            |
 | Venta de arte y antigüedades                                | 2,410 UMA     | $272,879.40 MXN                            |

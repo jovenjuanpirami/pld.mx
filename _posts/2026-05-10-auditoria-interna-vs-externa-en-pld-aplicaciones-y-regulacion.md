@@ -26,7 +26,7 @@ La reforma de 2025 destacó la necesidad de una Evaluación Basada en Riesgos (E
 
 La LFPIORPI establece en su Artículo 18, fracción XI, la obligación de realizar auditorías PLD, que pueden ser internas o externas, según las circunstancias y necesidades del sujeto obligado. Esta disposición es parte de las nuevas obligaciones introducidas en la reforma de 2025, que también incluye la documentación de la EBR (fracción VII), la elaboración de un Manual de Políticas Internas (fracción VIII), y otros mecanismos de control y capacitación.
 
-En términos de umbrales, la LFPIORPI ahora usa la Unidad de Medida y Actualización (UMA) como referencia, en lugar del salario mínimo general. Para 2026, la UMA está fijada en $113.14 MXN diarios. Esto implica que los sujetos obligados que manejan operaciones superiores a ciertos umbrales deben presentar avisos de actividad vulnerable. Por ejemplo, para las operaciones de compraventa de bienes inmuebles, el umbral es de 8,025 UMAs, lo que equivale a aproximadamente $908,991 MXN.
+En términos de umbrales, la LFPIORPI ahora usa la Unidad de Medida y Actualización (UMA) como referencia, en lugar del salario mínimo general. Para 2026, la UMA está fijada en $117.31 MXN diarios. Esto implica que los sujetos obligados que manejan operaciones superiores a ciertos umbrales deben presentar avisos de actividad vulnerable. Por ejemplo, para las operaciones de compraventa de bienes inmuebles, el umbral es de 8,025 UMAs, lo que equivale a aproximadamente $908,991 MXN.
 
 ## Análisis práctico
 
@@ -38,7 +38,7 @@ En contraste, una auditoría externa involucra la contratación de una tercera p
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de auditoría puede acarrear sanciones significativas bajo el Artículo 54 de la LFPIORPI, que estipula multas que pueden oscilar entre 200 y 65,000 UMAs, lo que equivale a multas de aproximadamente $22,628 a $7,354,100 MXN. Además de las sanciones financieras, el incumplimiento puede resultar en daños reputacionales y la imposición de restricciones operativas por parte de las autoridades regulatorias, como la UIF o la CNBV.
+El incumplimiento de las obligaciones de auditoría puede acarrear sanciones significativas bajo el Artículo 54 de la LFPIORPI, que estipula multas que pueden oscilar entre 200 y 65,000 UMAs, lo que equivale a multas de aproximadamente $23,462 a $7,625,150 MXN. Además de las sanciones financieras, el incumplimiento puede resultar en daños reputacionales y la imposición de restricciones operativas por parte de las autoridades regulatorias, como la UIF o la CNBV.
 
 Un caso relevante es el fallo de la Suprema Corte de Justicia de la Nación (SCJN) en abril de 2026, que avaló el bloqueo de cuentas por la UIF sin orden judicial, lo que subraya la severidad de las consecuencias ante el incumplimiento de las normativas PLD.
 

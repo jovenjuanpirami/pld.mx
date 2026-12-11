@@ -89,7 +89,7 @@ Para más detalles sobre cómo implementar estas prácticas, puede consultar los
 | Activos virtuales | 1,500 UMA | 176,000 pesos |
 | Desarrollo inmobiliario | 3,210 UMA | 376,000 pesos |
 
-Los umbrales expresados en UMA proporcionan un marco claro para identificar cuándo una transacción debe ser reportada como actividad vulnerable bajo la LFPIORPI.
+Los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) expresados en UMA proporcionan un marco claro para identificar cuándo una transacción debe ser reportada como actividad vulnerable bajo la LFPIORPI.
 
 ## Conclusión estratégica
 

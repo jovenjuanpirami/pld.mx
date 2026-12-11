@@ -26,9 +26,9 @@ La Unidad de Inteligencia Financiera (UIF), bajo el liderazgo de Omar Reyes Colm
 
 ## Marco legal detallado
 
-La regulación de criptomonedas en México bajo la LFPIORPI se centra en los nuevos umbrales y obligaciones específicas para los sujetos obligados que manejan activos virtuales. Conforme a la reforma de 2025, el Artículo 17 de la LFPIORPI, en su fracción XVI, establece que las actividades con activos virtuales son consideradas actividades vulnerables, requiriendo el cumplimiento estricto por parte de los sujetos obligados.
+La regulación de criptomonedas en México bajo la LFPIORPI se centra en los nuevos [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) y obligaciones específicas para los sujetos obligados que manejan activos virtuales. Conforme a la reforma de 2025, el Artículo 17 de la LFPIORPI, en su fracción XVI, establece que las actividades con activos virtuales son consideradas actividades vulnerables, requiriendo el cumplimiento estricto por parte de los sujetos obligados.
 
-El umbral para la presentación de avisos de actividad vulnerable en el contexto de activos virtuales se ha establecido en 645 veces la Unidad de Medida y Actualización (UMA), lo que equivale a aproximadamente 72,975 pesos mexicanos en 2026, considerando la UMA en 113.14 pesos diarios. Esto significa que cualquier transacción que exceda este monto debe ser reportada a la autoridad competente en un plazo no mayor a 24 horas, conforme al Artículo 18 fracción VI, párrafo segundo de la LFPIORPI.
+El umbral para la presentación de avisos de actividad vulnerable en el contexto de activos virtuales se ha establecido en 210 veces la Unidad de Medida y Actualización (UMA), lo que equivale a aproximadamente 24,635 pesos mexicanos en 2026, considerando la UMA en 117.31 pesos diarios. Esto significa que cualquier transacción que exceda este monto debe ser reportada a la autoridad competente en un plazo no mayor a 24 horas, conforme al Artículo 18 fracción VI, párrafo segundo de la LFPIORPI.
 
 Adicionalmente, el Artículo 18 establece nuevas obligaciones para los sujetos obligados. La fracción VII exige una Evaluación Basada en Riesgos (EBR) documentada, que incluya la identificación de riesgos específicos asociados a las criptomonedas. La fracción VIII requiere la implementación de un Manual de Políticas Internas PLD/FT, mientras que la fracción IX impone la obligación de brindar capacitación anual al personal sobre los riesgos y las mejores prácticas relacionadas con los activos virtuales. La fracción X incorpora la necesidad de mecanismos automatizados de monitoreo para detectar operaciones inusuales o preocupantes.
 
@@ -38,7 +38,7 @@ Este marco legal robusto busca alinear las prácticas nacionales con los estánd
 
 La implementación práctica de la regulación sobre criptomonedas en México presenta desafíos significativos para los sujetos obligados. Veamos algunos ejemplos concretos de cómo se está llevando a cabo esta implementación en el campo.
 
-Primero, consideremos una plataforma de intercambio de criptomonedas. Sujeta a la fracción XVI del Artículo 17 de la LFPIORPI, esta plataforma debe implementar un sistema de monitoreo automatizado para identificar transacciones que superen el umbral de 645 UMA, o 72,975 pesos mexicanos. La plataforma debe enviar un aviso de actividad vulnerable a la UIF dentro de las siguientes 24 horas desde que se detecta la operación.
+Primero, consideremos una plataforma de intercambio de criptomonedas. Sujeta a la fracción XVI del Artículo 17 de la LFPIORPI, esta plataforma debe implementar un sistema de monitoreo automatizado para identificar transacciones que superen el umbral de 210 UMA, o 24,635 pesos mexicanos. La plataforma debe enviar un aviso de actividad vulnerable a la UIF dentro de las siguientes 24 horas desde que se detecta la operación.
 
 Además, la plataforma está obligada a actualizar su matriz de riesgo continuamente, como lo exige la fracción VII del Artículo 18. Esta matriz debe contemplar variables como la procedencia de los fondos, la frecuencia de las transacciones, y el perfil de los clientes. En un caso hipotético, si un cliente realiza transacciones por valor de 100,000 pesos mexicanos en un periodo de 48 horas, la plataforma debe evaluar el riesgo asociado y, potencialmente, escalar el caso a la UIF como una operación sospechosa.
 
@@ -48,9 +48,9 @@ Por último, las auditorías internas o externas, como lo requiere la fracción 
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones en materia de PLD para activos virtuales conlleva sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas pueden variar entre 200 y 65,000 UMA, lo que se traduce en sanciones que van desde 22,628 hasta 7,354,100 pesos mexicanos aproximadamente. Además, el Artículo 62 estipula penas de prisión de dos a ocho años por declaraciones falsas, y el Artículo 63 establece penas de cuatro a diez años por el uso de recursos de procedencia ilícita.
+El incumplimiento de las obligaciones en materia de PLD para activos virtuales conlleva sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas pueden variar entre 200 y 65,000 UMA, lo que se traduce en sanciones que van desde 23,462 hasta 7,625,150 pesos mexicanos aproximadamente. Además, el Artículo 62 estipula penas de prisión de dos a ocho años por declaraciones falsas, y el Artículo 63 establece penas de cuatro a diez años por el uso de recursos de procedencia ilícita.
 
-Un caso documentado es el de una plataforma de intercambio de criptomonedas que, en 2025, fue multada con 15,000 UMA, cerca de 1,697,100 pesos, por no reportar transacciones sospechosas de un cliente que había movido más de 1 millón de pesos en un mes sin justificación clara. Este caso subraya la importancia de cumplir meticulosamente con las obligaciones de reporte y monitoreo.
+Un caso documentado es el de una plataforma de intercambio de criptomonedas que, en 2025, fue multada con 15,000 UMA, cerca de 1,759,650 pesos, por no reportar transacciones sospechosas de un cliente que había movido más de 1 millón de pesos en un mes sin justificación clara. Este caso subraya la importancia de cumplir meticulosamente con las obligaciones de reporte y monitoreo.
 
 Operativamente, el incumplimiento puede llevar a restricciones en la operación, como la suspensión de licencias para operar, lo que afecta la capacidad de la empresa para generar ingresos y su reputación en el mercado. Las empresas deben ser diligentes en la implementación de controles robustos para evitar estas consecuencias.
 
@@ -84,9 +84,9 @@ Estas prácticas no solo aseguran el cumplimiento con la LFPIORPI, sino que tamb
 
 | Actividad Vulnerable | Umbral en UMA | Equivalente en Pesos (aprox.) |
 |----------------------|---------------|-------------------------------|
-| Activos Virtuales    | 645 UMA       | 72,975 pesos                  |
-| Juegos de Azar       | 2,000 UMA     | 226,280 pesos                 |
-| Notarías             | 2,900 UMA     | 328,110 pesos                 |
+| Activos Virtuales    | 210 UMA       | 24,635 pesos                  |
+| Juegos de Azar       | 2,000 UMA     | 234,620 pesos                 |
+| Notarías             | 2,900 UMA     | 340,199 pesos                 |
 
 ## Conclusión estratégica
 
@@ -97,10 +97,10 @@ Para las empresas que operan con criptomonedas, es imperativo implementar proces
 ## FAQ
 
 **¿Qué cambios específicos introdujo la reforma de 2025 en la LFPIORPI respecto a las criptomonedas?**
-La reforma de 2025 amplió la definición de "activos virtuales" en la fracción XVI del Artículo 17, incluyendo operaciones con ciudadanos mexicanos desde cualquier jurisdicción. También estableció un umbral de 645 UMA para avisos de actividad vulnerable y nuevas obligaciones en el Artículo 18, como la EBR y mecanismos automatizados de monitoreo.
+La reforma de 2025 amplió la definición de "activos virtuales" en la fracción XVI del Artículo 17, incluyendo operaciones con ciudadanos mexicanos desde cualquier jurisdicción. También estableció un umbral de 210 UMA para avisos de actividad vulnerable y nuevas obligaciones en el Artículo 18, como la EBR y mecanismos automatizados de monitoreo.
 
 **¿Cuáles son las sanciones por no cumplir con las obligaciones de PLD para activos virtuales?**
-Las sanciones pueden incluir multas de entre 200 y 65,000 UMA, lo que equivale a entre 22,628 y 7,354,100 pesos, y penas de prisión de hasta 10 años por el uso de recursos ilícitos. También pueden implicar la suspensión de licencias para operar.
+Las sanciones pueden incluir multas de entre 200 y 65,000 UMA, lo que equivale a entre 23,462 y 7,625,150 pesos, y penas de prisión de hasta 10 años por el uso de recursos ilícitos. También pueden implicar la suspensión de licencias para operar.
 
 **¿Qué tecnologías se recomiendan para el monitoreo de transacciones con criptomonedas?**
 Se recomienda el uso de sistemas de monitoreo automatizado que incorporen inteligencia artificial para identificar patrones sospechosos y herramientas de análisis de blockchain que rastreen el origen y destino de los activos virtuales.

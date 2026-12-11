@@ -28,7 +28,7 @@ La inclusión de los activos virtuales bajo la fracción XVI del Artículo 17 de
 
 El marco legal en torno a los activos virtuales en México se centra principalmente en la LFPIORPI. En particular, la inclusión de los activos virtuales como actividades vulnerables bajo la fracción XVI del Artículo 17 es un cambio crítico. Esta fracción establece que las instituciones que operan con activos virtuales deben cumplir con una serie de obligaciones específicas para mitigar el riesgo de lavado de dinero.
 
-Según el Artículo 18 de la misma ley, los sujetos obligados deben presentar un aviso de actividad vulnerable cuando el monto de la operación supere las 645 veces el valor diario de la Unidad de Medida y Actualización (UMA), lo cual equivale aproximadamente a 73,000 pesos mexicanos en 2026. Este aviso debe presentarse dentro de los primeros 17 días del mes siguiente a la operación.
+Según el Artículo 18 de la misma ley, los sujetos obligados deben presentar un aviso de actividad vulnerable cuando el monto de la operación alcance las 210 veces el valor diario de la Unidad de Medida y Actualización (UMA), lo cual equivale aproximadamente a 24,635 pesos mexicanos en 2026. Este aviso debe presentarse dentro de los primeros 17 días del mes siguiente a la operación.
 
 Además, la reforma de 2025 al Artículo 18 ha introducido nuevas obligaciones para los sujetos obligados que operan con activos virtuales. La Fracción VII exige una Evaluación Basada en Riesgos (EBR) documentada, mientras que la Fracción VIII requiere que se disponga de un Manual de Políticas Internas PLD/FT. Asimismo, se ha establecido la obligatoriedad de capacitar anualmente al personal (Fracción IX) y contar con mecanismos automatizados de monitoreo (Fracción X).
 
@@ -40,7 +40,7 @@ La implementación de estas regulaciones en la práctica requiere una serie de p
 
 1. **Identificación y verificación del cliente**: La plataforma debe realizar una debida diligencia del cliente (DDC) para cada nuevo usuario, asegurándose de verificar su identidad y evaluar su perfil de riesgo. Esto incluye la implementación de procedimientos de Know Your Customer (KYC) y Know Your Business (KYB) para identificar adecuadamente a los clientes y las empresas involucradas.
 
-2. **Monitoreo de transacciones**: Utilizando mecanismos automatizados como se requiere en la Fracción X del Artículo 18, la plataforma debe monitorear las transacciones en tiempo real para detectar patrones inusuales o sospechosos que puedan indicar actividades ilícitas. Esto puede incluir el uso de software especializado que identifique transacciones que superen umbrales predefinidos o que se realicen hacia jurisdicciones de alto riesgo.
+2. **Monitoreo de transacciones**: Utilizando mecanismos automatizados como se requiere en la Fracción X del Artículo 18, la plataforma debe monitorear las transacciones en tiempo real para detectar patrones inusuales o sospechosos que puedan indicar actividades ilícitas. Esto puede incluir el uso de software especializado que identifique transacciones que superen [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) predefinidos o que se realicen hacia jurisdicciones de alto riesgo.
 
 3. **Reporte de actividades sospechosas**: Si se detecta una operación preocupante, como lo define el Artículo 18 fracción VI, la plataforma debe informar a la UIF dentro de las 24 horas. Esto es crucial para permitir que las autoridades realicen las investigaciones pertinentes y tomen medidas oportunas.
 
@@ -86,7 +86,7 @@ Los sujetos obligados que desean no solo cumplir, sino también sobresalir en el
 
 | Obligación | Artículo y Fracción | Descripción | Umbral en UMA | Umbral en MXN |
 |------------|---------------------|-------------|---------------|---------------|
-| Aviso de actividad vulnerable | Art. 18 Fracc. VI | Reporte cuando operaciones superan el umbral | 645 UMA | ~73,000 MXN |
+| Aviso de actividad vulnerable | Art. 18 Fracc. VI | Reporte cuando operaciones superan el umbral | 210 UMA | ~73,000 MXN |
 | Evaluación Basada en Riesgos (EBR) | Art. 18 Fracc. VII | Documentación de riesgos y controles | N/A | N/A |
 | Capacitación anual | Art. 18 Fracc. IX | Formación obligatoria para el personal | N/A | N/A |
 | Auditoría PLD | Art. 18 Fracc. XI | Auditoría interna o externa de controles PLD | N/A | N/A |
@@ -103,7 +103,7 @@ La clave para los sujetos obligados es no solo cumplir con las normativas, sino 
    Un activo virtual, según la LFPIORPI, es cualquier representación digital de valor que puede transferirse o intercambiarse de forma electrónica y que se utiliza como medio de pago o de inversión. La inclusión de estas operaciones bajo la fracción XVI del Artículo 17 busca alinear las prácticas nacionales con las recomendaciones internacionales del GAFI, asegurando que las entidades que operan con estos activos implementen controles adecuados para prevenir el lavado de dinero.
 
 2. **¿Cómo afecta la ley a las plataformas de intercambio de criptomonedas?**
-   Las plataformas de intercambio están obligadas a implementar controles de debida diligencia del cliente, monitorear las transacciones, y reportar actividades sospechosas. Estas entidades deben presentar un aviso de actividad vulnerable cuando las transacciones superen 645 UMA, aproximadamente 73,000 pesos. El no cumplimiento puede resultar en sanciones severas, incluyendo multas y la revocación de licencias operativas.
+   Las plataformas de intercambio están obligadas a implementar controles de debida diligencia del cliente, monitorear las transacciones, y reportar actividades sospechosas. Estas entidades deben presentar un aviso de actividad vulnerable cuando las transacciones superen 210 UMA, aproximadamente 24,635 pesos. El no cumplimiento puede resultar en sanciones severas, incluyendo multas y la revocación de licencias operativas.
 
 3. **¿Cuáles son las sanciones por no cumplir con la LFPIORPI en materia de criptomonedas?**
    Las sanciones varían desde multas de 200 a 65,000 UMA, o 10 al 100 por ciento del valor de la operación, hasta penas de prisión de 2 a 10 años para quienes declaren falsamente o usen recursos de procedencia ilícita. Además de las sanciones financieras, el incumplimiento puede resultar en daños a la reputación y pérdida de licencias operativas.

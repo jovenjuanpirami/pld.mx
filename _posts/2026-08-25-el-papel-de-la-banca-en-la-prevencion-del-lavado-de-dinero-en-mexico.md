@@ -29,13 +29,13 @@ El papel de la banca en este escenario es doblemente crítico; además de ser un
 
 ## Marco legal detallado
 
-La LFPIORPI, en su artículo 17, enumera 16 fracciones de actividades vulnerables, de las cuales varias son de particular relevancia para el sector bancario. La Fracción XV, por ejemplo, se refiere a la operación de cuentas de depósito o crédito por montos superiores a 3,210 veces la UMA, lo que equivale aproximadamente a 363,346 pesos para el año 2026, considerando la UMA de 113.14 pesos diarios. La obligación de reportar estas operaciones bajo el Artículo 18 es clara e ineludible.
+La LFPIORPI, en su artículo 17, enumera 16 fracciones de actividades vulnerables, de las cuales varias son de particular relevancia para el sector bancario. La Fracción XV, por ejemplo, se refiere a la operación de cuentas de depósito o crédito por montos superiores a 3,210 veces la UMA, lo que equivale aproximadamente a 376,565 pesos para el año 2026, considerando la UMA de 117.31 pesos diarios. La obligación de reportar estas operaciones bajo el Artículo 18 es clara e ineludible.
 
 El Artículo 18 también se ha ampliado significativamente, pasando de 6 a 11 fracciones de obligaciones, lo que incluye la necesidad de mantener una Evaluación Basada en Riesgos (EBR) documentada. Esta evaluación debe integrar una matriz de riesgo que contemple factores tales como el tipo de cliente, productos, canales de distribución y ubicación geográfica, todos ellos ponderados para determinar el nivel de riesgo asociado.
 
 Además, la definición de beneficiario controlador, establecida en la fracción III del Artículo 3, reviste especial importancia para los bancos, dado que deben identificar y verificar no solo al titular de la cuenta, sino a cualquier individuo que ejerza control efectivo directo o indirecto sobre al menos el 25% del capital o los derechos de voto.
 
-El incumplimiento de estas obligaciones puede conllevar sanciones significativas. Según el Artículo 54, las multas pueden oscilar entre 200 y 65,000 veces la UMA, lo que se traduce en multas de aproximadamente 22,628 a 7,354,100 pesos. En casos extremos, se aplican sanciones penales conforme a los Artículos 62 y 63, que contemplan penas de prisión de hasta 8 años.
+El incumplimiento de estas obligaciones puede conllevar sanciones significativas. Según el Artículo 54, las multas pueden oscilar entre 200 y 65,000 veces la UMA, lo que se traduce en multas de aproximadamente 23,462 a 7,625,150 pesos. En casos extremos, se aplican sanciones penales conforme a los Artículos 62 y 63, que contemplan penas de prisión de hasta 8 años.
 
 ## Análisis práctico
 
@@ -45,7 +45,7 @@ Una práctica estándar es la segmentación de clientes basada en el riesgo, la 
 
 El uso de tecnología para la detección y reporte de operaciones inusuales es otro aspecto crítico. Los bancos están obligados a implementar mecanismos automatizados de monitoreo, como se establece en la Fracción X del Artículo 18, que emplean algoritmos avanzados para identificar patrones de comportamiento que puedan indicar actividades ilícitas. Estos sistemas son capaces de procesar grandes volúmenes de datos en tiempo real, permitiendo la generación de alertas que deben ser revisadas por los oficiales de cumplimiento.
 
-Consideremos un caso ilustrativo: si un banco detecta que un cliente ha realizado transacciones inusualmente grandes que no se alinean con su perfil de riesgo, como depósitos repetidos que suman más de 8,025 veces la UMA (aproximadamente 908,098 pesos), debe reportar un aviso de operación preocupante a la UIF dentro de las 24 horas, conforme al segundo párrafo de la Fracción VI del Artículo 18.
+Consideremos un caso ilustrativo: si un banco detecta que un cliente ha realizado transacciones inusualmente grandes que no se alinean con su perfil de riesgo, como depósitos repetidos que suman más de 8,025 veces la UMA (aproximadamente 941,413 pesos), debe reportar un aviso de operación preocupante a la UIF dentro de las 24 horas, conforme al segundo párrafo de la Fracción VI del Artículo 18.
 
 ## Riesgos y consecuencias
 
@@ -94,7 +94,7 @@ La definición ampliada de beneficiario controlador obliga a los bancos a identi
 
 **3. ¿Qué sanciones enfrentan los bancos por incumplir con la LFPIORPI?**
 
-Los bancos que incumplen con las obligaciones de la LFPIORPI pueden enfrentar sanciones que incluyen multas de 200 a 65,000 UMA, aproximadamente entre 22,628 y 7,354,100 pesos, dependiendo de la gravedad del incumplimiento. Además, pueden enfrentar sanciones penales si se determinan actividades ilícitas, lo que puede llevar a penas de prisión para los responsables.
+Los bancos que incumplen con las obligaciones de la LFPIORPI pueden enfrentar sanciones que incluyen multas de 200 a 65,000 UMA, aproximadamente entre 23,462 y 7,625,150 pesos, dependiendo de la gravedad del incumplimiento. Además, pueden enfrentar sanciones penales si se determinan actividades ilícitas, lo que puede llevar a penas de prisión para los responsables.
 
 **4. ¿Cómo pueden los bancos mejorar su monitoreo de operaciones sospechosas?**
 

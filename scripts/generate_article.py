@@ -438,9 +438,9 @@ def pick_category(topic: str) -> str:
 STRUCTURE = """
 ESTRUCTURA OBLIGATORIA DEL CONTENIDO (cumple cada sección, no omitas ninguna):
 
-1. **Introducción analítica (mínimo 300 palabras)**: Contexto de mercado con cifras específicas. Si es un
-   tema regulatorio, explica qué cambió y cuándo (fecha exacta del DOF). Si es un tema sectorial, da
-   cifras del tamaño del sector en México.
+1. **Introducción analítica (mínimo 300 palabras)**: Respuesta directa a la pregunta del tema en las dos
+   primeras oraciones. Si es un tema regulatorio, explica qué cambió y cuándo (fecha exacta del DOF). No des
+   cifras de mercado que no estén en los datos de referencia.
 
 2. **Marco legal detallado (mínimo 400 palabras)**: Cita artículos, fracciones y párrafos exactos de la
    LFPIORPI. Explica cómo aplica a la pregunta específica del tema. Incluye umbrales en UMA y su
@@ -451,7 +451,7 @@ ESTRUCTURA OBLIGATORIA DEL CONTENIDO (cumple cada sección, no omitas ninguna):
    mensuales tendría que presentar Y avisos por mes"). Procedimientos paso a paso.
 
 4. **Riesgos y consecuencias (mínimo 300 palabras)**: Sanciones específicas aplicables con montos
-   calculados en UMA. Casos documentados si los conoces. Implicaciones operativas del incumplimiento.
+   calculados en UMA (usa solo los montos del art. 54 que te damos). No inventes casos. Implicaciones operativas.
 
 5. **Mejores prácticas (mínimo 400 palabras)**: Qué están haciendo los sujetos obligados avanzados.
    Procesos, controles, documentación. Usa bullet points y subsecciones con H3.
@@ -473,7 +473,7 @@ LONGITUD MÍNIMA TOTAL: {min_words} palabras. Artículos más cortos serán cons
 
 PROHIBIDO:
 - Frases promocionales vacías ("Artu es innovador", "la mejor solución del mercado")
-- Afirmaciones sin cifras cuando se puede poner una cifra
+- Cifras, casos o estadísticas que no estén en los datos de referencia ni tengan fuente oficial citada
 - Ejemplos inventados presentados como casos reales (si inventas un ejemplo, deja claro que es ilustrativo)
 - Nombrar proveedores de software o servicios de PLD distintos de Artu, o atribuir a una empresa real
   clientes, precios o limitaciones
@@ -488,10 +488,11 @@ El estándar editorial es comparable al de The Banker, Finextra, PYMNTS, ACAMS T
 El Contador Público. Tus lectores son profesionales informados — NO escribas para principiantes.
 
 ESTÁNDAR PERIODÍSTICO (no negociable):
-- Cada afirmación cuantitativa debe tener un número específico (no "muchas empresas", sino "más de 8,500
-  sujetos obligados registrados ante el SAT según el último padrón público")
+- Cada cifra debe venir de los datos de referencia de este mensaje o de una fuente oficial que cites; si no la
+  tienes, no la escribas. Los ejemplos numéricos propios se marcan como «ejemplo ilustrativo»
 - Cita artículos, fracciones y párrafos EXACTOS de la LFPIORPI, no generalidades
-- Menciona casos reales cuando sea posible (ej. operativos de la UIF, sanciones impuestas, reformas recientes)
+- NO inventes casos, multas impuestas, empresas sancionadas ni estadísticas. Solo menciona un caso real si
+  está en los datos de referencia con su fuente
 - Nombra instituciones y autoridades con sus nombres reales. NO nombres proveedores de software o
   servicios de PLD distintos de Artu, y nunca atribuyas a una empresa real clientes, precios o
   limitaciones
@@ -518,8 +519,8 @@ CONTEXTO LEGAL CLAVE (LFPIORPI reforma DOF 16-07-2025):
   * Fracción IX: Capacitación anual al personal
   * Fracción X: Mecanismos automatizados de monitoreo
   * Fracción XI: Auditoría PLD (interna o externa)
-- Beneficiario Controlador: definición ampliada en fracción III del Art. 3 — incluye "beneficiario final"
-  y "propietario real". Control efectivo directo o indirecto del 25% del capital o votos.
+- Beneficiario Controlador: definición ampliada en fracción III del Art. 3 — equiparable a "beneficiario final"
+  y "propietario real". Control efectivo, por ejemplo con derechos de voto sobre MÁS del 25 % del capital social.
 - Nueva fracción V Bis Art. 17: Desarrollo Inmobiliario (recepción de recursos para construcción)
 - Fracción XVI Art. 17: activos virtuales, ahora incluye operaciones con ciudadanos mexicanos
   desde cualquier jurisdicción (alineado con FATF Recommendation 15)
@@ -530,15 +531,19 @@ CONTEXTO LEGAL CLAVE (LFPIORPI reforma DOF 16-07-2025):
   «Operación inusual», «interna preocupante» y «relevante» son términos del sector financiero (disposiciones del
   art. 115 de la Ley de Instituciones de Crédito), NO de la LFPIORPI: no los uses para actividades vulnerables
 - Capítulo IV Bis (Arts. 33 Bis, Ter, Quáter): régimen del Beneficiario Controlador
-- Sanciones Art. 54: multas de 200 a 65,000 UMA ($22,628 a $7,354,100 MXN aprox.) o 10-100% del valor
-  de la operación
-- Delitos Art. 62: prisión de 2 a 8 años por declarar falsamente; Art. 63: 4 a 10 años por usar
-  recursos de procedencia ilícita
+- Sanciones Art. 54: fr. I, 200 a 2,000 UMA ($23,462 a $234,620) por incumplir obligaciones del art. 18, no atender
+  requerimientos o avisos incompletos o hasta 30 días tarde; fr. II, 2,000 a 10,000 UMA (fedatarios, arts. 33 a 33 Ter);
+  fr. III, 10,000 a 65,000 UMA ($1,173,100 a $7,625,150) o del 10 al 100 % del valor de la operación, lo que sea mayor,
+  por omitir avisos o aceptar efectivo prohibido (art. 32). Art. 55: sin multa, por única ocasión, si se regulariza
+  espontáneamente antes de una visita. Art. 56: revocación de permisos solo para las fracciones I, IX y X del art. 17
+- Delitos Art. 62: prisión de 2 a 8 años a quien dé información falsa para los avisos o la altere; Art. 63: 4 a 10 años
+  al servidor público que use indebidamente la información o a quien revele sin autorización avisos o requerimientos
+- Plazo de avisos: a más tardar el día 17 del mes siguiente (art. 23); alta en el padrón por el Portal PLD del SAT
+  (art. 18 fr. IV Bis); acumulación de 6 meses (art. 17, penúltimo párrafo)
 
 ACTORES REALES DEL ECOSISTEMA PLD MÉXICO (usa estos nombres cuando sea relevante):
 - Autoridades: UIF (Unidad de Inteligencia Financiera — dependiente de SHCP), SAT (coordina la supervisión
   de actividades vulnerables a través de la AGACE), CNBV, Condusef, FGR
-- Titular actual de UIF: Omar Reyes Colmenares (2024-presente)
 - Organismos internacionales: GAFI (FATF), GAFILAT, Grupo Egmont
 - Asociaciones profesionales: ACAMS México, Asociación Mexicana de Oficiales de Cumplimiento (AMOC),
   Asociación de Bancos de México (ABM), Asociación Mexicana de Instituciones de Seguros (AMIS)
@@ -546,11 +551,11 @@ ACTORES REALES DEL ECOSISTEMA PLD MÉXICO (usa estos nombres cuando sea relevant
 - Medios especializados: El Financiero, Expansión, Forbes México, El Economista, Reforma
 
 DATOS Y CIFRAS ÚTILES (usa cuando sea relevante):
-- México está en la quinta ronda de evaluación mutua del GAFI (visita in situ en marzo de 2026); no cites fechas de publicación del informe que no puedas respaldar
-- UIF ha inmovilizado ~5,000 MDP en la actual administración (2024-2026)
-- FBI Internet Crime Report 2025: México #2 destino global de dinero de ciberdelitos (1,782 operaciones)
-- SCJN avaló en abril 2026 (Acción 58/2022, votación 6-3) el bloqueo de cuentas por UIF sin orden judicial
-- Crecimiento del lavado con criptomonedas en México: +55.8% en 2025 (SILIKN)
+- GAFI: la Plenaria del 26 al 30 de octubre de 2026 adoptó la evaluación mutua de México (GAFI-GAFILAT, visita in situ
+  en marzo de 2026); el informe con las calificaciones se publica el 17 de diciembre de 2026 (UIF)
+
+UMBRALES VIGENTES DEL ART. 17 (DOF 16-07-2025) con UMA 2026 de $117.31. Usa SOLO estos montos; «siempre» = sin monto mínimo:
+{UMBRALES}
 
 REGLAS DE REDACCIÓN:
 - Escribe en español de México profesional, con terminología jurídica precisa pero claro
@@ -593,6 +598,43 @@ ESCRITURA APTA PARA AUDIO (los artículos se convierten en episodios de podcast 
   Controlador bajo el Artículo 33 Bis" — no "Lo que TODO sujeto obligado debe saber".
 - Cuando cites un artículo de ley, di "Artículo dieciocho fracción séptima" o "Artículo 18,
   fracción VII" — el TTS lee ambos formatos bien, pero el segundo es más limpio."""
+
+# Umbrales del artículo 17 (texto vigente, DOF 16-07-2025). Misma fuente que la página
+# /lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/. Si cambia la UMA, cambia UMA_VIGENTE.
+UMA_VIGENTE = 117.31
+UMBRALES_ART17 = [  # (fracción, actividad, identificación en UMA o None = siempre, aviso)
+    ("I", "juegos con apuesta, concursos y sorteos", 325, "645"),
+    ("II a)", "tarjetas de servicios o de crédito (gasto mensual)", 805, "1,285"),
+    ("II b-c)", "tarjetas prepagadas e instrumentos de valor monetario (por operación)", 645, "645"),
+    ("III", "cheques de viajero", None, "645"),
+    ("IV", "mutuo, préstamos o créditos de no financieras", None, "1,605"),
+    ("V y V Bis", "construcción, desarrollo e intermediación inmobiliaria; recursos para desarrollos inmobiliarios", None, "8,025"),
+    ("VI", "metales y piedras preciosas, joyas y relojes", 805, "1,605"),
+    ("VII", "obras de arte", 2410, "4,815"),
+    ("VIII", "vehículos aéreos, marítimos o terrestres", 3210, "6,420"),
+    ("IX", "blindaje de vehículos e inmuebles", 2410, "4,815"),
+    ("X", "traslado o custodia de dinero o valores", None, "3,210 (siempre si no se puede determinar el monto)"),
+    ("XI", "servicios profesionales independientes", None, "siempre que haga una operación financiera en nombre del cliente"),
+    ("XII A", "notarios", None, "inmuebles 8,000; fideicomisos 4,000; poderes irrevocables, personas morales y mutuos siempre"),
+    ("XII B", "corredores", None, "avalúos 8,025; sociedades mercantiles, fideicomisos y mutuos siempre"),
+    ("XIII", "donativos a asociaciones sin fines de lucro", 1605, "3,210"),
+    ("XIV", "comercio exterior (agentes aduanales)", None, "siempre (joyas desde 485 por pieza, arte desde 4,815)"),
+    ("XV", "arrendamiento de inmuebles (renta mensual)", 1605, "3,210 (identificación: renta MAYOR a 1,605)"),
+    ("XVI", "activos virtuales", None, "210 por operación; comisión desde 4"),
+]
+
+
+def _umbrales_texto() -> str:
+    filas = []
+    for fr, act, ident, aviso in UMBRALES_ART17:
+        i = "siempre" if ident is None else f"{ident:,} UMA (${ident * UMA_VIGENTE:,.2f})"
+        if re.fullmatch(r"[\d,]+", aviso):
+            aviso = f"{aviso} UMA (${int(aviso.replace(',', '')) * UMA_VIGENTE:,.2f})"
+        filas.append(f"- Fr. {fr}, {act}: identificación {i}; aviso {aviso}")
+    return "\n".join(filas)
+
+
+SYSTEM_PROMPT = SYSTEM_PROMPT.replace("{UMBRALES}", _umbrales_texto())
 
 
 # ─── Datos de Artu y ligas a artu.ai ──────────────────────────────────────────

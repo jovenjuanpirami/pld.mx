@@ -34,7 +34,7 @@ El Artículo 18, en su nueva configuración, detalla once fracciones de obligaci
 
 Para contextualizar la importancia de la EBR, es crucial entender que esta herramienta permite a las empresas hacer un uso eficiente de sus recursos al enfocarse en las áreas de mayor riesgo. Por ejemplo, un casino que maneja grandes volúmenes de efectivo en zonas turísticas de alto riesgo deberá tener controles más estrictos en comparación con una empresa de servicios profesionales con exposición limitada a transacciones en efectivo.
 
-El umbral para la identificación de actividades vulnerables se expresa ahora en veces del Valor Diario de la Unidad de Medida y Actualización (UMA), que para 2026 se establece en 113.14 pesos mexicanos. Esto significa que actividades como la compra-venta de bienes inmuebles o la comercialización de vehículos aéreos, marítimos y terrestres, entre otras, deben ser evaluadas bajo estos parámetros para determinar el nivel de riesgo inherente y residual.
+El umbral para la identificación de actividades vulnerables se expresa ahora en veces del Valor Diario de la Unidad de Medida y Actualización (UMA), que para 2026 se establece en 117.31 pesos mexicanos. Esto significa que actividades como la compra-venta de bienes inmuebles o la comercialización de vehículos aéreos, marítimos y terrestres, entre otras, deben ser evaluadas bajo estos parámetros para determinar el nivel de riesgo inherente y residual.
 
 ## Análisis práctico
 
@@ -68,7 +68,7 @@ Un ejemplo concreto podría ser una compañía de criptomonedas que, debido al a
 
 ## Riesgos y consecuencias
 
-El incumplimiento de la obligación de realizar una Evaluación Basada en Riesgos puede acarrear sanciones severas para los sujetos obligados. Según el Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 veces la UMA, lo que equivale aproximadamente a entre 22,628 y 7,354,100 pesos mexicanos.
+El incumplimiento de la obligación de realizar una Evaluación Basada en Riesgos puede acarrear sanciones severas para los sujetos obligados. Según el Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 veces la UMA, lo que equivale aproximadamente a entre 23,462 y 7,625,150 pesos mexicanos.
 
 Además de las sanciones económicas, las empresas que no implementen adecuadamente una EBR se enfrentan a riesgos operativos y reputacionales. La falta de controles efectivos puede resultar en la participación inadvertida en esquemas de lavado de dinero, lo que puede llevar a investigaciones por parte de la UIF y otras autoridades, así como al bloqueo de cuentas sin orden judicial, tal como fue avalado por la Suprema Corte de Justicia de la Nación (SCJN) en abril de 2026.
 
@@ -126,7 +126,7 @@ No, la EBR documentada y el Manual de Políticas Internas son documentos separad
 
 **¿Cómo determina la autoridad el monto de las sanciones por incumplimiento de la EBR?**
 
-La autoridad determina el monto de las sanciones basándose en la gravedad del incumplimiento, el grado de negligencia, el impacto en el sistema financiero y el historial de cumplimiento previo de la entidad. Las sanciones pueden variar de 200 a 65,000 veces la UMA, según el Artículo 54 de la LFPIORPI, lo cual se traduce en multas que oscilan entre 22,628 y 7,354,100 pesos mexicanos.
+La autoridad determina el monto de las sanciones basándose en la gravedad del incumplimiento, el grado de negligencia, el impacto en el sistema financiero y el historial de cumplimiento previo de la entidad. Las sanciones pueden variar de 200 a 65,000 veces la UMA, según el Artículo 54 de la LFPIORPI, lo cual se traduce en multas que oscilan entre 23,462 y 7,625,150 pesos mexicanos.
 
 **¿Qué papel juega la capacitación del personal en la EBR?**
 

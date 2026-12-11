@@ -28,11 +28,11 @@ La EBR no solo refuerza la detección y mitigación de riesgos, sino que tambié
 
 La LFPIORPI y su reforma de 2025 reconfiguran las obligaciones de los sujetos obligados, particularmente mediante la inclusión de la Evaluación Basada en Riesgos en el Artículo 18, fracción VII. Esta disposición exige que los sujetos obligados realicen una evaluación documentada de los riesgos asociados con sus actividades, clientes y productos, asegurando un enfoque integral y proactivo en la mitigación de riesgos de lavado de dinero.
 
-En términos de umbrales, la LFPIORPI ha adoptado el valor de la Unidad de Medida y Actualización (UMA) como referencia, lo que en 2026 equivale a $113.14 MXN diarios. Las actividades vulnerables, como las señaladas en el Artículo 17, deben ser evaluadas no solo en función de los montos involucrados sino también del perfil de riesgo de los clientes, lo que implica un análisis detallado de su comportamiento transaccional y posibles vínculos con actividades ilícitas.
+En términos de umbrales, la LFPIORPI ha adoptado el valor de la Unidad de Medida y Actualización (UMA) como referencia, lo que en 2026 equivale a $117.31 MXN diarios. Las actividades vulnerables, como las señaladas en el Artículo 17, deben ser evaluadas no solo en función de los montos involucrados sino también del perfil de riesgo de los clientes, lo que implica un análisis detallado de su comportamiento transaccional y posibles vínculos con actividades ilícitas.
 
 Por ejemplo, la nueva fracción VII del Artículo 18 obliga a los sujetos a mantener actualizada una matriz de riesgo que contemple factores como la naturaleza del negocio, la ubicación geográfica, el tipo de productos ofrecidos y la tipología de los clientes. Esta matriz debe estar respaldada por un manual de políticas internas, como exige la fracción VIII, y ser objeto de auditoría regular, ya sea interna o externa, según la fracción XI.
 
-La implementación de la EBR es crítica para estar en conformidad con el régimen regulatorio y evitar sanciones que pueden oscilar entre 200 y 65,000 UMA, lo que representa multas de entre 22,628 y 7,354,100 pesos mexicanos. Ahora, exploremos cómo se implementa esta obligación en la práctica.
+La implementación de la EBR es crítica para estar en conformidad con el régimen regulatorio y evitar sanciones que pueden oscilar entre 200 y 65,000 UMA, lo que representa multas de entre 23,462 y 7,625,150 pesos mexicanos. Ahora, exploremos cómo se implementa esta obligación en la práctica.
 
 ## Análisis práctico
 

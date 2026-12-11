@@ -30,7 +30,7 @@ La LFPIORPI, junto con su reglamento reformado en marzo de 2026, establece un ma
 
 El Artículo 18 de la LFPIORPI, reformado en 2025, ahora incluye once fracciones de obligaciones. Específicamente, las fracciones VII y IX destacan la necesidad de una Evaluación Basada en Riesgos (EBR) documentada y la capacitación anual al personal, elementos críticos en el proceso de KYB. Estos cambios reflejan un enfoque más proactivo hacia la gestión de riesgos asociados con personas morales.
 
-Los umbrales de reporte y verificación se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 113.14 pesos mexicanos. Por ejemplo, para las actividades vulnerables como la compraventa de bienes raíces, el umbral de reporte es de 8,025 UMA, lo que equivale a aproximadamente novecientos mil pesos mexicanos.
+Los umbrales de reporte y verificación se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 117.31 pesos mexicanos. Por ejemplo, para las actividades vulnerables como la compraventa de bienes raíces, el umbral de reporte es de 8,025 UMA, lo que equivale a aproximadamente novecientos mil pesos mexicanos.
 
 El Artículo 3 fracción III de la LFPIORPI amplía la definición de beneficiario controlador, incluyendo a aquellos con control efectivo directo o indirecto del 25% del capital o votos de una entidad. Esta definición es crucial para el KYB, ya que obliga a los sujetos obligados a identificar no solo a los representantes legales, sino también a los propietarios reales de las entidades con las que tratan.
 
@@ -52,7 +52,7 @@ El proceso de KYB puede desglosarse en varios pasos clave:
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de KYB puede acarrear severas sanciones para los sujetos obligados. Conforme al Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 UMA, es decir, entre 22,628 y 7,354,100 pesos mexicanos aproximadamente. Además de las sanciones económicas, el incumplimiento puede resultar en daños reputacionales significativos, pérdida de licencias operativas y hasta consecuencias penales para los responsables.
+El incumplimiento de las obligaciones de KYB puede acarrear severas sanciones para los sujetos obligados. Conforme al Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 UMA, es decir, entre 23,462 y 7,625,150 pesos mexicanos aproximadamente. Además de las sanciones económicas, el incumplimiento puede resultar en daños reputacionales significativos, pérdida de licencias operativas y hasta consecuencias penales para los responsables.
 
 Un caso documentado es el de una empresa de servicios financieros que fue sancionada con 750,000 pesos por no identificar adecuadamente al beneficiario controlador de sus clientes corporativos. Este caso subraya la importancia de una correcta implementación de los procedimientos KYB para evitar sanciones y mantener la integridad operativa.
 

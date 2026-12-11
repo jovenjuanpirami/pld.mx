@@ -26,7 +26,7 @@ México enfrenta desafíos únicos debido a su posición geográfica y económic
 
 La LFPIORPI, reformada el 16 de julio de 2025, es el pilar normativo para la prevención del lavado de dinero en México. El Artículo 17 enumera 16 fracciones de actividades vulnerables, destacando la nueva fracción V Bis que incluye el desarrollo inmobiliario. En el ámbito internacional, el Artículo 18 introduce obligaciones que refuerzan la cooperación transfronteriza, tales como la fracción VII sobre Evaluación Basada en Riesgos (EBR) documentada, y la fracción XI que exige auditorías PLD internas o externas.
 
-Los umbrales para avisos de actividades vulnerables ahora se expresan en veces la Unidad de Medida y Actualización (UMA), con la UMA 2026 establecida en $113.14 MXN diarios. Por ejemplo, para operaciones con activos virtuales, la fracción XVI del Artículo 17 impone un umbral de 645 UMA, aproximadamente 72,960 pesos, para la detección de posibles actividades ilícitas.
+Los umbrales para avisos de actividades vulnerables ahora se expresan en veces la Unidad de Medida y Actualización (UMA), con la UMA 2026 establecida en $117.31 MXN diarios. Por ejemplo, para operaciones con activos virtuales, la fracción XVI del Artículo 17 impone un umbral de 645 UMA, aproximadamente 75,665 pesos, para la detección de posibles actividades ilícitas.
 
 El Artículo 33 Bis introduce el régimen del Beneficiario Controlador, clave para la cooperación internacional, ya que facilita el intercambio de información sobre quién realmente controla las entidades. Esta fracción exige a los sujetos obligados identificar, verificar y reportar a los beneficiarios controladores, quienes tienen control efectivo directo o indirecto de al menos el 25% del capital o votos.
 
@@ -36,11 +36,11 @@ La implementación práctica de la cooperación internacional en PLD desde Méxi
 
 Por ejemplo, una empresa financiera que realiza transacciones con contrapartes en jurisdicciones de alto riesgo debe aplicar una DDC (debida diligencia del cliente) intensificada. Esto incluye la identificación del beneficiario controlador conforme al Artículo 33 Bis y el reporte de operaciones inusuales dentro de las 24 horas, según el Artículo 18, fracción VI, párrafo segundo. La empresa debe también implementar un sistema automatizado de monitoreo para detectar patrones sospechosos, como se indica en la fracción X del mismo artículo.
 
-En el caso de las actividades inmobiliarias, una desarrolladora que recibe más de 2.5 millones de pesos para una construcción debe presentar avisos por cada operación que exceda este umbral, ajustado a 22,628 pesos según el valor UMA 2026. Esto no solo asegura el cumplimiento interno, sino que también facilita la cooperación internacional al compartir información sobre transacciones sospechosas con organismos extranjeros.
+En el caso de las actividades inmobiliarias, una desarrolladora que recibe más de 2.5 millones de pesos para una construcción debe presentar avisos por cada operación que exceda este umbral, ajustado a 23,462 pesos según el valor UMA 2026. Esto no solo asegura el cumplimiento interno, sino que también facilita la cooperación internacional al compartir información sobre transacciones sospechosas con organismos extranjeros.
 
 ## Riesgos y Consecuencias
 
-El incumplimiento de las obligaciones en PLD conlleva sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 UMA, equivalentes a entre 22,628 y 7,354,100 pesos aproximadamente. Además, declarar falsamente para encubrir operaciones ilícitas puede resultar en penas de prisión de 2 a 8 años, conforme al Artículo 62.
+El incumplimiento de las obligaciones en PLD conlleva sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 UMA, equivalentes a entre 23,462 y 7,625,150 pesos aproximadamente. Además, declarar falsamente para encubrir operaciones ilícitas puede resultar en penas de prisión de 2 a 8 años, conforme al Artículo 62.
 
 Un caso documentado es el operativo de la UIF contra una empresa que omitió reportar transacciones sospechosas, resultando en una multa de 30,000 UMA, cerca de 3.3 millones de pesos. Esto subraya la importancia de cumplir con las obligaciones de reporte para evitar sanciones financieras y penales.
 
@@ -64,8 +64,8 @@ Para maximizar la efectividad de la cooperación internacional en PLD, los sujet
 
 | Actividad Vulnerable                  | Umbral (UMA) | Umbral en Pesos (aprox) |
 |---------------------------------------|--------------|-------------------------|
-| Activos Virtuales                     | 645          | 72,960                  |
-| Desarrollo Inmobiliario               | 2000         | 226,280                 |
+| Activos Virtuales                     | 645          | 75,665                  |
+| Desarrollo Inmobiliario               | 2000         | 234,620                 |
 | Juegos y Sorteos                      | 325          | 36,448                  |
 
 Esta tabla destaca algunos de los umbrales clave para las actividades vulnerables según la LFPIORPI, facilitando la comprensión de las obligaciones en términos monetarios.
