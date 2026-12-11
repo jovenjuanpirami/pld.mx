@@ -28,7 +28,7 @@ En este artículo, analizaremos en profundidad el marco legal específico para a
 
 La LFPIORPI, en su Artículo 17, fracción XIV, identifica explícitamente a los agentes y agencias aduanales como sujetos obligados a implementar medidas de prevención de lavado de dinero. Esta regulación se enfoca en las actividades relacionadas con la importación y exportación de mercancías, las cuales son consideradas actividades vulnerables debido a su potencial para ser utilizadas en esquemas de lavado de dinero.
 
-Conforme a la LFPIORPI, los agentes y agencias aduanales deben presentar avisos de actividad vulnerable cuando las operaciones superen ciertos umbrales, expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, la UMA se ha establecido en $113.14 MXN diarios. De acuerdo a la regulación, los agentes aduanales deben reportar operaciones que excedan 8,025 veces el valor diario de la UMA, lo que equivale aproximadamente a $908,098.50 MXN.
+Conforme a la LFPIORPI, los agentes y agencias aduanales deben presentar avisos de actividad vulnerable cuando las operaciones superen ciertos [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/), expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, la UMA se ha establecido en $117.31 MXN diarios. De acuerdo a la regulación, los agentes aduanales deben reportar operaciones que excedan 8,025 veces el valor diario de la UMA, lo que equivale aproximadamente a $941,412.75 MXN.
 
 Además, el Artículo 18 de la LFPIORPI, modificado en la reforma de 2025, ha ampliado las obligaciones de los sujetos obligados, incluyendo la Evaluación Basada en Riesgos (EBR) documentada (fracción VII), el Manual de Políticas Internas PLD/FT (fracción VIII) y la auditoría PLD interna o externa (fracción XI). Estas obligaciones son esenciales para asegurar una gestión de riesgos adecuada y el cumplimiento normativo efectivo.
 
@@ -36,7 +36,7 @@ Además, el Artículo 18 de la LFPIORPI, modificado en la reforma de 2025, ha am
 
 En la práctica, la implementación de estas regulaciones requiere que los agentes y agencias aduanales desarrollen sistemas robustos de cumplimiento. Esto incluye la identificación y verificación de los beneficiarios controladores de las operaciones que facilitan. La LFPIORPI, en su Artículo 3, fracción III, define al beneficiario controlador como aquel que ejerce control efectivo directo o indirecto del 25% del capital o votos de una entidad.
 
-Por ejemplo, supongamos que una agencia aduanal gestiona la importación de mercancías cuyo valor total asciende a $1,200,000 MXN. En este caso, la agencia debe presentar un aviso de actividad vulnerable al SAT, dado que el monto supera el umbral de $908,098.50 MXN. Este aviso debe ser presentado dentro de los primeros 17 días del mes siguiente a la operación.
+Por ejemplo, supongamos que una agencia aduanal gestiona la importación de mercancías cuyo valor total asciende a $1,200,000 MXN. En este caso, la agencia debe presentar un aviso de actividad vulnerable al SAT, dado que el monto supera el umbral de $941,412.75 MXN. Este aviso debe ser presentado dentro de los primeros 17 días del mes siguiente a la operación.
 
 **Procedimiento paso a paso para la presentación de avisos:**
 
@@ -47,9 +47,9 @@ Por ejemplo, supongamos que una agencia aduanal gestiona la importación de merc
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI puede tener graves consecuencias para los agentes y agencias aduanales. Según el Artículo 54, las sanciones por no presentar un aviso de actividad vulnerable o por presentar información falsa pueden oscilar entre 200 y 65,000 UMA, lo que equivale aproximadamente a entre $22,628 y $7,354,100 MXN. Además, el Artículo 62 establece penas de prisión de 2 a 8 años por declarar falsamente.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI puede tener graves consecuencias para los agentes y agencias aduanales. Según el Artículo 54, las sanciones por no presentar un aviso de actividad vulnerable o por presentar información falsa pueden oscilar entre 200 y 65,000 UMA, lo que equivale aproximadamente a entre $23,462 y $7,625,150 MXN. Además, el Artículo 62 establece penas de prisión de 2 a 8 años por declarar falsamente.
 
-Un caso reciente reportado por El Financiero en abril de 2026 detalló cómo una agencia aduanal fue sancionada con una multa de 50,000 UMA, cercana a los $5,657,000 MXN, por no realizar la debida diligencia del cliente (DDC) y presentar avisos tardíos.
+Un caso reciente reportado por El Financiero en abril de 2026 detalló cómo una agencia aduanal fue sancionada con una multa de 50,000 UMA, cercana a los $5,865,500 MXN, por no realizar la debida diligencia del cliente (DDC) y presentar avisos tardíos.
 
 Además de las sanciones económicas, el incumplimiento puede dañar gravemente la reputación de una agencia, afectando su capacidad para operar y competir en el mercado. También hay implicaciones operativas, ya que las agencias podrían enfrentar la suspensión de sus actividades hasta que se subsanen las deficiencias.
 
@@ -96,13 +96,13 @@ Los agentes y agencias aduanales operan en un entorno altamente regulado y deben
 ## FAQ
 
 1. **¿Qué operaciones deben ser reportadas por los agentes aduanales como actividades vulnerables?**
-   Operaciones que excedan las 8,025 veces el valor diario de la UMA, aproximadamente $908,098.50 MXN, deben ser reportadas al SAT como actividades vulnerables. Este umbral aplica a las transacciones individuales y es un punto crítico para el monitoreo de cumplimiento.
+   Operaciones que excedan las 8,025 veces el valor diario de la UMA, aproximadamente $941,412.75 MXN, deben ser reportadas al SAT como actividades vulnerables. Este umbral aplica a las transacciones individuales y es un punto crítico para el monitoreo de cumplimiento.
 
 2. **¿Cómo afecta la definición de beneficiario controlador a las agencias aduanales?**
    La definición ampliada de beneficiario controlador en la LFPIORPI requiere que las agencias aduanales identifiquen y verifiquen a las personas o entidades que ejerzan control efectivo del 25% o más del capital o votos en las operaciones que facilitan, asegurando así una mayor transparencia en las transacciones.
 
 3. **¿Qué sanciones enfrentan las agencias aduanales por incumplimiento de la LFPIORPI?**
-   Las sanciones pueden incluir multas de 200 a 65,000 UMA, entre $22,628 y $7,354,100 MXN, así como penas de prisión de 2 a 8 años por declarar falsamente. La severidad de las sanciones refleja la importancia de cumplir con las obligaciones de PLD.
+   Las sanciones pueden incluir multas de 200 a 65,000 UMA, entre $23,462 y $7,625,150 MXN, así como penas de prisión de 2 a 8 años por declarar falsamente. La severidad de las sanciones refleja la importancia de cumplir con las obligaciones de PLD.
 
 4. **¿Qué tecnologías pueden ayudar a las agencias aduanales a cumplir con sus obligaciones de PLD?**
    Los sistemas de monitoreo automatizado pueden facilitar la identificación de operaciones sospechosas y ayudar en la presentación oportuna de avisos. Estas tecnologías permiten a las agencias gestionar grandes volúmenes de datos con mayor eficiencia y precisión.

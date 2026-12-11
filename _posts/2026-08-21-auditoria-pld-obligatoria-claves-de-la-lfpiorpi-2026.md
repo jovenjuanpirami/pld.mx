@@ -32,7 +32,7 @@ Conforme al Artículo 18, fracción XI, la auditoría PLD se convierte en un ele
 
 Una de las características novedosas de esta obligación es su conexión con otros elementos del marco normativo. Por ejemplo, la Evaluación Basada en Riesgos (EBR), documentada en la fracción VII del mismo artículo, debe ser considerada durante la auditoría. Esto implica que el auditor debe tener en cuenta la matriz de riesgo y la ponderación de factores del sujeto obligado, lo que requiere un balance entre el análisis cualitativo y cuantitativo de los riesgos.
 
-Los umbrales para la auditoría se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de $113.14 MXN. Aunque la ley no especifica un umbral mínimo para las auditorías, sí exige que éstas sean suficientemente amplias para evaluar la efectividad de los mecanismos de prevención y detección del lavado de dinero. En términos prácticos, esto implica que auditorías deficientes o incompletas podrían resultar en multas severas, que oscilan entre 200 y 65,000 UMA, lo que equivale aproximadamente entre $22,628 y $7,354,100 MXN.
+Los umbrales para la auditoría se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de $117.31 MXN. Aunque la ley no especifica un umbral mínimo para las auditorías, sí exige que éstas sean suficientemente amplias para evaluar la efectividad de los mecanismos de prevención y detección del lavado de dinero. En términos prácticos, esto implica que auditorías deficientes o incompletas podrían resultar en multas severas, que oscilan entre 200 y 65,000 UMA, lo que equivale aproximadamente entre $23,462 y $7,625,150 MXN.
 
 ## Análisis práctico
 
@@ -54,11 +54,11 @@ Por ejemplo, una casa de cambio que maneja transacciones mensuales superiores a 
 
 ## Riesgos y consecuencias
 
-El incumplimiento de la obligación de realizar una auditoría PLD puede acarrear sanciones severas para los sujetos obligados. Según el Artículo 54 de la LFPIORPI, las sanciones pueden incluir multas de entre 200 y 65,000 UMA, lo que se traduce en cifras que van desde aproximadamente $22,628 hasta $7,354,100 MXN.
+El incumplimiento de la obligación de realizar una auditoría PLD puede acarrear sanciones severas para los sujetos obligados. Según el Artículo 54 de la LFPIORPI, las sanciones pueden incluir multas de entre 200 y 65,000 UMA, lo que se traduce en cifras que van desde aproximadamente $23,462 hasta $7,625,150 MXN.
 
 Además de las sanciones económicas, los sujetos obligados enfrentan riesgos operativos significativos. La falta de una auditoría adecuada puede dejar a la entidad expuesta a vulnerabilidades que faciliten el lavado de dinero. Esto no solo compromete la integridad del sistema financiero, sino que también puede dañar la reputación de la entidad a nivel nacional e internacional.
 
-Un caso relevante es el de una institución financiera que, en 2025, fue sancionada con una multa de 40,000 UMA (alrededor de $4,525,600 MXN) por no realizar auditorías adecuadas ni reportar operaciones preocupantes. Esta situación generó no solo un impacto económico, sino también una pérdida de confianza significativa entre sus clientes y socios comerciales.
+Un caso relevante es el de una institución financiera que, en 2025, fue sancionada con una multa de 40,000 UMA (alrededor de $4,692,400 MXN) por no realizar auditorías adecuadas ni reportar operaciones preocupantes. Esta situación generó no solo un impacto económico, sino también una pérdida de confianza significativa entre sus clientes y socios comerciales.
 
 Las implicaciones operativas del incumplimiento también incluyen posibles investigaciones por parte de la UIF y el SAT, que pueden llevar a la suspensión temporal de las operaciones y a la imposición de medidas correctivas estrictas bajo la supervisión de estas autoridades.
 

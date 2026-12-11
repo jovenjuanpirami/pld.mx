@@ -38,7 +38,7 @@ Las auditorías internas son generalmente preferidas por aquellas organizaciones
 
 Por otro lado, las auditorías externas son obligatorias para ciertos sujetos obligados que carecen de recursos internos suficientes o que operan en sectores de alto riesgo. La externalización de la auditoría a firmas especializadas proporciona una perspectiva independiente y puede ser más adecuada para entidades con estructuras complejas o que han sido objeto de sanciones previas. En este sentido, los umbrales de actividad vulnerables, como los establecidos en el Artículo 17, fracción V Bis para desarrollos inmobiliarios, también pueden influir en la decisión de optar por auditorías externas.
 
-Para el año 2026, al considerar los umbrales de actividad, se debe tener en cuenta el valor de la Unidad de Medida y Actualización (UMA), que asciende a $113.14 MXN diarios. Esto implica que las multas por incumplimiento pueden oscilar entre $22,628 y $7,354,100 MXN, dependiendo de la gravedad y recurrencia de la infracción.
+Para el año 2026, al considerar los umbrales de actividad, se debe tener en cuenta el valor de la Unidad de Medida y Actualización (UMA), que asciende a $117.31 MXN diarios. Esto implica que las multas por incumplimiento pueden oscilar entre $23,462 y $7,625,150 MXN, dependiendo de la gravedad y recurrencia de la infracción.
 
 ## Análisis práctico
 
@@ -64,7 +64,7 @@ Para ilustrar la aplicación práctica de una auditoría externa, consideremos u
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de auditoría establecidas en la LFPIORPI puede acarrear sanciones significativas. Según el Artículo 54, las multas pueden variar desde 200 hasta 65,000 veces la UMA, lo que representa un rango de aproximadamente $22,628 a $7,354,100 MXN en 2026. Además, en casos de incumplimiento grave, las sanciones pueden alcanzar hasta el 100% del valor de la operación involucrada.
+El incumplimiento de las obligaciones de auditoría establecidas en la LFPIORPI puede acarrear sanciones significativas. Según el Artículo 54, las multas pueden variar desde 200 hasta 65,000 veces la UMA, lo que representa un rango de aproximadamente $23,462 a $7,625,150 MXN en 2026. Además, en casos de incumplimiento grave, las sanciones pueden alcanzar hasta el 100% del valor de la operación involucrada.
 
 ### Implicaciones Operativas
 

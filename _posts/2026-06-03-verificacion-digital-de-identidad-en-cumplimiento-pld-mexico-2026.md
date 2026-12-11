@@ -30,7 +30,7 @@ La LFPIORPI, en su artículo 17, enumera 16 fracciones de actividades vulnerable
 
 La reforma del 16 de julio de 2025 introdujo nuevos requerimientos en el artículo 18, que ahora incluye 11 fracciones de obligaciones. Destacan las fracciones VII y VIII, que establecen la necesidad de una Evaluación Basada en Riesgos (EBR) documentada y un Manual de Políticas Internas PLD/FT, respectivamente. Estas obligaciones refuerzan la importancia de contar con procesos robustos de verificación de identidad, integrados dentro de la matriz de riesgo de cada sujeto obligado.
 
-Los umbrales para actividades vulnerables se miden ahora en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 se estableció en $113.14 MXN. Por ejemplo, las operaciones que excedan las 1,500 UMA (aproximadamente 169,710 pesos mexicanos) requieren un aviso al SAT, conforme al artículo 18 fracción VI de la LFPIORPI. Este umbral es crucial para las entidades que manejan grandes volúmenes de transacciones y deben verificar la identidad de sus contrapartes de manera diligente.
+Los umbrales para actividades vulnerables se miden ahora en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 se estableció en $117.31 MXN. Por ejemplo, las operaciones que excedan las 1,500 UMA (aproximadamente 175,965 pesos mexicanos) requieren un aviso al SAT, conforme al artículo 18 fracción VI de la LFPIORPI. Este umbral es crucial para las entidades que manejan grandes volúmenes de transacciones y deben verificar la identidad de sus contrapartes de manera diligente.
 
 ## Análisis práctico
 

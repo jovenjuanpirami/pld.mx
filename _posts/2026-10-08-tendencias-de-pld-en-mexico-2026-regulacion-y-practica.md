@@ -32,7 +32,7 @@ Las reformas recientes a la LFPIORPI han introducido cambios significativos en l
 
 El Artículo 18 ha ampliado sus fracciones de obligaciones de seis a once, incluyendo la Evaluación Basada en Riesgos (EBR) documentada (Fracción VII), el Manual de Políticas Internas PLD/FT (Fracción VIII), y la Capacitación anual al personal (Fracción IX). Estas obligaciones refuerzan la importancia de una cultura de cumplimiento dentro de las organizaciones.
 
-Los umbrales para la identificación de actividades vulnerables ahora se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 113.14 pesos mexicanos diarios. Por ejemplo, la fracción XIII del Artículo 17 establece que las operaciones de compraventa de bienes inmuebles que excedan las 8,025 veces la UMA, aproximadamente 908,098.50 pesos mexicanos, deben ser reportadas.
+Los umbrales para la identificación de actividades vulnerables ahora se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 117.31 pesos mexicanos diarios. Por ejemplo, la fracción XIII del Artículo 17 establece que las operaciones de compraventa de bienes inmuebles que excedan las 8,025 veces la UMA, aproximadamente 941,412.75 pesos mexicanos, deben ser reportadas.
 
 La definición ampliada de Beneficiario Controlador en la fracción III del Artículo 3 es otro cambio crucial. Incluye no solo al beneficiario final sino también al propietario real y establece que cualquier persona con control efectivo directo o indirecto del 25% del capital o los votos de una entidad debe ser identificada como tal.
 
@@ -48,7 +48,7 @@ Los mecanismos automatizados de monitoreo, como los sistemas de alerta temprana,
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de la LFPIORPI puede resultar en sanciones severas. Según el Artículo 54, las multas pueden oscilar entre 200 a 65,000 UMA, es decir, entre 22,628 y 7,354,100 pesos mexicanos aproximadamente, o un porcentaje del valor de la operación, entre el 10% y el 100%.
+El incumplimiento de las obligaciones de la LFPIORPI puede resultar en sanciones severas. Según el Artículo 54, las multas pueden oscilar entre 200 a 65,000 UMA, es decir, entre 23,462 y 7,625,150 pesos mexicanos aproximadamente, o un porcentaje del valor de la operación, entre el 10% y el 100%.
 
 Un caso reciente documentado por El Financiero en abril de 2026 involucra a una empresa de corretaje multada con 3 millones de pesos por no reportar a tiempo actividades vulnerables. Esta sanción resalta las implicaciones financieras y reputacionales del incumplimiento.
 
@@ -115,4 +115,4 @@ Recomendamos que las organizaciones revisen sus políticas internas de PLD, actu
    Sí, según la fracción X del Artículo 18, todos los sujetos obligados deben implementar mecanismos automatizados de monitoreo para detectar y reportar operaciones inusuales. Estos sistemas deben ser capaces de identificar patrones sospechosos en tiempo real y generar alertas para una revisión inmediata. La implementación de tecnología avanzada es crucial para cumplir con este requisito y mitigar riesgos.
 
 5. **¿Qué sanciones enfrentan las empresas por incumplimiento de la LFPIORPI?**
-   Las sanciones por incumplimiento de la LFPIORPI, según el Artículo 54, pueden variar desde multas de 200 a 65,000 UMA, que se traducen en montos de 22,628 a 7,354,100 pesos mexicanos aproximadamente, o hasta un porcentaje del valor de la operación. Adicionalmente, el incumplimiento puede resultar en sanciones penales, como prisión para los responsables. Las consecuencias también pueden incluir daños a la reputación de la empresa y la pérdida de licencias comerciales.
+   Las sanciones por incumplimiento de la LFPIORPI, según el Artículo 54, pueden variar desde multas de 200 a 65,000 UMA, que se traducen en montos de 23,462 a 7,625,150 pesos mexicanos aproximadamente, o hasta un porcentaje del valor de la operación. Adicionalmente, el incumplimiento puede resultar en sanciones penales, como prisión para los responsables. Las consecuencias también pueden incluir daños a la reputación de la empresa y la pérdida de licencias comerciales.

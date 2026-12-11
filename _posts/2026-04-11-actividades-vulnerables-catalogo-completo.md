@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Actividades vulnerables (art. 17 LFPIORPI): lista completa"
+title: "Actividades vulnerables del artículo 17 LFPIORPI: lista 2026"
 description: "Lista completa de las actividades vulnerables del artículo 17 de la LFPIORPI: las 17 fracciones vigentes desde 2025, con sus umbrales de aviso en UMA."
 date: 2026-04-11
 categories:
@@ -13,8 +13,9 @@ tags:
   - artículo 17
 image: /assets/images/posts/2026-04-11-actividades-vulnerables.svg
 author: Equipo PLD.mx
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-11
 artu_tema: umbrales
+refresh: false
 ---
 
 Las **actividades vulnerables** son las operaciones que el artículo 17 de la LFPIORPI enumera en 17 fracciones (de la I a la XVI más la V Bis, añadida en 2025): juegos y sorteos, tarjetas, préstamos, inmuebles, joyas, arte, vehículos, blindaje, traslado de valores, servicios profesionales, fe pública, donativos, comercio exterior, arrendamiento y activos virtuales, entre otras. Quien las realiza debe identificar a sus clientes y presentar avisos al SAT cuando una operación alcanza el umbral de su fracción.
@@ -31,6 +32,8 @@ Cada actividad tiene dos tipos de umbrales expresados en **veces el valor diario
 
 - **Umbral de identificación**: a partir de este monto, debes identificar al cliente, verificar su identidad y [conservar la documentación](https://artu.ai/articles/de-5-a-10-anos-resguardo-de-evidencia-y-expediente-digital-auditable-en-compliance-pld-%28lfpiorpi-2025%29-y-como-lograrlo-con-software-pld/?utm_source=pldmx&utm_medium=referral&utm_campaign=actividades-vulnerables-catalogo-completo).
 - **Umbral de aviso**: a partir de este monto, además de identificar, debes presentar un aviso ante la SHCP a través del portal del SAT.
+
+Cuando una fracción no fija umbral de identificación (por ejemplo, préstamos, inmuebles o servicios profesionales), la identificación aplica a toda operación de esa actividad: el primer párrafo del artículo 17 dice que las actividades del catálogo son «objeto de identificación». La tabla con todos los montos en pesos de 2026 está en [umbrales LFPIORPI 2026](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/).
 
 > **Dato clave**: Si una persona realiza operaciones acumuladas en un periodo de **6 meses** que superen los umbrales de aviso, también se genera la obligación de reportar. Esto previene la **estructuración** o fraccionamiento de operaciones para evadir los umbrales.
 
@@ -216,6 +219,11 @@ Si tu actividad económica no está en las 17 fracciones del Art. 17, no estás 
 
 ## Conclusión
 
-Conocer si tu actividad está catalogada como vulnerable es el **primer paso** para cumplir con la LFPIORPI. Los umbrales determinan cuándo debes identificar clientes y cuándo presentar avisos — ignorarlos puede resultar en multas de hasta 65,000 UMA o incluso la clausura de tu negocio.
+Conocer si tu actividad está catalogada como vulnerable es el **primer paso** para cumplir con la LFPIORPI. Los umbrales determinan cuándo debes identificar clientes y cuándo presentar avisos — ignorarlos puede resultar en multas de hasta 65,000 UMA (artículo 54) y, en juegos con apuesta, blindaje y traslado de valores, en la revocación de los permisos o autorizaciones (artículo 56).
 
 En PLD.mx seguiremos publicando **guías específicas para cada actividad vulnerable**, con los procedimientos detallados de cumplimiento para cada una.
+
+## Fuentes
+
+- [Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, última reforma DOF 16-07-2025](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPIORPI.pdf): artículos 17, 32, 54 y 56.
+- Valor de la UMA 2026: Diario Oficial de la Federación, 9 de enero de 2026.

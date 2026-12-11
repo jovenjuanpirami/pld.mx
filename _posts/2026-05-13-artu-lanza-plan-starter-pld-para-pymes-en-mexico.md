@@ -59,7 +59,7 @@ Bajo el régimen vigente:
 
 En la práctica, omitir el aviso en ceros equivale a quedar **fuera de control regulatorio**: aunque no se configure la infracción de la Fracción VI del Artículo 53 (omisión de avisos por operaciones reales), se incumple el deber de mantener actualizada la información ante la autoridad y se pone en riesgo el registro mismo del sujeto obligado.
 
-**Sanción aplicable:** multa equivalente a entre **200 y 2,000 UMA** conforme al Artículo 54, Fracción I — aproximadamente entre **$22,628 MXN y $226,280 MXN** al valor 2026 de la Unidad de Medida y Actualización ($113.14 diarios).
+**Sanción aplicable:** multa equivalente a entre **200 y 2,000 UMA** conforme al Artículo 54, Fracción I — aproximadamente entre **$23,462 MXN y $234,620 MXN** al valor 2026 de la Unidad de Medida y Actualización ($117.31 diarios).
 
 Para una PyME que no opera por encima del umbral, presentar el aviso en ceros mes a mes es, paradójicamente, el acto de cumplimiento más recurrente del año. Artu Starter lo automatiza por completo.
 

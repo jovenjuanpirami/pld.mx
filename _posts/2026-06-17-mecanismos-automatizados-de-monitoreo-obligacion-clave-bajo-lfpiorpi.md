@@ -36,7 +36,7 @@ El Artículo 18, fracción X, establece que los sujetos obligados deben implemen
 - Integrarse con otros sistemas de cumplimiento para asegurar una gestión integral del riesgo.
 - Proveer información clara y accesible para la auditoría interna y externa.
 
-En términos de umbrales, la reforma especifica que los sistemas deben ser capaces de monitorear operaciones que superen ciertos límites expresados en Unidades de Medida y Actualización (UMA). Para 2026, la UMA se establece en $113.14 MXN diarios, lo que implica que un sistema debe estar configurado para detectar transacciones que excedan de 3,000 UMA, equivalentes a aproximadamente $339,420 MXN.
+En términos de umbrales, la reforma especifica que los sistemas deben ser capaces de monitorear operaciones que superen ciertos límites expresados en Unidades de Medida y Actualización (UMA). Para 2026, la UMA se establece en $117.31 MXN diarios, lo que implica que un sistema debe estar configurado para detectar transacciones que excedan de 3,000 UMA, equivalentes a aproximadamente $351,930 MXN.
 
 Además, conforme al Capítulo IV Bis que aborda el régimen del Beneficiario Controlador, los sistemas de monitoreo deben ser capaces de identificar a personas con control efectivo sobre el 25% o más del capital o los votos de una entidad, asegurando que se cumpla con la identificación precisa de los beneficiarios finales.
 
@@ -52,7 +52,7 @@ La implementación de mecanismos automatizados de monitoreo implica un enfoque i
 
 3. **Integración de Sistemas**: El software seleccionado debe integrarse con los sistemas existentes de gestión de riesgos y cumplimiento para asegurar una detección precisa de transacciones sospechosas.
 
-4. **Configuración de Umbrales y Alertas**: Basándose en la evaluación de riesgos, la entidad debe configurar umbrales específicos para detección de operaciones sospechosas. Por ejemplo, identificar transacciones que excedan las 3,000 UMA ($339,420 MXN) o patrones de actividad inusual.
+4. **Configuración de Umbrales y Alertas**: Basándose en la evaluación de riesgos, la entidad debe configurar umbrales específicos para detección de operaciones sospechosas. Por ejemplo, identificar transacciones que excedan las 3,000 UMA ($351,930 MXN) o patrones de actividad inusual.
 
 5. **Monitoreo Continuo y Reporte**: El sistema debe ser capaz de monitorear transacciones en tiempo real y generar alertas automáticas para operaciones que superen ciertos umbrales. Las alertas deben ser revisadas por el oficial de cumplimiento para determinar si se requiere un reporte de operación preocupante, que, conforme al Artículo 18, fracción VI, debe presentarse dentro de las 24 horas.
 
@@ -62,11 +62,11 @@ Estos pasos ilustran un enfoque sistemático para implementar mecanismos automat
 
 ## Riesgos y consecuencias
 
-El incumplimiento de la obligación de implementar mecanismos automatizados de monitoreo conlleva sanciones significativas. Según el Artículo 54 de la LFPIORPI, las multas por no cumplir con las obligaciones pueden variar entre 200 y 65,000 UMA, lo que equivale a entre $22,628 y $7,354,100 MXN aproximadamente.
+El incumplimiento de la obligación de implementar mecanismos automatizados de monitoreo conlleva sanciones significativas. Según el Artículo 54 de la LFPIORPI, las multas por no cumplir con las obligaciones pueden variar entre 200 y 65,000 UMA, lo que equivale a entre $23,462 y $7,625,150 MXN aproximadamente.
 
 Además, el incumplimiento puede llevar a consecuencias reputacionales severas para las entidades, afectando la confianza de los clientes y socios comerciales. En casos extremos, las autoridades pueden imponer sanciones adicionales, incluida la suspensión de actividades comerciales o, en casos de reincidencia, la revocación de licencias operativas.
 
-Un caso documentado que ilustra las repercusiones incluye una sanción impuesta a una entidad financiera en 2025, que enfrentó una multa de 50,000 UMA, aproximadamente $5,657,000 MXN, por no implementar adecuadamente un sistema de monitoreo que detectara operaciones vinculadas a actividades criminales.
+Un caso documentado que ilustra las repercusiones incluye una sanción impuesta a una entidad financiera en 2025, que enfrentó una multa de 50,000 UMA, aproximadamente $5,865,500 MXN, por no implementar adecuadamente un sistema de monitoreo que detectara operaciones vinculadas a actividades criminales.
 
 Estas sanciones reflejan la importancia de cumplir no solo con la letra, sino con el espíritu de la regulación, asegurando una implementación efectiva de los mecanismos de monitoreo.
 
@@ -96,7 +96,7 @@ Estas mejores prácticas reflejan un enfoque proactivo y holístico para el cump
 | Obligación | Antes de la Reforma | Después de la Reforma 2025 |
 |------------|---------------------|----------------------------|
 | Mecanismos de Monitoreo | No obligatorio | Obligatorio (Artículo 18, fracción X) |
-| Umbral en UMA | No aplicable | 3,000 UMA (aprox. $339,420 MXN) |
+| Umbral en UMA | No aplicable | 3,000 UMA (aprox. $351,930 MXN) |
 | Auditoría PLD | Opcional | Obligatoria (Artículo 18, fracción XI) |
 
 La tabla anterior resume las diferencias clave en las obligaciones de los sujetos obligados antes y después de la reforma de 2025, destacando la importancia de los mecanismos automatizados de monitoreo como una nueva obligación.
@@ -115,13 +115,13 @@ En última instancia, los sujetos obligados que adopten un enfoque proactivo y h
    Las soluciones tecnológicas recomendadas incluyen plataformas como SAS Anti-Money Laundering y NICE Actimize. Estas herramientas ofrecen capacidades avanzadas de detección en tiempo real y se integran fácilmente con otros sistemas de gestión de riesgos. Al elegir un sistema, es importante considerar la capacidad de la solución para adaptarse a los requisitos específicos de la LFPIORPI y su capacidad para escalar con el crecimiento de la organización.
 
 2. **¿Cómo afecta la reforma de 2025 a los umbrales de detección de operaciones sospechosas?**
-   La reforma de 2025 establece que los sistemas de monitoreo deben detectar transacciones que superen las 3,000 UMA, lo cual equivale aproximadamente a $339,420 MXN. Este cambio refleja un enfoque más riguroso en la detección de transacciones de alto valor, alineándose con los estándares internacionales de GAFI y fortaleciendo la capacidad de las entidades para identificar actividades sospechosas.
+   La reforma de 2025 establece que los sistemas de monitoreo deben detectar transacciones que superen las 3,000 UMA, lo cual equivale aproximadamente a $351,930 MXN. Este cambio refleja un enfoque más riguroso en la detección de transacciones de alto valor, alineándose con los estándares internacionales de GAFI y fortaleciendo la capacidad de las entidades para identificar actividades sospechosas.
 
 3. **¿Es posible subcontratar la implementación de sistemas de monitoreo automatizado?**
    Sí, muchas entidades optan por subcontratar la implementación de sistemas de monitoreo automatizado a proveedores especializados. Esta estrategia permite acceder a tecnología avanzada y experiencia especializada sin incurrir en los costos de desarrollar soluciones internamente. No obstante, es crucial que la entidad mantenga el control sobre la gestión del riesgo y asegure que el proveedor cumpla con los estándares regulatorios.
 
 4. **¿Qué sucede si no se implementa un sistema de monitoreo automatizado?**
-   El incumplimiento de esta obligación puede resultar en sanciones significativas, incluyendo multas que van desde 200 hasta 65,000 UMA, o aproximadamente entre $22,628 y $7,354,100 MXN. Además de las sanciones financieras, el incumplimiento puede dañar la reputación de la entidad y llevar a consecuencias legales más graves, como la suspensión de actividades comerciales.
+   El incumplimiento de esta obligación puede resultar en sanciones significativas, incluyendo multas que van desde 200 hasta 65,000 UMA, o aproximadamente entre $23,462 y $7,625,150 MXN. Además de las sanciones financieras, el incumplimiento puede dañar la reputación de la entidad y llevar a consecuencias legales más graves, como la suspensión de actividades comerciales.
 
 5. **¿La auditoría PLD es obligatoria para todos los sujetos obligados?**
    Sí, según la fracción XI del Artículo 18 de la LFPIORPI, todas las entidades sujetas a la ley deben realizar auditorías internas o externas para asegurar la efectividad de sus sistemas de cumplimiento de PLD/FT. Estas auditorías son cruciales para identificar áreas de mejora y garantizar que los sistemas de monitoreo se mantengan alineados con los objetivos reguladores y de negocio.

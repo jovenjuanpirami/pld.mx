@@ -24,7 +24,7 @@ El contexto económico y financiero en México ha visto un aumento en las activi
 
 La reforma 2025 aborda específicamente las actividades vulnerables, aumentando el número de obligaciones de seis a once bajo el Artículo 18 de la LFPIORPI. Además, el cambio en la expresión de umbrales de salarios mínimos generales a veces el valor diario de la Unidad de Medida y Actualización (UMA) refleja una actualización necesaria para mantenerse alineados con las prácticas económicas actuales.
 
-Con la UMA de 2026 fijada en $113.14 MXN diarios, los umbrales para actividades vulnerables como el desarrollo inmobiliario y operaciones con activos virtuales se han recalibrado, afectando directamente el cumplimiento y los procedimientos de reporte de los sujetos obligados. Estas modificaciones no solo buscan fortalecer el control sobre flujos financieros ilícitos, sino también mejorar la capacidad de las autoridades para rastrear y sancionar actividades sospechosas.
+Con la UMA de 2026 fijada en $117.31 MXN diarios, los umbrales para actividades vulnerables como el desarrollo inmobiliario y operaciones con activos virtuales se han recalibrado, afectando directamente el cumplimiento y los procedimientos de reporte de los sujetos obligados. Estas modificaciones no solo buscan fortalecer el control sobre flujos financieros ilícitos, sino también mejorar la capacidad de las autoridades para rastrear y sancionar actividades sospechosas.
 
 ## Marco legal detallado
 
@@ -40,7 +40,7 @@ El Artículo 18 se ha expandido a 11 fracciones de obligaciones. Estas incluyen:
 
 Estas nuevas obligaciones imponen requerimientos más estrictos a los sujetos obligados, quienes deben adaptar sus procesos internos para cumplir con la EBR documentada y mantener actualizados sus manuales de políticas internas. La capacitación anual se vuelve crítica para asegurar que el personal esté al tanto de las últimas regulaciones y mejores prácticas en prevención de lavado de dinero.
 
-Los umbrales también han sido redefinidos en términos de la UMA. Por ejemplo, para operaciones relevantes en el sector inmobiliario, el umbral ahora es de 8,025 veces la UMA, equivalente a aproximadamente $908,098.50 MXN. Esto representa un ajuste calculado para reflejar el costo real de las operaciones y asegurar que solo las transacciones significativas sean reportadas.
+Los umbrales también han sido redefinidos en términos de la UMA. Por ejemplo, para operaciones relevantes en el sector inmobiliario, el umbral ahora es de 8,025 veces la UMA, equivalente a aproximadamente $941,412.75 MXN. Esto representa un ajuste calculado para reflejar el costo real de las operaciones y asegurar que solo las transacciones significativas sean reportadas.
 
 ## Análisis práctico
 
@@ -56,9 +56,9 @@ Finalmente, las empresas deben documentar todos estos procesos en su Manual de P
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las nuevas disposiciones de la LFPIORPI puede resultar en sanciones severas. El Artículo 54 establece multas de 200 a 65,000 UMA, que equivalen a entre $22,628 y $7,354,100 MXN, o hasta el 10-100% del valor de la operación. Estas sanciones están diseñadas para disuadir el incumplimiento y asegurar que los sujetos obligados tomen en serio sus responsabilidades.
+El incumplimiento de las nuevas disposiciones de la LFPIORPI puede resultar en sanciones severas. El Artículo 54 establece multas de 200 a 65,000 UMA, que equivalen a entre $23,462 y $7,625,150 MXN, o hasta el 10-100% del valor de la operación. Estas sanciones están diseñadas para disuadir el incumplimiento y asegurar que los sujetos obligados tomen en serio sus responsabilidades.
 
-Un caso notable es el operativo de la Unidad de Inteligencia Financiera (UIF) en 2025, donde se sancionó a una entidad financiera con una multa de 30,000 UMA, aproximadamente $3,394,200 MXN, por no reportar operaciones sospechosas vinculadas a activos virtuales. Este caso resalta la importancia de contar con sistemas de monitoreo eficaces y la obligación de presentar avisos oportunos al SAT.
+Un caso notable es el operativo de la Unidad de Inteligencia Financiera (UIF) en 2025, donde se sancionó a una entidad financiera con una multa de 30,000 UMA, aproximadamente $3,519,300 MXN, por no reportar operaciones sospechosas vinculadas a activos virtuales. Este caso resalta la importancia de contar con sistemas de monitoreo eficaces y la obligación de presentar avisos oportunos al SAT.
 
 Además de las sanciones económicas, las implicaciones operativas del incumplimiento pueden incluir la suspensión de operaciones, la pérdida de licencias y un daño significativo a la reputación. En un mercado donde la confianza es vital, el daño reputacional puede ser devastador y de largo plazo.
 
@@ -85,9 +85,9 @@ Para enfrentar estos desafíos, los sujetos obligados más avanzados están adop
 
 | Actividad Vulnerable | Umbral en UMA | Equivalente en Pesos (aprox.) |
 |----------------------|---------------|-----------------------------|
-| Desarrollo Inmobiliario | 8,025 UMA | $908,098.50 MXN |
-| Operaciones con Activos Virtuales | 3,210 UMA | $363,209.40 MXN |
-| Servicios de Juegos y Sorteos | 2,500 UMA | $282,850 MXN |
+| Desarrollo Inmobiliario | 8,025 UMA | $941,412.75 MXN |
+| Operaciones con Activos Virtuales | 3,210 UMA | $376,565.10 MXN |
+| Servicios de Juegos y Sorteos | 2,500 UMA | $293,275 MXN |
 
 Esta tabla proporciona un resumen de los umbrales para algunas de las actividades vulnerables más relevantes bajo la reforma 2025. Los sujetos obligados deben estar atentos a estos límites para asegurar el cumplimiento adecuado y evitar sanciones.
 

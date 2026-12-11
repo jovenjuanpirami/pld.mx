@@ -40,7 +40,7 @@ Por eso, en este giro el software se juzga por tres cosas: que arme el expedient
 Antes de comparar plataformas conviene tener claro el trabajo que el sistema debe quitarle a tu equipo:
 
 - Expediente de compradores y arrendatarios, personas físicas y morales, con beneficiario controlador.
-- Acumulación de enganches, mensualidades y rentas para saber cuándo se alcanza el umbral de aviso.
+- Acumulación de enganches, mensualidades y rentas para saber cuándo se alcanza el [umbral de aviso](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/).
 - Manejo de preventas, copropiedad y varios inmuebles o desarrollos en una sola cuenta.
 - Avisos mensuales e informes en ceros listos para subir al SPPLD.
 

@@ -30,7 +30,7 @@ En este contexto, las tipologías de lavado de dinero han evolucionado, adaptán
 
 La LFPIORPI, vigente desde el 17 de octubre de 2012 y reformada más recientemente el 16 de julio de 2025, establece un marco legal robusto para prevenir el lavado de dinero en México. El artículo 17 de esta ley enumera dieciséis fracciones de actividades vulnerables, mientras que el artículo 18 detalla las obligaciones de los sujetos obligados, que ahora incluyen once fracciones tras la última reforma.
 
-Los umbrales para la identificación de actividades vulnerables se han ajustado, ahora expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, el valor de la UMA es de 113.14 pesos mexicanos diarios. Por ejemplo, las operaciones de compra-venta de bienes inmuebles deben ser reportadas si superan las 8,025 UMA, es decir, aproximadamente 908 mil pesos mexicanos.
+Los umbrales para la identificación de actividades vulnerables se han ajustado, ahora expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, el valor de la UMA es de 117.31 pesos mexicanos diarios. Por ejemplo, las operaciones de compra-venta de bienes inmuebles deben ser reportadas si superan las 8,025 UMA, es decir, aproximadamente 908 mil pesos mexicanos.
 
 La fracción V Bis del artículo 17 introduce el desarrollo inmobiliario como una actividad vulnerable, exigiendo la presentación de avisos cuando se reciban recursos para la construcción. Asimismo, la fracción XVI incluye las operaciones con activos virtuales, sin importar la jurisdicción del cliente, alineándose con la Recomendación 15 del Grupo de Acción Financiera Internacional (GAFI).
 
@@ -52,7 +52,7 @@ La implementación de tecnología avanzada, como las soluciones de cumplimiento 
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI puede resultar en sanciones severas. Conforme al artículo 54 de la ley, las multas pueden oscilar entre 200 y 65,000 UMA, es decir, entre 22,628 y 7,354,100 pesos mexicanos aproximadamente. Además, los delitos relacionados, como declarar falsamente o utilizar recursos de procedencia ilícita, conllevan penas de prisión de hasta diez años según los artículos 62 y 63.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI puede resultar en sanciones severas. Conforme al artículo 54 de la ley, las multas pueden oscilar entre 200 y 65,000 UMA, es decir, entre 23,462 y 7,625,150 pesos mexicanos aproximadamente. Además, los delitos relacionados, como declarar falsamente o utilizar recursos de procedencia ilícita, conllevan penas de prisión de hasta diez años según los artículos 62 y 63.
 
 Un caso documentado relevante es el de una entidad financiera sancionada en 2025 con una multa de 50,000 UMA por no reportar oportunamente operaciones sospechosas. Este caso subraya la importancia de contar con sistemas de monitoreo efectivos y de capacitar al personal adecuadamente para identificar y reportar actividades inusuales.
 
@@ -72,9 +72,9 @@ Para enfrentar los desafíos del lavado de dinero, los sujetos obligados más av
 
 | Actividad vulnerable | Umbral en UMA | Equivalente en pesos 2026 |
 |----------------------|--------------|---------------------------|
-| Compra-venta de bienes inmuebles | 8,025 UMA | $908,098 MXN |
-| Transacciones con activos virtuales | 645 UMA | $73,000 MXN |
-| Servicios de blindaje | 8,025 UMA | $908,098 MXN |
+| Compra-venta de bienes inmuebles | 8,025 UMA | $941,413 MXN |
+| Transacciones con activos virtuales | 645 UMA | $75,665 MXN |
+| Servicios de blindaje | 8,025 UMA | $941,413 MXN |
 
 Estas cifras son esenciales para que los sujetos obligados determinen cuándo deben presentar avisos de actividades vulnerables, y destacan la importancia de mantener un monitoreo constante de las transacciones para cumplir con las obligaciones legales.
 
@@ -90,13 +90,13 @@ Además, es fundamental que las organizaciones desarrollen y mantengan una cultu
    La reforma de 2025 amplió la definición de beneficiario controlador en la fracción III del artículo 3 de la LFPIORPI, incluyendo tanto al beneficiario final como al propietario real. Esto significa que los sujetos obligados deben identificar a cualquier persona que ejerza control efectivo del 25% o más del capital o los votos de una entidad. Esta obligación requiere un proceso de debida diligencia más exhaustivo para asegurar el cumplimiento.
 
 2. **¿Qué cambios se introdujeron en el monitoreo de activos virtuales?**
-   La fracción XVI del artículo 17 ahora incluye las operaciones con activos virtuales como actividades vulnerables, sin importar la jurisdicción del cliente. Esto significa que cualquier transacción que involucre activos virtuales y supere el umbral de 645 UMA (aproximadamente 73,000 pesos mexicanos) debe ser reportada. Este cambio busca alinear la legislación mexicana con las recomendaciones internacionales del GAFI.
+   La fracción XVI del artículo 17 ahora incluye las operaciones con activos virtuales como actividades vulnerables, sin importar la jurisdicción del cliente. Esto significa que cualquier transacción que involucre activos virtuales y supere el umbral de 645 UMA (aproximadamente 75,665 pesos mexicanos) debe ser reportada. Este cambio busca alinear la legislación mexicana con las recomendaciones internacionales del GAFI.
 
 3. **¿La Evaluación Basada en Riesgos (EBR) sustituye al Manual de Políticas Internas?**
    No, la EBR documentada es una obligación adicional introducida en la fracción VII del artículo 18. Mientras que la EBR se centra en identificar y evaluar los riesgos de lavado de dinero, el Manual de Políticas Internas establece los procedimientos y controles específicos para mitigar esos riesgos. Ambos documentos son complementarios y necesarios para cumplir con las obligaciones regulatorias.
 
 4. **¿Qué sanciones pueden imponerse por no presentar avisos de operaciones preocupantes?**
-   El artículo 54 de la LFPIORPI establece multas que van de 200 a 65,000 UMA para quienes no cumplan con la obligación de presentar avisos de operaciones preocupantes dentro de las 24 horas siguientes a su identificación. Esto equivale a sanciones de entre 22,628 y 7,354,100 pesos mexicanos aproximadamente en 2026.
+   El artículo 54 de la LFPIORPI establece multas que van de 200 a 65,000 UMA para quienes no cumplan con la obligación de presentar avisos de operaciones preocupantes dentro de las 24 horas siguientes a su identificación. Esto equivale a sanciones de entre 23,462 y 7,625,150 pesos mexicanos aproximadamente en 2026.
 
 5. **¿Cómo puede ayudar Artu en el cumplimiento de la LFPIORPI?**
    Artu ofrece una solución de compliance 360 que automatiza cada obligación del artículo 18 de la LFPIORPI. Sus módulos de KYC/KYB, monitoreo transaccional y generación de reportes XML permiten a los sujetos obligados gestionar eficazmente los riesgos de lavado de dinero y cumplir con las regulaciones de manera eficiente. La implementación de Artu toma 24 horas con carga por Excel.

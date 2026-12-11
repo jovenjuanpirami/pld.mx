@@ -30,7 +30,7 @@ La LFPIORPI, desde su publicación en 2012 y con reformas como la del 2025, esta
 
 La verificación de personas morales se enmarca en las obligaciones del artículo 18, el cual ya no solo incluye la identificación, sino también la obligación de mantener un registro detallado y actualizado del beneficiario controlador, ampliado por la fracción III del artículo 3. Este beneficiario controlador abarca tanto al "beneficiario final" como al "propietario real", definiendo un control efectivo directo o indirecto sobre el 25% del capital o los votos de la entidad.
 
-El artículo 18 también introduce la Evaluación Basada en Riesgos (EBR) documentada como una obligación legal en su fracción VII, junto con la capacitación anual al personal (fracción IX) y la auditoría PLD interna o externa (fracción XI). Estas obligaciones están diseñadas para asegurar que los sujetos obligados no solo identifiquen, sino que también gestionen adecuadamente los riesgos asociados a sus operaciones. Los umbrales para estas actividades ahora están expresados en veces el valor diario de la UMA, que para 2026 es de $113.14 MXN, facilitando una actualización continua acorde a la inflación y otros factores económicos.
+El artículo 18 también introduce la Evaluación Basada en Riesgos (EBR) documentada como una obligación legal en su fracción VII, junto con la capacitación anual al personal (fracción IX) y la auditoría PLD interna o externa (fracción XI). Estas obligaciones están diseñadas para asegurar que los sujetos obligados no solo identifiquen, sino que también gestionen adecuadamente los riesgos asociados a sus operaciones. Los umbrales para estas actividades ahora están expresados en veces el valor diario de la UMA, que para 2026 es de $117.31 MXN, facilitando una actualización continua acorde a la inflación y otros factores económicos.
 
 ## Análisis práctico
 
@@ -44,7 +44,7 @@ La tecnología juega un papel crucial en este proceso. Soluciones como Artu ofre
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de verificación KYB puede tener consecuencias severas para los sujetos obligados. El artículo 54 de la LFPIORPI establece sanciones que varían desde 200 hasta 65,000 UMA, que equivalen aproximadamente a $22,628 hasta $7,354,100 MXN. Además, las sanciones pueden alcanzar hasta el 100% del valor de la operación, lo que puede ser devastador para la viabilidad financiera de una empresa.
+El incumplimiento de las obligaciones de verificación KYB puede tener consecuencias severas para los sujetos obligados. El artículo 54 de la LFPIORPI establece sanciones que varían desde 200 hasta 65,000 UMA, que equivalen aproximadamente a $23,462 hasta $7,625,150 MXN. Además, las sanciones pueden alcanzar hasta el 100% del valor de la operación, lo que puede ser devastador para la viabilidad financiera de una empresa.
 
 Casos recientes han demostrado la eficacia de la UIF bajo el liderazgo de Omar Reyes Colmenares en la aplicación de estas sanciones. Por ejemplo, en 2025, se impuso una multa de 50,000 UMA a una empresa de tecnología que no cumplió con la debida diligencia del cliente, lo que subrayó la importancia de mantener un proceso de verificación robusto y continuo.
 
@@ -74,7 +74,7 @@ Las empresas líderes en cumplimiento han adoptado una serie de mejores práctic
 | Actividad Vulnerable                 | Umbral en UMAs | Umbral Aproximado en Pesos MXN |
 |--------------------------------------|---------------|--------------------------------|
 | Desarrollo Inmobiliario (Art. 17 V Bis) | 8,025 UMAs    | $908,907                      |
-| Activos Virtuales (Art. 17 XVI)      | 645 UMAs      | $73,000                       |
+| Activos Virtuales (Art. 17 XVI)      | 645 UMAs      | $75,665                       |
 | Juegos y Sorteos (Art. 17 VIII)      | 1,605 UMAs    | $181,698                      |
 
 ## Conclusión estratégica

@@ -22,7 +22,7 @@ El entorno regulatorio en México ha experimentado cambios significativos con la
 
 México, evaluado por el Grupo de Acción Financiera Internacional (GAFI) en 2026, busca mejorar su marco de cumplimiento ante los estándares internacionales. Según el GAFI, el país ha implementado medidas más estrictas en respuesta al aumento del 55.8% en lavado de dinero con criptomonedas reportado por SILIKN en 2025. La reforma de 2025 introduce cambios sustanciales en la regulación de actividades vulnerables, particularmente en el monitoreo y reporte de operaciones preocupantes.
 
-Las actividades vulnerables, ahora enumeradas en el Artículo 17 de la LFPIORPI, se expandieron para incluir nuevas categorías y umbrales de notificación. A partir de 2026, la Unidad de Medida y Actualización (UMA) se utiliza como referencia para estos umbrales, con un valor diario de $113.14 MXN. Esta modificación busca estandarizar y facilitar el cumplimiento normativo para los sujetos obligados.
+Las actividades vulnerables, ahora enumeradas en el Artículo 17 de la LFPIORPI, se expandieron para incluir nuevas categorías y umbrales de notificación. A partir de 2026, la Unidad de Medida y Actualización (UMA) se utiliza como referencia para estos umbrales, con un valor diario de $117.31 MXN. Esta modificación busca estandarizar y facilitar el cumplimiento normativo para los sujetos obligados.
 
 ## Marco legal detallado
 
@@ -35,7 +35,7 @@ El Artículo 18, que antes contenía seis fracciones, se amplió a once, introdu
 - **Fracción X**: Implementación de mecanismos automatizados de monitoreo para la detección oportuna de operaciones inusuales.
 - **Fracción XI**: Auditoría PLD, la cual puede ser interna o externa, para evaluar la efectividad de los controles implementados.
 
-El cambio en los umbrales también es notable. Por ejemplo, para transacciones inmobiliarias, el umbral se establece en 8,025 UMAs, equivalentes a aproximadamente $908,098.50 MXN. Este ajuste refleja un esfuerzo por alinear los umbrales con las realidades económicas actuales y facilitar la detección de operaciones inusuales.
+El cambio en los umbrales también es notable. Por ejemplo, para transacciones inmobiliarias, el umbral se establece en 8,025 UMAs, equivalentes a aproximadamente $941,412.75 MXN. Este ajuste refleja un esfuerzo por alinear los umbrales con las realidades económicas actuales y facilitar la detección de operaciones inusuales.
 
 ## Análisis práctico
 
@@ -50,7 +50,7 @@ El uso de herramientas tecnológicas se vuelve crucial para manejar la carga reg
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las nuevas disposiciones de la LFPIORPI puede acarrear sanciones severas. Según el Artículo 54, las multas por infracciones oscilan entre 200 y 65,000 UMAs, equivalentes a aproximadamente $22,628 y $7,354,100 MXN, respectivamente. Además, los delitos tipificados en los Artículos 62 y 63, como declarar falsamente o usar recursos de procedencia ilícita, conllevan penas de prisión que van de dos a diez años.
+El incumplimiento de las nuevas disposiciones de la LFPIORPI puede acarrear sanciones severas. Según el Artículo 54, las multas por infracciones oscilan entre 200 y 65,000 UMAs, equivalentes a aproximadamente $23,462 y $7,625,150 MXN, respectivamente. Además, los delitos tipificados en los Artículos 62 y 63, como declarar falsamente o usar recursos de procedencia ilícita, conllevan penas de prisión que van de dos a diez años.
 
 Un caso relevante es el operativo de la Unidad de Inteligencia Financiera (UIF) en 2026, que inmovilizó activos por valor de 5,000 millones de pesos de varias entidades financieras que no habían implementado adecuadamente los mecanismos de monitoreo automatizado. La UIF, bajo la dirección de Omar Reyes Colmenares, ha reforzado su vigilancia, especialmente en sectores con alta exposición a actividades ilícitas.
 
@@ -76,9 +76,9 @@ Los sujetos obligados más avanzados han adoptado una serie de mejores práctica
 
 | Actividad Vulnerable  | Umbral en UMAs | Equivalente en MXN (2026) |
 |-----------------------|----------------|---------------------------|
-| Transacciones Inmobiliarias | 8,025 UMA        | $908,098.50 MXN          |
+| Transacciones Inmobiliarias | 8,025 UMA        | $941,412.75 MXN          |
 | Juegos de Apuestas    | 2,320 UMA        | $262,284.80 MXN          |
-| Vehículos Automotores | 4,100 UMA        | $463,874.00 MXN          |
+| Vehículos Automotores | 4,100 UMA        | $480,971.00 MXN          |
 
 Los umbrales anteriormente listados son críticos para determinar cuándo se deben presentar avisos de actividad vulnerable, minimizando así el riesgo de sanciones por incumplimiento.
 
@@ -89,7 +89,7 @@ La reforma de 2025 a la LFPIORPI impone un desafío significativo para los sujet
 ## FAQ
 
 **¿Cómo afecta la reforma de 2025 a las obligaciones de reporte de una inmobiliaria?**
-La reforma de 2025 amplía las obligaciones de reporte para las inmobiliarias bajo la fracción V Bis del Artículo 17. Ahora deben presentar avisos cuando reciben pagos significativos para construcción, con umbrales establecidos en 8,025 UMAs, aproximadamente $908,098.50 MXN. Esto requiere que implementen sistemas de monitoreo para identificar y reportar dichas transacciones oportunamente.
+La reforma de 2025 amplía las obligaciones de reporte para las inmobiliarias bajo la fracción V Bis del Artículo 17. Ahora deben presentar avisos cuando reciben pagos significativos para construcción, con umbrales establecidos en 8,025 UMAs, aproximadamente $941,412.75 MXN. Esto requiere que implementen sistemas de monitoreo para identificar y reportar dichas transacciones oportunamente.
 
 **¿Qué es la Evaluación Basada en Riesgos (EBR) documentada y por qué es importante?**
 La EBR documentada, introducida en la fracción VII del Artículo 18, es un análisis exhaustivo que identifica y pondera los riesgos asociados a las operaciones de un sujeto obligado. Esta evaluación es crucial para desarrollar estrategias de mitigación efectivas y cumplir con las exigencias regulatorias, asegurando que las empresas puedan detectar y prevenir actividades ilícitas de manera proactiva.
@@ -98,7 +98,7 @@ La EBR documentada, introducida en la fracción VII del Artículo 18, es un aná
 Para cumplir con la fracción IX del Artículo 18, las empresas deben establecer programas de capacitación que actualicen anualmente a su personal sobre cambios normativos y nuevas amenazas. Esto puede incluir talleres, seminarios y cursos en línea que garanticen que todos los empleados estén informados sobre sus responsabilidades y las mejores prácticas en PLD.
 
 **¿Qué sanciones enfrentan las empresas por no implementar mecanismos automatizados de monitoreo?**
-El incumplimiento de la fracción X del Artículo 18 puede resultar en sanciones significativas. Las multas varían de 200 a 65,000 UMAs, lo que equivale aproximadamente a entre $22,628 y $7,354,100 MXN. Además, las empresas pueden enfrentar daños reputacionales y pérdida de confianza de clientes e inversionistas, afectando su posición en el mercado.
+El incumplimiento de la fracción X del Artículo 18 puede resultar en sanciones significativas. Las multas varían de 200 a 65,000 UMAs, lo que equivale aproximadamente a entre $23,462 y $7,625,150 MXN. Además, las empresas pueden enfrentar daños reputacionales y pérdida de confianza de clientes e inversionistas, afectando su posición en el mercado.
 
 **¿La EBR documentada sustituye al Manual de Políticas Internas o son documentos separados?**
 La EBR documentada no sustituye al Manual de Políticas Internas; son documentos separados pero complementarios. Mientras la EBR se centra en el análisis de riesgos, el Manual de Políticas Internas, como lo establece la fracción VIII del Artículo 18, proporciona directrices detalladas sobre cómo manejar esos riesgos. Ambos documentos son esenciales para un cumplimiento efectivo y deben ser actualizados regularmente.

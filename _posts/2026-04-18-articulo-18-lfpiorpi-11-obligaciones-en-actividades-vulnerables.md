@@ -26,13 +26,13 @@ En este contexto, es crucial para las empresas operando en México entender a fo
 
 ## Marco legal detallado
 
-La LFPIORPI, en su Artículo 17, enumera 16 fracciones de actividades consideradas vulnerables, que abarcan desde operaciones con activos virtuales hasta el desarrollo inmobiliario, incluyendo la recepción de recursos para la construcción. La reforma de 2025 amplió estas categorías y estableció umbrales claros expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 se sitúa en $113.14 MXN diarios. Relacionado: [Guía completa de la LFPIORPI](https://artu.ai/lfpiorpi/?utm_source=pldmx&utm_medium=referral&utm_campaign=articulo-18-lfpiorpi-11-obligaciones-en-actividades-vulnerab).
+La LFPIORPI, en su Artículo 17, enumera 16 fracciones de actividades consideradas vulnerables, que abarcan desde operaciones con activos virtuales hasta el desarrollo inmobiliario, incluyendo la recepción de recursos para la construcción. La reforma de 2025 amplió estas categorías y estableció umbrales claros expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 se sitúa en $117.31 MXN diarios. Relacionado: [Guía completa de la LFPIORPI](https://artu.ai/lfpiorpi/?utm_source=pldmx&utm_medium=referral&utm_campaign=articulo-18-lfpiorpi-11-obligaciones-en-actividades-vulnerab).
 
-Por ejemplo, la Fracción I del Artículo 17 establece que cualquier operación de mutuo, crédito o garantía superior a 3,210 veces la UMA, aproximadamente $363,195 MXN, es considerada vulnerable. Por otro lado, la Fracción V Bis, introducida en la reforma de 2025, abarca a los desarrolladores inmobiliarios que reciben recursos para construcción, obligándolos a reportar operaciones que excedan ciertos montos específicos.
+Por ejemplo, la Fracción I del Artículo 17 establece que cualquier operación de mutuo, crédito o garantía superior a 3,210 veces la UMA, aproximadamente $376,565 MXN, es considerada vulnerable. Por otro lado, la Fracción V Bis, introducida en la reforma de 2025, abarca a los desarrolladores inmobiliarios que reciben recursos para construcción, obligándolos a reportar operaciones que excedan ciertos montos específicos.
 
 El Artículo 18 de la LFPIORPI, que detalla las obligaciones de los sujetos obligados, también sufrió cambios significativos. Ahora, se requiere que las empresas realicen una Evaluación Basada en Riesgos (EBR) documentada, según la Fracción VII, y mantengan un Manual de Políticas Internas PLD/FT, conforme a la Fracción VIII. Además, la Fracción IX exige una capacitación anual al personal, mientras que la Fracción X y XI requieren la implementación de mecanismos automatizados de monitoreo y auditorías PLD, respectivamente.
 
-Con estas disposiciones, la ley busca no solo prevenir el lavado de dinero, sino también fomentar una cultura de cumplimiento proactivo dentro de las organizaciones. La implementación de estas medidas es esencial para mitigar el riesgo de incurrir en sanciones que, de acuerdo con el Artículo 54, pueden llegar hasta 65,000 veces la UMA, es decir, aproximadamente $7,354,100 MXN.
+Con estas disposiciones, la ley busca no solo prevenir el lavado de dinero, sino también fomentar una cultura de cumplimiento proactivo dentro de las organizaciones. La implementación de estas medidas es esencial para mitigar el riesgo de incurrir en sanciones que, de acuerdo con el Artículo 54, pueden llegar hasta 65,000 veces la UMA, es decir, aproximadamente $7,625,150 MXN.
 
 ## Análisis práctico
 
@@ -54,7 +54,7 @@ El uso de plataformas tecnológicas como Artu puede facilitar estos procesos al 
 
 ## Riesgos y consecuencias
 
-El incumplimiento de la LFPIORPI puede acarrear sanciones severas que van desde multas económicas hasta penas de prisión. El Artículo 54 establece multas que oscilan entre 200 y 65,000 veces la UMA, lo que representa un rango de $22,628 a $7,354,100 MXN. Además, el Artículo 62 contempla penas de prisión de 2 a 8 años por declaraciones falsas, mientras que el Artículo 63 prevé de 4 a 10 años por el uso de recursos de procedencia ilícita.
+El incumplimiento de la LFPIORPI puede acarrear sanciones severas que van desde multas económicas hasta penas de prisión. El Artículo 54 establece multas que oscilan entre 200 y 65,000 veces la UMA, lo que representa un rango de $23,462 a $7,625,150 MXN. Además, el Artículo 62 contempla penas de prisión de 2 a 8 años por declaraciones falsas, mientras que el Artículo 63 prevé de 4 a 10 años por el uso de recursos de procedencia ilícita.
 
 Un caso notable fue el de una entidad financiera sancionada por la Comisión Nacional Bancaria y de Valores (CNBV) en 2025, que enfrentó multas por más de $15 millones de pesos debido a fallas en su sistema de monitoreo transaccional y reportes tardíos al SAT. La falta de un sistema robusto de prevención y la ausencia de un manual de políticas internas efectivo fueron factores determinantes en la aplicación de esta sanción.
 

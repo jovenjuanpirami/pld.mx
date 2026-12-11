@@ -23,7 +23,7 @@ La reforma de 2025 introdujo cambios importantes que afectan a las PyMEs, como l
 ## Marco legal detallado  
 La LFPIORPI establece un marco legal robusto para el combate al lavado de dinero en México. Las PyMEs que realizan actividades vulnerables están sujetas a esta ley. Según el Artículo 17, se reconocen 16 actividades vulnerables, incluyendo la venta de bienes inmuebles, joyas, y activos virtuales, entre otras. Las reformas de 2025 incluyeron la adición de una nueva fracción V Bis, que cubre el desarrollo inmobiliario y la recepción de recursos destinados a la construcción, lo que afecta directamente a las PyMEs del sector construcción.
 
-Para determinar cuándo una PyME debe presentar un aviso de actividad vulnerable, la ley establece umbrales en función del valor de la Unidad de Medida y Actualización (UMA). En 2026, el valor diario de la UMA es de $113.14 MXN. Por ejemplo, para la venta de bienes inmuebles, el umbral es de 8,025 veces la UMA, lo que equivale aproximadamente a $908,098.50 MXN. Cualquier operación que supere este monto requiere la presentación de un aviso al SAT dentro de los primeros 17 días hábiles del mes siguiente.
+Para determinar cuándo una PyME debe presentar un aviso de actividad vulnerable, la ley establece umbrales en función del valor de la Unidad de Medida y Actualización (UMA). En 2026, el valor diario de la UMA es de $117.31 MXN. Por ejemplo, para la venta de bienes inmuebles, el umbral es de 8,025 veces la UMA, lo que equivale aproximadamente a $941,412.75 MXN. Cualquier operación que supere este monto requiere la presentación de un aviso al SAT dentro de los primeros 17 días hábiles del mes siguiente.
 
 El Artículo 18 de la LFPIORPI detalla las obligaciones de los sujetos obligados, que ahora incluyen 11 fracciones. Las PyMEs deben mantener un registro de cada operación vulnerable, realizar la debida diligencia del cliente (DDC) y conservar la documentación pertinente durante 10 años, como lo estipula la fracción IV del mismo artículo. La fracción IX obliga a las PyMEs a capacitar a su personal anualmente en temas de PLD, lo que representa un desafío significativo para aquellas con recursos limitados.
 
@@ -47,9 +47,9 @@ Un procedimiento paso a paso para cumplir con estas obligaciones podría ser el 
 Implementar estos pasos requiere que las PyMEs inviertan en capacitación, tecnología y auditorías internas o externas, como se menciona en la fracción XI del Artículo 18. Empresas que no cuenten con los recursos para contratar un departamento de cumplimiento podrían considerar externalizar estas funciones a expertos en PLD.
 
 ## Riesgos y consecuencias  
-El incumplimiento de la LFPIORPI puede resultar en sanciones severas para las PyMEs. Según el Artículo 54 de la ley, las multas pueden ir desde 200 hasta 65,000 UMA, lo que se traduce en montos que oscilan entre $22,628 y $7,354,100 MXN. Asimismo, el Artículo 62 establece penas de prisión de 2 a 8 años por declarar falsamente.
+El incumplimiento de la LFPIORPI puede resultar en sanciones severas para las PyMEs. Según el Artículo 54 de la ley, las multas pueden ir desde 200 hasta 65,000 UMA, lo que se traduce en montos que oscilan entre $23,462 y $7,625,150 MXN. Asimismo, el Artículo 62 establece penas de prisión de 2 a 8 años por declarar falsamente.
 
-Un caso documentado en 2025 involucró a una cadena de joyerías que no reportó operaciones sospechosas. La UIF (Unidad de Inteligencia Financiera) detectó movimientos irregulares y sancionó a la empresa con una multa de 15,000 UMA, lo que representó aproximadamente $1,696,710 MXN. Este caso subraya la importancia de no solo presentar los avisos a tiempo, sino de hacerlo con precisión y veracidad.
+Un caso documentado en 2025 involucró a una cadena de joyerías que no reportó operaciones sospechosas. La UIF (Unidad de Inteligencia Financiera) detectó movimientos irregulares y sancionó a la empresa con una multa de 15,000 UMA, lo que representó aproximadamente $1,759,650 MXN. Este caso subraya la importancia de no solo presentar los avisos a tiempo, sino de hacerlo con precisión y veracidad.
 
 Las consecuencias operativas del incumplimiento incluyen la posible suspensión de las actividades comerciales, daño a la reputación y pérdida de confianza de los clientes e inversionistas. Las PyMEs deben considerar estas implicaciones al diseñar sus políticas de cumplimiento, asegurando que estos riesgos se mitigan adecuadamente.
 
@@ -98,7 +98,7 @@ Las PyMEs deben cumplir con las 11 fracciones del Artículo 18, que incluyen la 
 La reforma agregó la fracción V Bis al Artículo 17, que incluye el desarrollo inmobiliario y la recepción de recursos para construcción como actividades vulnerables. Esto implica que las PyMEs en este sector deben reportar operaciones que superen ciertos umbrales en UMA, lo que requiere cambios en sus procesos de cumplimiento.
 
 **3. ¿Qué sanciones enfrentan las PyMEs por incumplimiento de la LFPIORPI?**  
-Las sanciones pueden incluir multas de 200 a 65,000 UMA, lo que equivale a montos entre $22,628 y $7,354,100 MXN. También pueden enfrentar restricciones operativas y daños a su reputación. En casos graves, pueden aplicarse penas de prisión según los Artículos 62 y 63 de la ley.
+Las sanciones pueden incluir multas de 200 a 65,000 UMA, lo que equivale a montos entre $23,462 y $7,625,150 MXN. También pueden enfrentar restricciones operativas y daños a su reputación. En casos graves, pueden aplicarse penas de prisión según los Artículos 62 y 63 de la ley.
 
 **4. ¿Es necesario que una PyME desarrolle su propia tecnología para cumplir con la PLD?**  
 No es necesario desarrollar tecnología propia. Las PyMEs pueden utilizar soluciones de software disponibles en el mercado que cumplen con los requisitos de la LFPIORPI, como mecanismos automatizados de monitoreo y gestión de documentación, facilitando el cumplimiento eficiente y efectivo.

@@ -28,7 +28,7 @@ Las reformas a la LFPIORPI han redefinido el marco legal para la prevención del
 
 El Artículo 18 amplió sus obligaciones de seis a once fracciones. Entre las nuevas obligaciones, la Fracción VII establece la necesidad de documentar una Evaluación Basada en Riesgos (EBR), mientras que la Fracción VIII requiere un Manual de Políticas Internas de PLD/FT. La capacitación anual al personal, descrita en la Fracción IX, y los mecanismos automatizados de monitoreo, detallados en la Fracción X, son ahora mandatorios.
 
-Los umbrales para la presentación de avisos de actividades vulnerables han sido ajustados en función de la Unidad de Medida y Actualización (UMA), cuyo valor diario para 2026 es de 113.14 pesos mexicanos. Por ejemplo, para operaciones de cambio de divisas, el umbral es de 645 UMA, lo que equivale aproximadamente a 72,994 pesos mexicanos.
+Los umbrales para la presentación de avisos de actividades vulnerables han sido ajustados en función de la Unidad de Medida y Actualización (UMA), cuyo valor diario para 2026 es de 117.31 pesos mexicanos. Por ejemplo, para operaciones de cambio de divisas, el umbral es de 645 UMA, lo que equivale aproximadamente a 75,665 pesos mexicanos.
 
 ## Análisis práctico
 
@@ -46,7 +46,7 @@ Procedimientos paso a paso para la implementación:
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de PLD puede llevar a sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 UMA, o entre 22,628 y 7,354,100 pesos mexicanos aproximadamente. Además, el uso de recursos de procedencia ilícita puede resultar en penas de prisión de 4 a 10 años, conforme al Artículo 63.
+El incumplimiento de las obligaciones de PLD puede llevar a sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 UMA, o entre 23,462 y 7,625,150 pesos mexicanos aproximadamente. Además, el uso de recursos de procedencia ilícita puede resultar en penas de prisión de 4 a 10 años, conforme al Artículo 63.
 
 Un caso documentado en 2025 involucró a una desarrolladora inmobiliaria que no presentó los avisos correspondientes por la recepción de recursos para un proyecto de construcción. La UIF detectó la irregularidad y la empresa fue multada con 50,000 UMA, equivalentes a cerca de 5.65 millones de pesos, destacando la importancia de un cumplimiento riguroso y proactivo.
 
@@ -72,11 +72,11 @@ Los sujetos obligados más avanzados en México están adoptando varias estrateg
 
 | Actividad Vulnerable                     | Fracción Art. 17 | Umbral (UMA) | Umbral Aproximado (MXN) |
 |------------------------------------------|------------------|--------------|-------------------------|
-| Cambio de divisas                        | III              | 645          | 72,994                  |
-| Juegos de apuesta                        | IV               | 645          | 72,994                  |
-| Comercialización de joyas, relojes, etc. | VII              | 805          | 91,088                  |
+| Cambio de divisas                        | III              | 645          | 75,665                  |
+| Juegos de apuesta                        | IV               | 645          | 75,665                  |
+| Comercialización de joyas, relojes, etc. | VII              | 805          | 94,435                  |
 | Servicios de blindaje                    | IX               | 1,285        | 145,276                 |
-| Desarrollo inmobiliario                  | V Bis            | 8,025        | 908,098                 |
+| Desarrollo inmobiliario                  | V Bis            | 8,025        | 941,413                 |
 
 ## Conclusión estratégica
 
@@ -85,13 +85,13 @@ Con base en el análisis presentado, es crucial que los sujetos obligados adopte
 ## FAQ
 
 **1. ¿Cómo afecta la reforma de 2025 a las inmobiliarias en cuanto a PLD?**
-La reforma de 2025 incluyó el desarrollo inmobiliario como actividad vulnerable bajo la nueva fracción V Bis del Artículo 17 de la LFPIORPI. Esto significa que las empresas que reciben recursos para la construcción deben ahora presentar avisos de actividad vulnerable cuando los montos superen los umbrales establecidos, actualmente en 8,025 UMA, equivalentes a aproximadamente 908,098 pesos mexicanos. Esta normativa exige un monitoreo más exhaustivo de las transacciones y una mayor diligencia en la verificación de los beneficiarios controladores involucrados.
+La reforma de 2025 incluyó el desarrollo inmobiliario como actividad vulnerable bajo la nueva fracción V Bis del Artículo 17 de la LFPIORPI. Esto significa que las empresas que reciben recursos para la construcción deben ahora presentar avisos de actividad vulnerable cuando los montos superen los umbrales establecidos, actualmente en 8,025 UMA, equivalentes a aproximadamente 941,413 pesos mexicanos. Esta normativa exige un monitoreo más exhaustivo de las transacciones y una mayor diligencia en la verificación de los beneficiarios controladores involucrados.
 
 **2. ¿Qué es la Evaluación Basada en Riesgos (EBR) y por qué es crucial?**
 La Evaluación Basada en Riesgos (EBR), introducida en la Fracción VII del Artículo 18, es un proceso sistemático para identificar, evaluar y mitigar los riesgos de lavado de dinero asociados a las actividades de una empresa. Es crucial porque permite a las organizaciones adaptar sus controles y procedimientos a los riesgos específicos que enfrentan, optimizando así los recursos de cumplimiento y asegurando una protección efectiva contra el lavado de dinero.
 
 **3. ¿Cómo se calcula la multa por incumplimiento de PLD en términos de UMA?**
-Las multas por incumplimiento de obligaciones de PLD están detalladas en el Artículo 54 de la LFPIORPI y pueden variar entre 200 y 65,000 UMA, lo cual equivale a un rango de aproximadamente 22,628 a 7,354,100 pesos mexicanos. El cálculo de la multa específica depende de la gravedad del incumplimiento y del impacto potencial o real de la operación no reportada o mal gestionada.
+Las multas por incumplimiento de obligaciones de PLD están detalladas en el Artículo 54 de la LFPIORPI y pueden variar entre 200 y 65,000 UMA, lo cual equivale a un rango de aproximadamente 23,462 a 7,625,150 pesos mexicanos. El cálculo de la multa específica depende de la gravedad del incumplimiento y del impacto potencial o real de la operación no reportada o mal gestionada.
 
 **4. ¿Qué tecnologías están utilizando las empresas para mejorar el cumplimiento de PLD?**
 Las empresas están utilizando tecnologías avanzadas como software de monitoreo transaccional en tiempo real, inteligencia artificial y aprendizaje automático para mejorar la detección de actividades sospechosas. Estas herramientas permiten identificar patrones inusuales y adaptarse rápidamente a nuevos métodos de lavado de dinero, mejorando así la eficacia del cumplimiento de las obligaciones de PLD.

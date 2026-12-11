@@ -28,11 +28,11 @@ Con la evolución de las amenazas y técnicas de lavado de dinero, como el aumen
 
 La LFPIORPI, desde su última reforma sustantiva en 2025, establece en el Artículo 18, fracción VI, párrafo segundo, la obligación para los sujetos obligados de presentar un aviso dentro de las 24 horas siguientes al momento en que se tenga conocimiento de que una operación podría estar relacionada con recursos de procedencia ilícita. Esta disposición exige una respuesta inmediata y precisa en la identificación y reporte de operaciones sospechosas.
 
-Es importante señalar que los umbrales para actividades vulnerables ahora se expresan en Unidades de Medida y Actualización (UMA). Para 2026, el valor diario de la UMA es de $113.14 MXN. Las actividades que superen ciertos umbrales deben ser reportadas, y aunque el aviso de 24 horas no depende de un umbral específico, es esencial en el marco de la Evaluación Basada en Riesgos (EBR).
+Es importante señalar que los umbrales para actividades vulnerables ahora se expresan en Unidades de Medida y Actualización (UMA). Para 2026, el valor diario de la UMA es de $117.31 MXN. Las actividades que superen ciertos umbrales deben ser reportadas, y aunque el aviso de 24 horas no depende de un umbral específico, es esencial en el marco de la Evaluación Basada en Riesgos (EBR).
 
 La reforma del Artículo 18 también amplió las obligaciones de los sujetos obligados, estableciendo, entre otras, la necesidad de contar con mecanismos automatizados de monitoreo (fracción X) y auditorías PLD (fracción XI). Estos elementos son clave para detectar de manera oportuna cualquier operación que requiera un aviso de 24 horas, facilitando así el cumplimiento de esta obligación.
 
-Además, el Artículo 54 de la LFPIORPI establece sanciones por incumplimiento que van desde 200 hasta 65,000 UMA, lo que equivale aproximadamente a entre $22,628 y $7,354,100 MXN para 2026. Estas multas enfatizan la seriedad con la cual se debe abordar el cumplimiento de las obligaciones de reporte bajo este marco legal.
+Además, el Artículo 54 de la LFPIORPI establece sanciones por incumplimiento que van desde 200 hasta 65,000 UMA, lo que equivale aproximadamente a entre $23,462 y $7,625,150 MXN para 2026. Estas multas enfatizan la seriedad con la cual se debe abordar el cumplimiento de las obligaciones de reporte bajo este marco legal.
 
 ## Análisis práctico
 
@@ -54,9 +54,9 @@ Este enfoque sistemático no solo facilita el cumplimiento legal, sino que tambi
 
 ## Riesgos y consecuencias
 
-El incumplimiento de la obligación de presentar un aviso de 24 horas puede acarrear sanciones severas. Como se menciona en el Artículo 54 de la LFPIORPI, las multas pueden variar entre 200 y 65,000 UMA, es decir, entre $22,628 y $7,354,100 MXN aproximadamente para 2026. Además de las sanciones económicas, los sujetos obligados enfrentan el riesgo de daños reputacionales y posibles acciones legales.
+El incumplimiento de la obligación de presentar un aviso de 24 horas puede acarrear sanciones severas. Como se menciona en el Artículo 54 de la LFPIORPI, las multas pueden variar entre 200 y 65,000 UMA, es decir, entre $23,462 y $7,625,150 MXN aproximadamente para 2026. Además de las sanciones económicas, los sujetos obligados enfrentan el riesgo de daños reputacionales y posibles acciones legales.
 
-En 2025, un caso documentado por El Financiero involucró a una institución financiera que fue multada con 40,000 UMA ($4,525,600 MXN) por no reportar una serie de operaciones sospechosas en el plazo requerido. Este caso subraya la importancia de contar con sistemas efectivos de detección y reporte.
+En 2025, un caso documentado por El Financiero involucró a una institución financiera que fue multada con 40,000 UMA ($4,692,400 MXN) por no reportar una serie de operaciones sospechosas en el plazo requerido. Este caso subraya la importancia de contar con sistemas efectivos de detección y reporte.
 
 Operativamente, no cumplir con esta obligación puede interrumpir las relaciones con otras instituciones financieras y clientes, ya que puede ser percibido como una falta de compromiso con las prácticas de cumplimiento. Por lo tanto, es crucial que los sujetos obligados implementen políticas y procedimientos robustos para gestionar estas obligaciones de manera eficiente.
 
@@ -104,7 +104,7 @@ Recomiendo que las empresas inviertan en soluciones tecnológicas avanzadas y fo
    Deben reportarse aquellas operaciones que, tras un análisis interno, se consideren sospechosas de involucrar fondos ilícitos, independientemente del monto. Esto se debe determinar según los parámetros establecidos en la Evaluación Basada en Riesgos.
 
 3. **¿Qué sanciones enfrenta un sujeto obligado por no presentar el aviso de 24 horas?**
-   Las sanciones pueden variar desde 200 hasta 65,000 UMA, que equivalen aproximadamente a entre $22,628 y $7,354,100 MXN en 2026. Además de las multas, el incumplimiento puede afectar la reputación de la organización y resultar en acciones legales.
+   Las sanciones pueden variar desde 200 hasta 65,000 UMA, que equivalen aproximadamente a entre $23,462 y $7,625,150 MXN en 2026. Además de las multas, el incumplimiento puede afectar la reputación de la organización y resultar en acciones legales.
 
 4. **¿Cómo puede una empresa mejorar su cumplimiento con el aviso de 24 horas?**
    Las empresas pueden mejorar su cumplimiento mediante la implementación de sistemas automatizados de monitoreo, capacitación continua del personal, y la realización de auditorías regulares para evaluar la efectividad de sus procedimientos de detección y reporte.

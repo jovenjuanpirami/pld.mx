@@ -28,7 +28,7 @@ El crecimiento del mercado inmobiliario, impulsado por una demanda sostenida tan
 
 La LFPIORPI, en su Artículo 17, fracción V Bis, establece que el desarrollo inmobiliario, específicamente la recepción de recursos para la construcción, es considerado una actividad vulnerable. Esta clasificación obliga a los desarrolladores y constructores a implementar medidas específicas de prevención de lavado de dinero, entre ellas, la identificación de los beneficiarios controladores de las operaciones.
 
-Los umbrales para la presentación de avisos de actividades vulnerables están definidos en veces el valor de la Unidad de Medida y Actualización (UMA). Para el año 2026, la UMA está establecida en 113.14 pesos mexicanos diarios. Según el Artículo 17, las operaciones que superen el equivalente a 8,025 veces la UMA, es decir, aproximadamente 908,098.50 pesos mexicanos, deben ser reportadas al Servicio de Administración Tributaria (SAT) a través de un aviso de actividad vulnerable.
+Los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) para la presentación de avisos de actividades vulnerables están definidos en veces el valor de la Unidad de Medida y Actualización (UMA). Para el año 2026, la UMA está establecida en 117.31 pesos mexicanos diarios. Según el Artículo 17, las operaciones que superen el equivalente a 8,025 veces la UMA, es decir, aproximadamente 941,412.75 pesos mexicanos, deben ser reportadas al Servicio de Administración Tributaria (SAT) a través de un aviso de actividad vulnerable.
 
 El Artículo 18 de la LFPIORPI, reformado en 2025, amplía las obligaciones de los sujetos obligados a once fracciones. Entre las más relevantes para el sector de la construcción están la Fracción VII, que obliga a realizar una Evaluación Basada en Riesgos (EBR) documentada, y la Fracción VIII, que requiere la implementación de un Manual de Políticas Internas de PLD/FT. Estas obligaciones tienen como objetivo asegurar que las empresas cuenten con procedimientos claros y eficaces para identificar y mitigar riesgos de lavado de dinero.
 
@@ -36,7 +36,7 @@ Además, la definición de beneficiario controlador, ampliada en la fracción II
 
 ## Análisis práctico
 
-La implementación práctica de las medidas de PLD en el sector de la construcción e inmobiliario requiere un enfoque integral y riguroso. Un ejemplo concreto podría ser el de una empresa desarrolladora que vende propiedades por un valor total de 2.8 millones de pesos mensuales. En este caso, dado que cada transacción individual excede el umbral de 908,098.50 pesos (8,025 UMA), el desarrollador está obligado a presentar un aviso de actividad vulnerable al SAT por cada operación.
+La implementación práctica de las medidas de PLD en el sector de la construcción e inmobiliario requiere un enfoque integral y riguroso. Un ejemplo concreto podría ser el de una empresa desarrolladora que vende propiedades por un valor total de 2.8 millones de pesos mensuales. En este caso, dado que cada transacción individual excede el umbral de 941,412.75 pesos (8,025 UMA), el desarrollador está obligado a presentar un aviso de actividad vulnerable al SAT por cada operación.
 
 Los pasos prácticos para cumplir con estas obligaciones incluyen:
 
@@ -52,7 +52,7 @@ Los pasos prácticos para cumplir con estas obligaciones incluyen:
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI puede conllevar sanciones severas para las empresas del sector de la construcción e inmobiliario. Según el Artículo 54, las multas pueden variar desde 200 hasta 65,000 veces la UMA, lo que representa un rango de aproximadamente 22,628 a 7,354,100 pesos mexicanos. Además, el uso de recursos de procedencia ilícita puede ser castigado con penas de prisión de 4 a 10 años, conforme al Artículo 63.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI puede conllevar sanciones severas para las empresas del sector de la construcción e inmobiliario. Según el Artículo 54, las multas pueden variar desde 200 hasta 65,000 veces la UMA, lo que representa un rango de aproximadamente 23,462 a 7,625,150 pesos mexicanos. Además, el uso de recursos de procedencia ilícita puede ser castigado con penas de prisión de 4 a 10 años, conforme al Artículo 63.
 
 Un caso documentado que ilustra las consecuencias del incumplimiento es el de una desarrolladora inmobiliaria en la Ciudad de México, que en 2025 fue multada con 32,000 veces la UMA (aproximadamente 3.6 millones de pesos) por no reportar operaciones que superaban el umbral legal. Este caso subraya la importancia de implementar controles efectivos y mantener un cumplimiento riguroso de las obligaciones legales.
 
@@ -103,13 +103,13 @@ Para maximizar la eficacia de los programas de PLD, las empresas deben invertir 
 ## FAQ
 
 **1. ¿Cómo afecta la nueva fracción V Bis del Artículo 17 a los desarrolladores inmobiliarios?**
-La fracción V Bis del Artículo 17 clasifica la recepción de recursos para la construcción como una actividad vulnerable. Esto significa que los desarrolladores inmobiliarios deben implementar medidas de PLD, incluyendo la presentación de avisos de actividad vulnerable al SAT cuando las transacciones superen los umbrales establecidos de 8,025 UMA, equivalentes a aproximadamente 908,098.50 pesos mexicanos.
+La fracción V Bis del Artículo 17 clasifica la recepción de recursos para la construcción como una actividad vulnerable. Esto significa que los desarrolladores inmobiliarios deben implementar medidas de PLD, incluyendo la presentación de avisos de actividad vulnerable al SAT cuando las transacciones superen los umbrales establecidos de 8,025 UMA, equivalentes a aproximadamente 941,412.75 pesos mexicanos.
 
 **2. ¿Qué se considera un beneficiario controlador según la LFPIORPI?**
 La LFPIORPI, en su fracción III del Artículo 3, define al beneficiario controlador como la persona que posee directa o indirectamente al menos el 25% del capital o los derechos de voto de una entidad. Esta definición incluye tanto al beneficiario final como al propietario real, ampliando el alcance para identificar a quienes ejercen control efectivo sobre las operaciones.
 
 **3. ¿Cuáles son las sanciones por no cumplir con las obligaciones de PLD en el sector inmobiliario?**
-El Artículo 54 de la LFPIORPI establece multas que varían desde 200 hasta 65,000 UMA, lo que equivale a aproximadamente 22,628 a 7,354,100 pesos mexicanos. Además, el uso de recursos de procedencia ilícita puede resultar en penas de prisión de 4 a 10 años según el Artículo 63.
+El Artículo 54 de la LFPIORPI establece multas que varían desde 200 hasta 65,000 UMA, lo que equivale a aproximadamente 23,462 a 7,625,150 pesos mexicanos. Además, el uso de recursos de procedencia ilícita puede resultar en penas de prisión de 4 a 10 años según el Artículo 63.
 
 **4. ¿Qué debe incluir una Evaluación Basada en Riesgos (EBR) documentada?**
 Una EBR documentada debe incluir una evaluación detallada de los riesgos de lavado de dinero asociados a las operaciones de una empresa, considerando factores como el perfil del cliente, la naturaleza de las transacciones y la localización geográfica del proyecto. La EBR debe ser revisada y actualizada regularmente para reflejar cambios en los productos o servicios ofrecidos.

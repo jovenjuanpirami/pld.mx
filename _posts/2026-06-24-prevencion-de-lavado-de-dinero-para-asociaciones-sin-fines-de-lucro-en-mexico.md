@@ -28,7 +28,7 @@ Dado este contexto, es esencial que las ASFL comprendan plenamente sus obligacio
 
 La LFPIORPI, promulgada originalmente el 17 de octubre de 2012, y reformada en 2025, establece un marco específico para regular las actividades vulnerables en México. Según el Artículo 17, las asociaciones sin fines de lucro que reciben donativos se encuentran clasificadas dentro de las actividades vulnerables, específicamente bajo la fracción XI. Esto implica que deben cumplir con obligaciones particulares para prevenir que sus operaciones sean utilizadas para el lavado de dinero o financiamiento al terrorismo.
 
-Una de las obligaciones clave es la presentación de avisos al SAT sobre las operaciones que superen ciertos umbrales. Conforme al Artículo 18, las ASFL deben reportar cualquier operación que exceda las 1,605 veces el valor diario de la Unidad de Medida y Actualización (UMA), lo que equivale a aproximadamente 181,628 pesos mexicanos en 2026, considerando que el valor de la UMA es de 113.14 pesos.
+Una de las obligaciones clave es la presentación de avisos al SAT sobre las operaciones que superen ciertos umbrales. Conforme al Artículo 18, las ASFL deben reportar cualquier operación que exceda las 1,605 veces el valor diario de la Unidad de Medida y Actualización (UMA), lo que equivale a aproximadamente 188,283 pesos mexicanos en 2026, considerando que el valor de la UMA es de 117.31 pesos.
 
 Además, la reforma de 2025 introdujo nuevas obligaciones bajo el Artículo 18, tales como la Evaluación Basada en Riesgos (EBR) documentada (fracción VII), la implementación de un Manual de Políticas Internas PLD/FT (fracción VIII), y la capacitación anual al personal (fracción IX). Estas obligaciones buscan fortalecer la capacidad de las ASFL para identificar y mitigar los riesgos asociados con el lavado de dinero.
 
@@ -42,7 +42,7 @@ En la práctica, las ASFL deben implementar un conjunto de medidas preventivas p
 
 3. **Monitoreo y Registro de Operaciones:** Implementar mecanismos automatizados para el monitoreo de las transacciones. Herramientas como Artu pueden facilitar este proceso al ofrecer módulos de monitoreo transaccional y generación de reportes.
 
-4. **Reporte de Actividades Vulnerables:** Cuando un donativo exceda el umbral establecido de 1,605 UMA (181,628 pesos), la ASFL debe presentar un aviso al SAT dentro de los primeros 15 días hábiles del mes siguiente.
+4. **Reporte de Actividades Vulnerables:** Cuando un donativo exceda el umbral establecido de 1,605 UMA (188,283 pesos), la ASFL debe presentar un aviso al SAT dentro de los primeros 15 días hábiles del mes siguiente.
 
 5. **Capacitación y Auditoría:** Realizar capacitaciones anuales al personal para asegurar que estén al tanto de las políticas internas de PLD y someterse a auditorías internas o externas para verificar el cumplimiento.
 
@@ -50,7 +50,7 @@ Por ejemplo, una asociación que recibe un donativo de 250,000 pesos debe no sol
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones bajo la LFPIORPI trae consigo sanciones significativas. Según el Artículo 54, las multas pueden variar desde 200 hasta 65,000 veces la UMA, es decir, desde 22,628 hasta 7,354,100 pesos mexicanos. Además, el uso de recursos de procedencia ilícita, sancionado bajo el Artículo 63, puede resultar en penas de prisión de 4 a 10 años.
+El incumplimiento de las obligaciones bajo la LFPIORPI trae consigo sanciones significativas. Según el Artículo 54, las multas pueden variar desde 200 hasta 65,000 veces la UMA, es decir, desde 23,462 hasta 7,625,150 pesos mexicanos. Además, el uso de recursos de procedencia ilícita, sancionado bajo el Artículo 63, puede resultar en penas de prisión de 4 a 10 años.
 
 Un caso relevante fue el de una reconocida fundación que, en 2024, fue investigada por la Unidad de Inteligencia Financiera (UIF) tras recibir múltiples donativos de origen dudoso, lo que resultó en el bloqueo de sus cuentas bancarias y una multa de 5 millones de pesos. Este ejemplo subraya la importancia de evaluar rigurosamente cada donativo.
 
@@ -77,11 +77,11 @@ Estas prácticas no solo ayudan a cumplir con la regulación, sino que también 
 | Obligación | Descripción | Umbral en UMA | Equivalente en MXN (2026) |
 |------------|-------------|---------------|--------------------------|
 | Debida Diligencia del Cliente | Verificación de identidad y origen de fondos | N/A | N/A |
-| Aviso al SAT | Reporte de donativos significativos | 1,605 UMA | 181,628 MXN |
+| Aviso al SAT | Reporte de donativos significativos | 1,605 UMA | 188,283 MXN |
 | Conservación de Documentos | Mantenimiento de registros por 10 años | N/A | N/A |
 | Capacitación Anual | Formación del personal sobre PLD | N/A | N/A |
 
-La tabla anterior resume las principales obligaciones de las ASFL bajo la LFPIORPI, destacando los umbrales aplicables y su equivalente en pesos mexicanos para el año 2026.
+La tabla anterior resume las principales obligaciones de las ASFL bajo la LFPIORPI, destacando los [umbrales aplicables](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) y su equivalente en pesos mexicanos para el año 2026.
 
 ## Conclusión estratégica
 
@@ -97,11 +97,11 @@ La LFPIORPI clasifica a las asociaciones sin fines de lucro que reciben donativo
 
 **¿Qué umbral de donativos obliga a presentar un aviso al SAT?**
 
-Conforme al Artículo 18 de la LFPIORPI, el umbral para presentar un aviso al SAT es de 1,605 veces el valor de la UMA, lo que equivale a aproximadamente 181,628 pesos mexicanos en 2026. Cualquier donativo que supere este monto debe ser reportado al SAT dentro de los plazos establecidos.
+Conforme al Artículo 18 de la LFPIORPI, el umbral para presentar un aviso al SAT es de 1,605 veces el valor de la UMA, lo que equivale a aproximadamente 188,283 pesos mexicanos en 2026. Cualquier donativo que supere este monto debe ser reportado al SAT dentro de los plazos establecidos.
 
 **¿Cuáles son las sanciones por no cumplir con la LFPIORPI?**
 
-Las sanciones por incumplimiento de la LFPIORPI incluyen multas que pueden ir desde 22,628 hasta 7,354,100 pesos mexicanos, dependiendo de la gravedad de la infracción. Además, el uso de recursos de procedencia ilícita puede conllevar penas de prisión de 4 a 10 años.
+Las sanciones por incumplimiento de la LFPIORPI incluyen multas que pueden ir desde 23,462 hasta 7,625,150 pesos mexicanos, dependiendo de la gravedad de la infracción. Además, el uso de recursos de procedencia ilícita puede conllevar penas de prisión de 4 a 10 años.
 
 **¿Qué tecnologías pueden ayudar a las ASFL a cumplir con sus obligaciones de PLD?**
 

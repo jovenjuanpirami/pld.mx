@@ -30,7 +30,7 @@ La LFPIORPI, promulgada el 17 de octubre de 2012 y reformada sustantivamente el 
 
 El Artículo 18, modificado en la última reforma, ahora contempla 11 fracciones de obligaciones, incrementando así las responsabilidades de los sujetos obligados. Entre estas, la fracción VIII exige la creación de un Manual de Políticas Internas PLD/FT, mientras que la fracción X demanda la implementación de mecanismos automatizados de monitoreo, un requisito clave que Compliance 360 aborda de manera efectiva. Estos mecanismos son esenciales para identificar operaciones preocupantes, que deben ser reportadas a la Unidad de Inteligencia Financiera (UIF) dentro de las 24 horas, conforme al Artículo 18, fracción VI, párrafo segundo.
 
-Los umbrales también cambiaron con la reforma, ahora expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, la UMA se sitúa en 113.14 pesos mexicanos diarios, lo que implica que las actividades vulnerables deben ser reportadas si superan los umbrales específicos establecidos en esta medida. Por ejemplo, una operación inmobiliaria que exceda las 8,025 veces la UMA, equivalente a aproximadamente novecientos mil pesos, debe ser documentada y reportada.
+Los umbrales también cambiaron con la reforma, ahora expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, la UMA se sitúa en 117.31 pesos mexicanos diarios, lo que implica que las actividades vulnerables deben ser reportadas si superan los umbrales específicos establecidos en esta medida. Por ejemplo, una operación inmobiliaria que exceda las 8,025 veces la UMA, equivalente a aproximadamente novecientos mil pesos, debe ser documentada y reportada.
 
 ## Análisis práctico
 
@@ -50,7 +50,7 @@ Consideremos una firma inmobiliaria que vende aproximadamente 12 unidades al mes
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones estipuladas en la LFPIORPI conlleva sanciones significativas. Según el Artículo 54, las multas por infracciones pueden oscilar entre 200 y 65,000 veces la UMA, es decir, desde 22,628 hasta 7,354,100 pesos mexicanos aproximadamente. Estas sanciones no solo impactan financieramente a las empresas, sino que también dañan su reputación, afectando su posición en el mercado.
+El incumplimiento de las obligaciones estipuladas en la LFPIORPI conlleva sanciones significativas. Según el Artículo 54, las multas por infracciones pueden oscilar entre 200 y 65,000 veces la UMA, es decir, desde 23,462 hasta 7,625,150 pesos mexicanos aproximadamente. Estas sanciones no solo impactan financieramente a las empresas, sino que también dañan su reputación, afectando su posición en el mercado.
 
 Un caso notable fue el de una institución financiera sancionada en 2024 con una multa de 50,000 UMA, equivalente a más de 5.6 millones de pesos, por no implementar controles adecuados para la identificación de beneficiarios controladores, tal como exige el Capítulo IV Bis de la LFPIORPI. Este ejemplo subraya la importancia de contar con sistemas como Compliance 360, que facilitan el cumplimiento de estas obligaciones.
 

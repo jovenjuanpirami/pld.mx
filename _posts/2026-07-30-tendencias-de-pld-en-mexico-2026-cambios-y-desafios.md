@@ -32,11 +32,11 @@ La reforma de la LFPIORPI del 16 de julio de 2025 y el reglamento reformado el 2
 
 La fracción III del Artículo 3 amplía la definición de Beneficiario Controlador, incluyendo tanto al beneficiario final como al propietario real, quienes ejercen control efectivo directo o indirecto del 25% del capital o votos. Esta definición es crucial, ya que obliga a los sujetos obligados a identificar y documentar adecuadamente a los beneficiarios controladores en sus operaciones.
 
-En términos de umbrales, estos ahora se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 113.14 pesos mexicanos diarios. Por ejemplo, para las actividades de desarrollo inmobiliario incluidas en la nueva fracción V Bis del Artículo 17, la recepción de recursos para construcción supera los 8,025 UMA, equivalentes a aproximadamente 908,098.50 pesos mexicanos, lo que activa la obligación de presentar avisos de actividades vulnerables.
+En términos de umbrales, estos ahora se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 117.31 pesos mexicanos diarios. Por ejemplo, para las actividades de desarrollo inmobiliario incluidas en la nueva fracción V Bis del Artículo 17, la recepción de recursos para construcción supera los 8,025 UMA, equivalentes a aproximadamente 941,412.75 pesos mexicanos, lo que activa la obligación de presentar avisos de actividades vulnerables.
 
 Además, el Capítulo IV Bis, que comprende los Artículos 33 Bis, Ter y Quáter, establece un régimen específico para el Beneficiario Controlador, obligando a los sujetos a mantener registros precisos que faciliten la identificación de los verdaderos propietarios de las entidades involucradas en operaciones financieras.
 
-Con estas reformas, la LFPIORPI no solo establece un marco claramente definido para el cumplimiento, sino que también impone sanciones severas por incumplimiento, como se detalla en el Artículo 54, que incluye multas de 200 a 65,000 UMA (aproximadamente 22,628 a 7,354,100 pesos mexicanos) o del 10 al 100% del valor de la operación.
+Con estas reformas, la LFPIORPI no solo establece un marco claramente definido para el cumplimiento, sino que también impone sanciones severas por incumplimiento, como se detalla en el Artículo 54, que incluye multas de 200 a 65,000 UMA (aproximadamente 23,462 a 7,625,150 pesos mexicanos) o del 10 al 100% del valor de la operación.
 
 Una vez entendido esto, veamos cómo estas obligaciones se implementan en la práctica por los sujetos obligados.
 
@@ -60,7 +60,7 @@ Ahora, considere las consecuencias de no cumplir con estas regulaciones.
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de la LFPIORPI conlleva riesgos significativos y sanciones severas. Según el Artículo 54 de la ley, las multas pueden oscilar entre 200 y 65,000 veces la UMA, lo que equivale a montos entre aproximadamente 22,628 y 7,354,100 pesos mexicanos. Además, el Artículo 62 impone penas de prisión de 2 a 8 años por declarar falsamente, mientras que el Artículo 63 establece penas de 4 a 10 años por usar recursos de procedencia ilícita.
+El incumplimiento de las obligaciones de la LFPIORPI conlleva riesgos significativos y sanciones severas. Según el Artículo 54 de la ley, las multas pueden oscilar entre 200 y 65,000 veces la UMA, lo que equivale a montos entre aproximadamente 23,462 y 7,625,150 pesos mexicanos. Además, el Artículo 62 impone penas de prisión de 2 a 8 años por declarar falsamente, mientras que el Artículo 63 establece penas de 4 a 10 años por usar recursos de procedencia ilícita.
 
 Por ejemplo, en 2025, la UIF llevó a cabo un operativo que resultó en el bloqueo de cuentas vinculadas a una red de lavado de dinero que operaba a través de criptomonedas, subrayando la efectividad de las medidas de cumplimiento. Este caso demuestra cómo el incumplimiento puede resultar en acciones legales significativas y daño reputacional.
 
@@ -126,7 +126,7 @@ Sí, según la fracción IX del Artículo 18, todos los empleados en posiciones 
 
 **4. ¿Qué sanciones se aplican por no presentar avisos de actividades vulnerables?**
 
-El Artículo 54 de la LFPIORPI establece que la omisión de presentar avisos de actividades vulnerables puede resultar en multas de 200 a 65,000 UMA, que equivalen a montos entre aproximadamente 22,628 y 7,354,100 pesos mexicanos. Además, la falta de presentación puede llevar a sanciones administrativas y posibles acciones legales contra la empresa y sus directivos responsables.
+El Artículo 54 de la LFPIORPI establece que la omisión de presentar avisos de actividades vulnerables puede resultar en multas de 200 a 65,000 UMA, que equivalen a montos entre aproximadamente 23,462 y 7,625,150 pesos mexicanos. Además, la falta de presentación puede llevar a sanciones administrativas y posibles acciones legales contra la empresa y sus directivos responsables.
 
 **5. ¿Es necesario realizar auditorías internas de PLD?**
 

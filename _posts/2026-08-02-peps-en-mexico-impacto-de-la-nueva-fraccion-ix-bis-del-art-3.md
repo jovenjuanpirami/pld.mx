@@ -30,7 +30,7 @@ La fracción IX Bis del Artículo 3 de la LFPIORPI redefine a las Personas Polí
 
 Conforme al Artículo 18, los sujetos obligados deben implementar procedimientos de Debida Diligencia del Cliente (DDC) para identificar a las PEPs y establecer medidas de monitoreo continuo. La identificación de PEPs implica verificar si un cliente o beneficiario controlador cumple con los criterios de PEP, lo cual puede realizarse mediante listas oficiales y fuentes públicas de información.
 
-Los umbrales de reporte para operaciones con PEPs se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), la cual en 2026 se sitúa en 113.14 pesos mexicanos diarios. Por ejemplo, una operación que supere las 1,500 UMA, aproximadamente 169,710 pesos, debe ser reportada como actividad vulnerable. Este umbral busca asegurar que las operaciones de cierto volumen sean escrutadas con mayor rigor, minimizando así el riesgo de que recursos de procedencia ilícita ingresen al sistema financiero.
+Los umbrales de reporte para operaciones con PEPs se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), la cual en 2026 se sitúa en 117.31 pesos mexicanos diarios. Por ejemplo, una operación que supere las 1,500 UMA, aproximadamente 175,965 pesos, debe ser reportada como actividad vulnerable. Este umbral busca asegurar que las operaciones de cierto volumen sean escrutadas con mayor rigor, minimizando así el riesgo de que recursos de procedencia ilícita ingresen al sistema financiero.
 
 ## Análisis práctico
 
@@ -47,7 +47,7 @@ Un ejemplo ilustrativo es el de una correduría que realiza operaciones en el me
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las disposiciones relativas a PEPs puede resultar en sanciones significativas. Según el Artículo 54 de la LFPIORPI, las multas por infracciones oscilan entre 200 y 65,000 UMA, es decir, de aproximadamente 22,628 pesos hasta 7,354,100 pesos. Además, el uso de recursos de procedencia ilícita, como se describe en el Artículo 63, puede conllevar penas de prisión de 4 a 10 años.
+El incumplimiento de las disposiciones relativas a PEPs puede resultar en sanciones significativas. Según el Artículo 54 de la LFPIORPI, las multas por infracciones oscilan entre 200 y 65,000 UMA, es decir, de aproximadamente 23,462 pesos hasta 7,625,150 pesos. Además, el uso de recursos de procedencia ilícita, como se describe en el Artículo 63, puede conllevar penas de prisión de 4 a 10 años.
 
 Un caso documentado es el de una institución financiera sancionada en 2025 por no reportar adecuadamente las operaciones de un funcionario público que generó depósitos sospechosos por 5 millones de pesos. La sanción incluyó una multa de 50,000 UMA y la obligación de revisar sus procedimientos de DDC.
 
@@ -90,7 +90,7 @@ La reforma de la LFPIORPI de 2025 representa un avance significativo en la regul
 La nueva definición amplía el espectro de individuos considerados PEPs, incluyendo ex-funcionarios y colaboradores cercanos. Esto implica que los sujetos obligados deben actualizar sus procedimientos de DDC para considerar estos cambios, incrementando la cantidad de individuos bajo supervisión y ajustando sus matrices de riesgo.
 
 **2. ¿Cuál es el impacto del cambio de umbrales a UMA en las operaciones con PEPs?**
-El uso de UMA en lugar de salarios mínimos permite una adaptación más dinámica a las condiciones económicas actuales. En 2026, una operación que supere las 1,500 UMA, aproximadamente 169,710 pesos, debe ser reportada, lo cual establece un umbral más estándar y menos susceptible a variaciones.
+El uso de UMA en lugar de salarios mínimos permite una adaptación más dinámica a las condiciones económicas actuales. En 2026, una operación que supere las 1,500 UMA, aproximadamente 175,965 pesos, debe ser reportada, lo cual establece un umbral más estándar y menos susceptible a variaciones.
 
 **3. ¿Es obligatoria la capacitación sobre PEPs para el personal de los sujetos obligados?**
 Sí, conforme a la fracción IX del Artículo 18 de la LFPIORPI, es obligatoria una capacitación anual que incluya la identificación y gestión de PEPs, asegurando que el personal esté al tanto de las últimas regulaciones y mejores prácticas.

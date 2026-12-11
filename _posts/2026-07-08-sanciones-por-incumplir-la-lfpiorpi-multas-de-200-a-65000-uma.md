@@ -18,9 +18,9 @@ artu_tema: regularizacion
 
 ## Introducción analítica
 
-El marco regulatorio en México para la prevención de lavado de dinero y financiamiento al terrorismo ha evolucionado significativamente desde la publicación de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI) el 17 de octubre de 2012. Con la reforma sustantiva del 16 de julio de 2025, las obligaciones para los sujetos obligados se han intensificado, reflejando un esfuerzo por alinearse con las mejores prácticas internacionales y las recomendaciones del Grupo de Acción Financiera (GAFI). En este contexto, las sanciones por incumplimiento de la LFPIORPI han sido ajustadas para ser más efectivas, variando de 200 a 65,000 veces la Unidad de Medida y Actualización (UMA), lo que equivale actualmente a un rango de 22,628 a 7,354,100 pesos mexicanos.
+El marco regulatorio en México para la prevención de lavado de dinero y financiamiento al terrorismo ha evolucionado significativamente desde la publicación de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI) el 17 de octubre de 2012. Con la reforma sustantiva del 16 de julio de 2025, las obligaciones para los sujetos obligados se han intensificado, reflejando un esfuerzo por alinearse con las mejores prácticas internacionales y las recomendaciones del Grupo de Acción Financiera (GAFI). En este contexto, las sanciones por incumplimiento de la LFPIORPI han sido ajustadas para ser más efectivas, variando de 200 a 65,000 veces la Unidad de Medida y Actualización (UMA), lo que equivale actualmente a un rango de 23,462 a 7,625,150 pesos mexicanos.
 
-En 2026, la Unidad de Medida y Actualización (UMA) se sitúa en 113.14 pesos diarios. Esta actualización no solo afecta las multas, sino también los umbrales de las actividades vulnerables enumeradas en el Artículo 17 de la LFPIORPI. El objetivo de estas reformas es aumentar la capacidad de supervisión y sanción por parte de las autoridades, como el Servicio de Administración Tributaria (SAT) y la Unidad de Inteligencia Financiera (UIF). Según datos del SAT, actualmente hay más de 8,500 sujetos obligados registrados, lo que evidencia la relevancia y el alcance de esta normativa.
+En 2026, la Unidad de Medida y Actualización (UMA) se sitúa en 117.31 pesos diarios. Esta actualización no solo afecta las multas, sino también los umbrales de las actividades vulnerables enumeradas en el Artículo 17 de la LFPIORPI. El objetivo de estas reformas es aumentar la capacidad de supervisión y sanción por parte de las autoridades, como el Servicio de Administración Tributaria (SAT) y la Unidad de Inteligencia Financiera (UIF). Según datos del SAT, actualmente hay más de 8,500 sujetos obligados registrados, lo que evidencia la relevancia y el alcance de esta normativa.
 
 La implementación de estas reformas genera un desafío significativo para los sujetos obligados, que deben adaptar sus políticas y procedimientos internos para cumplir con las nuevas exigencias regulatorias. El presente artículo aborda en detalle el marco legal, los riesgos, las sanciones aplicables y las mejores prácticas para evitar sanciones severas, proporcionando un análisis exhaustivo para profesionales del cumplimiento normativo.
 
@@ -30,14 +30,14 @@ La LFPIORPI, en su Artículo 54, especifica las sanciones aplicables por incumpl
 
 ### Artículo 54: Sanciones
 
-- **Multas de 200 a 65,000 UMA**: Dependiendo de la violación, las multas pueden alcanzar hasta 7,354,100 pesos mexicanos.
+- **Multas de 200 a 65,000 UMA**: Dependiendo de la violación, las multas pueden alcanzar hasta 7,625,150 pesos mexicanos.
 - **Implicaciones del Artículo 18**: Las obligaciones descritas en las fracciones del Artículo 18, como la Evaluación Basada en Riesgos (EBR), la auditoría PLD y los mecanismos automatizados de monitoreo, son puntos críticos para el cumplimiento. El incumplimiento de cualquiera de estas obligaciones puede resultar en sanciones considerables.
 
 ### Umbrales y Obligaciones
 
 El Artículo 17 enumera las actividades vulnerables sujetas a la obligación de reportar, incluyendo nuevas fracciones como el desarrollo inmobiliario y las operaciones con activos virtuales. Estos umbrales, expresados en UMA, determinan cuándo un sujeto obligado debe presentar un aviso de actividad vulnerable al SAT.
 
-Por ejemplo, una operación de compra de bienes inmuebles por un valor superior a 8,025 UMA (aproximadamente 908,098.50 pesos) debe ser reportada. Este cambio de umbrales de salario mínimo a UMA simplifica la actualización de las cifras conforme a la inflación y otros factores económicos.
+Por ejemplo, una operación de compra de bienes inmuebles por un valor superior a 8,025 UMA (aproximadamente 941,412.75 pesos) debe ser reportada. Este cambio de umbrales de salario mínimo a UMA simplifica la actualización de las cifras conforme a la inflación y otros factores económicos.
 
 ## Análisis práctico
 
@@ -57,7 +57,7 @@ El incumplimiento de la LFPIORPI conlleva riesgos significativos que van más al
 
 ### Consecuencias específicas
 
-- **Multas económicas**: Como ya se mencionó, las multas pueden ser exorbitantes, llegando hasta 7,354,100 pesos mexicanos.
+- **Multas económicas**: Como ya se mencionó, las multas pueden ser exorbitantes, llegando hasta 7,625,150 pesos mexicanos.
 - **Acciones legales**: Los directivos pueden enfrentar cargos penales bajo el Artículo 62, que prevé penas de prisión de 2 a 8 años por declaraciones falsas.
 - **Intervención regulatoria**: La UIF puede inmovilizar activos si se detectan irregularidades, lo que podría paralizar temporalmente las operaciones de la empresa.
 

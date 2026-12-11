@@ -32,7 +32,7 @@ La reforma de la LFPIORPI de 2025 introdujo cambios significativos en las obliga
 
 Conforme a la LFPIORPI, los sujetos obligados deben implementar políticas y procedimientos diseñados para mitigar eficazmente los riesgos identificados. Estos procedimientos deben estar documentados y disponibles para su revisión por las autoridades competentes, incluyendo el SAT y la UIF. Además, los sujetos obligados deben actualizar periódicamente su evaluación de riesgos para reflejar cambios en el entorno operativo o en el alcance de sus actividades.
 
-Los umbrales establecidos en la LFPIORPI se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, la UMA se ha fijado en $113.14 MXN diarios. Esto implica que las actividades vulnerables que superen ciertos umbrales, calculados en UMA, requieren una atención especial en las evaluaciones de riesgo. Por ejemplo, una operación que exceda las 8,025 UMA, equivalente a aproximadamente novecientos mil pesos, debe ser considerada como de alto riesgo y manejada con medidas de control más estrictas.
+Los umbrales establecidos en la LFPIORPI se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, la UMA se ha fijado en $117.31 MXN diarios. Esto implica que las actividades vulnerables que superen ciertos umbrales, calculados en UMA, requieren una atención especial en las evaluaciones de riesgo. Por ejemplo, una operación que exceda las 8,025 UMA, equivalente a aproximadamente novecientos mil pesos, debe ser considerada como de alto riesgo y manejada con medidas de control más estrictas.
 
 ## Análisis práctico
 
@@ -49,9 +49,9 @@ La implementación efectiva de la EBR no solo ayuda a cumplir con los requisitos
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI, incluyendo la EBR, puede acarrear sanciones significativas. Según el Artículo 54 de la ley, las multas pueden oscilar entre 200 y 65,000 UMA, lo que representa un rango de aproximadamente $22,628 a $7,354,100 MXN. Además, las sanciones pueden calcularse también como un porcentaje del valor de la operación involucrada, variando entre el 10 y el 100% del valor total.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI, incluyendo la EBR, puede acarrear sanciones significativas. Según el Artículo 54 de la ley, las multas pueden oscilar entre 200 y 65,000 UMA, lo que representa un rango de aproximadamente $23,462 a $7,625,150 MXN. Además, las sanciones pueden calcularse también como un porcentaje del valor de la operación involucrada, variando entre el 10 y el 100% del valor total.
 
-Existen casos documentados donde el incumplimiento de estas normativas ha resultado en sanciones severas. Por ejemplo, en 2025, una entidad financiera fue multada con 50,000 UMA por no haber documentado adecuadamente su evaluación de riesgos, lo que se tradujo en una multa de aproximadamente $5,657,000 MXN. Esto no solo tuvo un impacto financiero significativo, sino que también afectó su reputación y relaciones con clientes y socios de negocio.
+Existen casos documentados donde el incumplimiento de estas normativas ha resultado en sanciones severas. Por ejemplo, en 2025, una entidad financiera fue multada con 50,000 UMA por no haber documentado adecuadamente su evaluación de riesgos, lo que se tradujo en una multa de aproximadamente $5,865,500 MXN. Esto no solo tuvo un impacto financiero significativo, sino que también afectó su reputación y relaciones con clientes y socios de negocio.
 
 Las implicaciones operativas del incumplimiento son igualmente importantes. La falta de una EBR adecuada puede resultar en una mayor exposición a actividades ilícitas, lo que podría llevar a investigaciones y auditorías más estrictas por parte de las autoridades. Adicionalmente, esto puede afectar la relación de la entidad con sus clientes, quienes podrían percibir una falta de compromiso con las mejores prácticas de compliance.
 

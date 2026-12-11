@@ -19,7 +19,7 @@ artu_tema: actividades-vulnerables
 ## Introducción Analítica
 En México, las pequeñas y medianas empresas (PyMEs) representan el 99.8% del total de las empresas y generan el 52% del Producto Interno Bruto, según datos del INEGI. Sin embargo, su papel en el ecosistema económico no las exime de cumplir con obligaciones en materia de Prevención de Lavado de Dinero (PLD) bajo la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI). La reforma sustantiva de la LFPIORPI publicada el 16 de julio de 2025 introdujo nuevas obligaciones específicas que afectan directamente a las PyMEs, ampliando el marco regulatorio al que deben responder.
 
-Las PyMEs enfrentan el reto de cumplir con estas obligaciones en un entorno donde los recursos financieros y técnicos son limitados. La necesidad de implementar medidas de Evaluación Basada en Riesgos (EBR), desarrollar un Manual de Políticas Internas y utilizar mecanismos automatizados de monitoreo, como lo estipula el Artículo 18, fracciones VII, VIII y X respectivamente, es crítica para evitar sanciones que pueden alcanzar hasta los $7,354,100 MXN, como establece el Artículo 54 de la LFPIORPI.
+Las PyMEs enfrentan el reto de cumplir con estas obligaciones en un entorno donde los recursos financieros y técnicos son limitados. La necesidad de implementar medidas de Evaluación Basada en Riesgos (EBR), desarrollar un Manual de Políticas Internas y utilizar mecanismos automatizados de monitoreo, como lo estipula el Artículo 18, fracciones VII, VIII y X respectivamente, es crítica para evitar sanciones que pueden alcanzar hasta los $7,625,150 MXN, como establece el Artículo 54 de la LFPIORPI.
 
 Las cifras del último reporte del padrón público del SAT indican que hay más de 8,500 sujetos obligados, y un porcentaje significativo son PyMEs involucradas en actividades vulnerables descritas en el Artículo 17 de la LFPIORPI, como el desarrollo inmobiliario y la comercialización de obras de arte. Enfrentan el desafío de implementar un sistema robusto de cumplimiento sin desviar recursos excesivos de sus actividades principales.
 
@@ -34,7 +34,7 @@ El Artículo 18 detalla 11 fracciones de obligaciones que los sujetos obligados 
 - **Fracción X**: Implementación de mecanismos automatizados de monitoreo para detectar operaciones inusuales o preocupantes de manera efectiva.
 - **Fracción XI**: Auditoría PLD que puede ser interna o externa, para evaluar la efectividad del sistema de cumplimiento implementado.
 
-Los umbrales de reporte están expresados en Unidades de Medida y Actualización (UMA), con la UMA de 2026 siendo de $113.14 MXN diarios. Por ejemplo, para operaciones de compra-venta de bienes inmuebles, el umbral es de 8,025 UMA, lo que equivale aproximadamente a $907,808 MXN. Las PyMEs que realizan operaciones por encima de este umbral deben presentar los avisos correspondientes al SAT.
+Los umbrales de reporte están expresados en Unidades de Medida y Actualización (UMA), con la UMA de 2026 siendo de $117.31 MXN diarios. Por ejemplo, para operaciones de compra-venta de bienes inmuebles, el umbral es de 8,025 UMA, lo que equivale aproximadamente a $941,413 MXN. Las PyMEs que realizan operaciones por encima de este umbral deben presentar los avisos correspondientes al SAT.
 
 ## Análisis Práctico
 Implementar las medidas de cumplimiento PLD es un desafío operativo para las PyMEs, que a menudo carecen de las estructuras administrativas robustas de las grandes corporaciones. Sin embargo, existen pasos específicos que pueden seguir para asegurar el cumplimiento efectivo.
@@ -55,9 +55,9 @@ Incorporar tecnología como Artu, un software de compliance que integra módulos
 Realizar auditorías regulares, preferiblemente trimestrales, para evaluar el cumplimiento con las políticas PLD/FT. Estas auditorías pueden ser internas o contratarse a un tercero especializado. El objetivo es identificar brechas en el sistema de cumplimiento y tomar medidas correctivas de inmediato.
 
 ## Riesgos y Consecuencias
-El incumplimiento de las obligaciones PLD puede resultar en sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 UMA, lo que representa entre $22,628 MXN y $7,354,100 MXN. Además, la omisión o falsificación de información en los avisos puede conllevar penas de prisión de 2 a 8 años, conforme al Artículo 62.
+El incumplimiento de las obligaciones PLD puede resultar en sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 UMA, lo que representa entre $23,462 MXN y $7,625,150 MXN. Además, la omisión o falsificación de información en los avisos puede conllevar penas de prisión de 2 a 8 años, conforme al Artículo 62.
 
-Un caso documentado en 2025 involucró a una notaría que fue sancionada con una multa de 15,000 UMA (aproximadamente $1,697,100 MXN) por no reportar operaciones de compra-venta de bienes raíces que superaban el umbral. Este ejemplo subraya la importancia de un monitoreo eficaz y reportes precisos.
+Un caso documentado en 2025 involucró a una notaría que fue sancionada con una multa de 15,000 UMA (aproximadamente $1,759,650 MXN) por no reportar operaciones de compra-venta de bienes raíces que superaban el umbral. Este ejemplo subraya la importancia de un monitoreo eficaz y reportes precisos.
 
 Las implicaciones operativas incluyen la pérdida de reputación y la posible interrupción de las operaciones diarias debido a investigaciones regulatorias. Las PyMEs deben considerar estas consecuencias al implementar medidas de cumplimiento estrictas para proteger sus operaciones y reputación.
 
@@ -80,7 +80,7 @@ Las PyMEs avanzadas en el cumplimiento PLD emplean una serie de prácticas para 
 
 | Actividad Vulnerable | Umbral en UMA | Equivalente en MXN (2026) |
 |----------------------|--------------|------------------------|
-| Bienes Inmuebles     | 8,025        | $907,808               |
+| Bienes Inmuebles     | 8,025        | $941,413               |
 | Joyería              | 3,210        | $362,379               |
 | Obras de Arte        | 2,400        | $271,536               |
 

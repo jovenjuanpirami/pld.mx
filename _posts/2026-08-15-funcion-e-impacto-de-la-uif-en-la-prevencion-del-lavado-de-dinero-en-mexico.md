@@ -36,11 +36,11 @@ Entre las obligaciones destacadas del Artículo 18 se incluyen:
 - **Fracción X**: Uso de mecanismos automatizados de monitoreo para detectar operaciones inusuales o preocupantes de manera eficiente.
 - **Fracción XI**: Realización de auditorías PLD, las cuales pueden ser internas o externas, para garantizar el cumplimiento y la efectividad de los controles implementados.
 
-Los umbrales para la presentación de avisos se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que en 2026 es de $113.14 MXN diarios. Por ejemplo, un reporte de operación por $905,120 MXN equivaldría a aproximadamente ocho mil UMA, superando el umbral para notificar operaciones relevantes.
+Los umbrales para la presentación de avisos se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que en 2026 es de $117.31 MXN diarios. Por ejemplo, un reporte de operación por $938,480 MXN equivaldría a aproximadamente ocho mil UMA, superando el umbral para notificar operaciones relevantes.
 
 ## Análisis práctico
 
-La implementación práctica de las obligaciones regulatorias por parte de los sujetos obligados puede ilustrarse con ejemplos concretos. Un desarrollador inmobiliario que recibe recursos para la construcción, ahora incluido como actividad vulnerable bajo la nueva fracción V Bis del Artículo 17, debe reportar los recursos recibidos cuando exceden los ocho mil UMA, es decir, unos $905,120 MXN.
+La implementación práctica de las obligaciones regulatorias por parte de los sujetos obligados puede ilustrarse con ejemplos concretos. Un desarrollador inmobiliario que recibe recursos para la construcción, ahora incluido como actividad vulnerable bajo la nueva fracción V Bis del Artículo 17, debe reportar los recursos recibidos cuando exceden los ocho mil UMA, es decir, unos $938,480 MXN.
 
 El proceso para cumplir con las obligaciones de la LFPIORPI puede desglosarse en los siguientes pasos:
 
@@ -58,9 +58,9 @@ Por ejemplo, una notaría que autoriza una compraventa por 2.5 millones de pesos
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de la LFPIORPI puede resultar en sanciones severas. El Artículo 54 establece multas de 200 a 65,000 UMA, lo que representa montos entre $22,628 y $7,354,100 MXN aproximadamente, o bien un porcentaje del 10 al 100% del valor de la operación.
+El incumplimiento de las obligaciones de la LFPIORPI puede resultar en sanciones severas. El Artículo 54 establece multas de 200 a 65,000 UMA, lo que representa montos entre $23,462 y $7,625,150 MXN aproximadamente, o bien un porcentaje del 10 al 100% del valor de la operación.
 
-Un caso relevante fue la sanción impuesta por la UIF a una casa de cambio que no reportó operaciones por un total de 20 millones de pesos, resultando en una multa de 50,000 UMA, es decir, alrededor de $5,656,700 MXN.
+Un caso relevante fue la sanción impuesta por la UIF a una casa de cambio que no reportó operaciones por un total de 20 millones de pesos, resultando en una multa de 50,000 UMA, es decir, alrededor de $5,865,500 MXN.
 
 Además de las sanciones económicas, el Artículo 62 de la LFPIORPI prevé penas de prisión de 2 a 8 años por declarar falsamente, y el Artículo 63 contempla penas de 4 a 10 años por utilizar recursos de procedencia ilícita. Estas consecuencias no solo afectan la estabilidad financiera de la organización sino también su reputación y operación a largo plazo.
 
@@ -105,7 +105,7 @@ La Unidad de Inteligencia Financiera (UIF) es responsable de identificar, preven
 La reforma de 2025 ha ampliado las obligaciones de los sujetos obligados, introduciendo requisitos como la Evaluación Basada en Riesgos documentada, la capacitación anual del personal y la implementación de mecanismos automatizados de monitoreo. Estas medidas buscan fortalecer el marco de prevención del lavado de dinero en el país.
 
 **¿Qué sanciones puede imponer la UIF por incumplimiento de la LFPIORPI?**
-La UIF puede imponer sanciones que varían de 200 a 65,000 UMA, que en 2026 equivalen a entre $22,628 y $7,354,100 MXN aproximadamente, dependiendo de la gravedad del incumplimiento. También puede haber consecuencias penales, como penas de prisión de 2 a 10 años por delitos relacionados.
+La UIF puede imponer sanciones que varían de 200 a 65,000 UMA, que en 2026 equivalen a entre $23,462 y $7,625,150 MXN aproximadamente, dependiendo de la gravedad del incumplimiento. También puede haber consecuencias penales, como penas de prisión de 2 a 10 años por delitos relacionados.
 
 **¿Es necesaria la implementación de un sistema automatizado de monitoreo?**
 Sí, tras la reforma de 2025, los sistemas automatizados de monitoreo son obligatorios según la Fracción X del Artículo 18. Estos sistemas ayudan a identificar operaciones inusuales o preocupantes de manera más eficiente y precisa.

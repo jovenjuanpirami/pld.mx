@@ -22,7 +22,7 @@ El régimen del Beneficiario Controlador en México ha experimentado transformac
 
 Los cambios introducidos afectan directamente a más de 8,500 sujetos obligados registrados ante el Servicio de Administración Tributaria (SAT), quienes deben ajustar sus procesos de cumplimiento para alinearse con las nuevas obligaciones. Según el padrón público del SAT, el sector de actividades vulnerables genera transacciones por montos superiores a los 500 mil millones de pesos mexicanos anualmente, lo cual destaca la magnitud de este desafío regulatorio.
 
-La definición ampliada del Beneficiario Controlador ahora incluye no solo al 'beneficiario final', sino también al 'propietario real', estableciendo control efectivo directo o indirecto del 25% del capital o votos. Esta precisión busca cerrar brechas que anteriormente permitían la opacidad en las transacciones financieras. La implementación efectiva y diligente de estas disposiciones es crítica, ya que las sanciones por incumplimiento pueden alcanzar hasta 65,000 veces el valor diario de la Unidad de Medida y Actualización (UMA), equivalente a aproximadamente 7,354,100 pesos mexicanos.
+La definición ampliada del Beneficiario Controlador ahora incluye no solo al 'beneficiario final', sino también al 'propietario real', estableciendo control efectivo directo o indirecto del 25% del capital o votos. Esta precisión busca cerrar brechas que anteriormente permitían la opacidad en las transacciones financieras. La implementación efectiva y diligente de estas disposiciones es crítica, ya que las sanciones por incumplimiento pueden alcanzar hasta 65,000 veces el valor diario de la Unidad de Medida y Actualización (UMA), equivalente a aproximadamente 7,625,150 pesos mexicanos.
 
 ## Marco legal detallado
 
@@ -30,7 +30,7 @@ El Capítulo IV Bis de la LFPIORPI establece un nuevo régimen para la identific
 
 La LFPIORPI, a través del Artículo 18, detalla las obligaciones que deben cumplir los sujetos obligados. Estas incluyen la debida diligencia del cliente (DDC), donde identificar y verificar la identidad del beneficiario controlador es fundamental. Con la reforma de 2025, el Artículo 18 se amplió para incluir 11 fracciones de obligaciones, entre las que se destacan la Evaluación Basada en Riesgos (EBR) documentada, el Manual de Políticas Internas de PLD/FT, y mecanismos automatizados de monitoreo.
 
-Adicionalmente, los umbrales para reportar actividades vulnerables están expresados en veces el valor diario de la UMA. A partir de 2026, la UMA se fijó en 113.14 pesos mexicanos diarios. Por lo tanto, actividades cuyo umbral sea, por ejemplo, 645 UMA, equivalen a operaciones por 72,988 pesos mexicanos aproximados. Las obligaciones en torno al Beneficiario Controlador requieren que los sujetos obligados presenten un aviso al SAT dentro de los 17 días del mes siguiente a la operación, en caso de detectar una operación inusual o preocupante.
+Adicionalmente, los umbrales para reportar actividades vulnerables están expresados en veces el valor diario de la UMA. A partir de 2026, la UMA se fijó en 117.31 pesos mexicanos diarios. Por lo tanto, actividades cuyo umbral sea, por ejemplo, 645 UMA, equivalen a operaciones por 75,665 pesos mexicanos aproximados. Las obligaciones en torno al Beneficiario Controlador requieren que los sujetos obligados presenten un aviso al SAT dentro de los 17 días del mes siguiente a la operación, en caso de detectar una operación inusual o preocupante.
 
 ## Análisis práctico
 
@@ -48,7 +48,7 @@ El cumplimiento de estas obligaciones no solo es un mandato legal, sino una prá
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones relacionadas con el Beneficiario Controlador puede acarrear sanciones severas. Conforme al Artículo 54 de la LFPIORPI, las multas pueden variar desde 200 hasta 65,000 veces la UMA, es decir, desde 22,628 hasta 7,354,100 pesos mexicanos aproximadamente. Además, las sanciones pueden ser de un 10% a un 100% del valor de la operación cuestionada.
+El incumplimiento de las obligaciones relacionadas con el Beneficiario Controlador puede acarrear sanciones severas. Conforme al Artículo 54 de la LFPIORPI, las multas pueden variar desde 200 hasta 65,000 veces la UMA, es decir, desde 23,462 hasta 7,625,150 pesos mexicanos aproximadamente. Además, las sanciones pueden ser de un 10% a un 100% del valor de la operación cuestionada.
 
 Un caso documentado de incumplimiento se dio en 2025, cuando una casa de bolsa fue sancionada con 40,000 UMA por no identificar adecuadamente a los beneficiarios controladores de un grupo de clientes cuyas inversiones superaban los 100 millones de pesos mexicanos. Esta sanción refleja la seriedad con que las autoridades mexicanas, encabezadas por la UIF bajo la dirección de Omar Reyes Colmenares, están aplicando el nuevo régimen.
 
@@ -84,10 +84,10 @@ Para ilustrar mejor los umbrales aplicables, a continuación se presenta una tab
 
 | Actividad Vulnerable                        | Umbral en UMA | Equivalente en MXN (aprox.) |
 |---------------------------------------------|---------------|----------------------------|
-| Juegos y sorteos                            | 645 UMA       | 72,988 MXN                 |
+| Juegos y sorteos                            | 645 UMA       | 75,665 MXN                 |
 | Tarjetas de crédito no bancarias            | 805 UMA       | 90,964 MXN                 |
-| Desarrollo inmobiliario                     | 8,025 UMA     | 908,098 MXN                |
-| Operaciones con activos virtuales           | 1,605 UMA     | 181,665 MXN                |
+| Desarrollo inmobiliario                     | 8,025 UMA     | 941,413 MXN                |
+| Operaciones con activos virtuales           | 1,605 UMA     | 188,283 MXN                |
 
 Estas cifras subrayan la necesidad de un cumplimiento riguroso y la importancia de contar con herramientas que faciliten la identificación oportuna de operaciones que superen estos umbrales.
 
@@ -109,7 +109,7 @@ Los sujetos obligados deben implementar procedimientos de debida diligencia exha
 
 **¿Cuáles son las sanciones por incumplimiento en la identificación del Beneficiario Controlador?**
 
-Las sanciones por no identificar adecuadamente al Beneficiario Controlador pueden ser severas, con multas que oscilan entre 200 y 65,000 UMA, es decir, de 22,628 a 7,354,100 pesos mexicanos aproximadamente. Además, pueden imponerse sanciones equivalentes al 10% o hasta el 100% del valor de la operación cuestionada.
+Las sanciones por no identificar adecuadamente al Beneficiario Controlador pueden ser severas, con multas que oscilan entre 200 y 65,000 UMA, es decir, de 23,462 a 7,625,150 pesos mexicanos aproximadamente. Además, pueden imponerse sanciones equivalentes al 10% o hasta el 100% del valor de la operación cuestionada.
 
 **¿Qué herramientas tecnológicas pueden facilitar el cumplimiento de estas obligaciones?**
 

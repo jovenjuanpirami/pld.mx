@@ -36,7 +36,7 @@ Estas obligaciones se complementan con la conservación de documentos durante di
 
 ## Análisis práctico
 
-Para implementar efectivamente estas obligaciones, los notarios deben integrar procedimientos robustos de identificación y verificación de clientes, conocidos como debida diligencia del cliente (DDC), en todas las transacciones que superen los umbrales establecidos por la LFPIORPI. Por ejemplo, cuando un notario autoriza una compraventa de un inmueble por dos millones quinientos mil pesos, debe presentar un aviso de actividad vulnerable al SAT dentro de los primeros 17 días del mes siguiente.
+Para implementar efectivamente estas obligaciones, los notarios deben integrar procedimientos robustos de identificación y verificación de clientes, conocidos como debida diligencia del cliente (DDC), en todas las transacciones que superen los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) establecidos por la LFPIORPI. Por ejemplo, cuando un notario autoriza una compraventa de un inmueble por dos millones quinientos mil pesos, debe presentar un aviso de actividad vulnerable al SAT dentro de los primeros 17 días del mes siguiente.
 
 ### Procedimientos paso a paso
 

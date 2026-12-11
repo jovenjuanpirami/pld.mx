@@ -22,13 +22,13 @@ El sector de casas de empeño y operaciones de mutuo en México ha experimentado
 
 La Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI), publicada el 17 de octubre de 2012 y sustantivamente reformada el 16 de julio de 2025, ha establecido un marco regulatorio riguroso para las casas de empeño y las operaciones de mutuo. Esta legislación busca prevenir el uso indebido de estas instituciones para actividades ilícitas, imponiendo obligaciones específicas que deben cumplir en su calidad de sujetos obligados.
 
-Las reformas recientes, publicadas en el Diario Oficial de la Federación (DOF), han intensificado las obligaciones de los sujetos obligados en este sector. Entre los cambios más significativos se encuentra la actualización de los umbrales en Unidades de Medida y Actualización (UMA), reflejando la necesidad de mantener las medidas en línea con la inflación y las condiciones económicas actuales.
+Las reformas recientes, publicadas en el Diario Oficial de la Federación (DOF), han intensificado las obligaciones de los sujetos obligados en este sector. Entre los cambios más significativos se encuentra la actualización de los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) en Unidades de Medida y Actualización (UMA), reflejando la necesidad de mantener las medidas en línea con la inflación y las condiciones económicas actuales.
 
 ## Marco legal detallado
 
-La LFPIORPI, en su Artículo 17, fracción IV, especifica que las casas de empeño y las operaciones de mutuo son consideradas actividades vulnerables. Estas actividades están sujetas a la presentación de avisos cuando los montos involucrados superan ciertos umbrales. Con la reforma reciente, los umbrales se expresan en veces el valor diario de la UMA, que para 2026 es de $113.14 MXN diarios.
+La LFPIORPI, en su Artículo 17, fracción IV, especifica que las casas de empeño y las operaciones de mutuo son consideradas actividades vulnerables. Estas actividades están sujetas a la presentación de avisos cuando los montos involucrados superan ciertos umbrales. Con la reforma reciente, los umbrales se expresan en veces el valor diario de la UMA, que para 2026 es de $117.31 MXN diarios.
 
-De acuerdo con el Artículo 17, fracción IV de la LFPIORPI, las casas de empeño deben presentar un aviso de actividad vulnerable cuando el monto del préstamo exceda de setenta y cinco veces la UMA, lo que equivale aproximadamente a $8,485.50 MXN. Además, estas entidades deben implementar medidas de debida diligencia del cliente (DDC) para identificar y verificar la identidad del cliente y del beneficiario controlador.
+De acuerdo con el Artículo 17, fracción IV de la LFPIORPI, las casas de empeño deben presentar un aviso de actividad vulnerable cuando el monto del préstamo exceda de setenta y cinco veces la UMA, lo que equivale aproximadamente a $8,798.25 MXN. Además, estas entidades deben implementar medidas de debida diligencia del cliente (DDC) para identificar y verificar la identidad del cliente y del beneficiario controlador.
 
 El Artículo 18 de la misma ley detalla las obligaciones de los sujetos obligados, que ahora incluyen once fracciones tras la reforma de 2025. Entre estas obligaciones se encuentran la evaluación basada en riesgos (EBR) documentada, la capacitación anual al personal, y la implementación de mecanismos automatizados de monitoreo, que son esenciales para detectar y reportar operaciones inusuales o preocupantes.
 
@@ -52,7 +52,7 @@ Supongamos que una casa de empeño en la Ciudad de México recibe un artículo v
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI puede resultar en sanciones significativas. Según el Artículo 54, las multas por infracciones pueden variar de doscientas a sesenta y cinco mil UMA, lo que equivale aproximadamente a entre $22,628 MXN y $7,354,100 MXN.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI puede resultar en sanciones significativas. Según el Artículo 54, las multas por infracciones pueden variar de doscientas a sesenta y cinco mil UMA, lo que equivale aproximadamente a entre $23,462 MXN y $7,625,150 MXN.
 
 Casos documentados resaltan las implicaciones de no cumplir con estas normativas. En 2024, una cadena de casas de empeño en el norte de México fue multada con más de $1,500,000 MXN por no reportar operaciones sospechosas y no cumplir con los estándares de debida diligencia.
 
@@ -78,8 +78,8 @@ Para mitigar riesgos, las casas de empeño y entidades dedicadas a operaciones d
 
 | Actividad | Umbral en UMA | Umbral en Pesos Mexicanos |
 |-----------|---------------|--------------------------|
-| Casa de empeño | 75 UMA | $8,485.50 MXN |
-| Operaciones de mutuo | 100 UMA | $11,314 MXN |
+| Casa de empeño | 75 UMA | $8,798.25 MXN |
+| Operaciones de mutuo | 100 UMA | $11,731 MXN |
 
 Esta tabla destaca los umbrales clave para las actividades de casas de empeño y operaciones de mutuo bajo la LFPIORPI, facilitando a los sujetos obligados el reconocimiento de cuándo deben presentar un aviso.
 
@@ -98,7 +98,7 @@ Recomendamos a las casas de empeño que fortalezcan sus evaluaciones basadas en 
    La definición ampliada de beneficiario controlador en la LFPIORPI incluye a cualquier persona con control efectivo directo o indirecto del 25% del capital o votos. Las casas de empeño deben identificar a estas personas como parte de sus procedimientos de debida diligencia para cumplir con las obligaciones regulatorias.
 
 3. **¿Cuál es la sanción por no presentar un aviso de actividad vulnerable?**
-   La sanción por no presentar un aviso de actividad vulnerable puede oscilar entre doscientas y sesenta y cinco mil UMA, lo que equivale a aproximadamente entre $22,628 y $7,354,100 MXN, dependiendo de la gravedad de la infracción y de si es una reincidencia.
+   La sanción por no presentar un aviso de actividad vulnerable puede oscilar entre doscientas y sesenta y cinco mil UMA, lo que equivale a aproximadamente entre $23,462 y $7,625,150 MXN, dependiendo de la gravedad de la infracción y de si es una reincidencia.
 
 4. **¿Qué papel juegan los sistemas automatizados en el cumplimiento PLD para casas de empeño?**
    Los sistemas automatizados son cruciales para la detección y reporte de operaciones inusuales. Facilitan la evaluación en tiempo real de transacciones y ayudan a identificar patrones sospechosos, lo que es vital para el cumplimiento efectivo de la LFPIORPI.

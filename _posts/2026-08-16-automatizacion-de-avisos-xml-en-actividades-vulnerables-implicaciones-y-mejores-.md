@@ -26,9 +26,9 @@ En este entorno, la automatización no solo facilita el envío oportuno y precis
 
 ## Marco Legal Detallado
 
-La LFPIORPI establece un marco robusto para el envío de avisos de actividades vulnerables, detallado en su Artículo 17, que enumera 16 fracciones de actividades consideradas vulnerables. Cada una de estas actividades tiene umbrales específicos medidos en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 113.14 pesos mexicanos.
+La LFPIORPI establece un marco robusto para el envío de avisos de actividades vulnerables, detallado en su Artículo 17, que enumera 16 fracciones de actividades consideradas vulnerables. Cada una de estas actividades tiene umbrales específicos medidos en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 117.31 pesos mexicanos.
 
-Por ejemplo, según el Artículo 17, Fracción V Bis, las operaciones de desarrollo inmobiliario deben reportar la recepción de recursos para construcción cuando superan las 8,025 UMA, aproximadamente 908,098.50 pesos mexicanos. La automatización de este proceso implica la integración de sistemas que puedan detectar y procesar automáticamente estas transacciones para generar los correspondientes avisos XML. 
+Por ejemplo, según el Artículo 17, Fracción V Bis, las operaciones de desarrollo inmobiliario deben reportar la recepción de recursos para construcción cuando superan las 8,025 UMA, aproximadamente 941,412.75 pesos mexicanos. La automatización de este proceso implica la integración de sistemas que puedan detectar y procesar automáticamente estas transacciones para generar los correspondientes avisos XML. 
 
 El Artículo 18, reformado sustancialmente en 2025, añade nuevas obligaciones para los sujetos obligados, incluyendo la Fracción X que requiere la implementación de mecanismos automatizados de monitoreo. Esto obliga a las empresas a adoptar tecnologías que puedan identificar y reportar operaciones preocupantes en un plazo de 24 horas, como estipula el Artículo 18, Fracción VI, párrafo segundo.
 
@@ -72,7 +72,7 @@ Los sujetos obligados que están a la vanguardia en la gestión de cumplimiento 
 
 | Actividad Vulnerable         | Umbral en UMA | Umbral en Pesos Mexicanos (aprox.) |
 |------------------------------|---------------|------------------------------------|
-| Desarrollo Inmobiliario      | 8,025         | 908,098.50                         |
+| Desarrollo Inmobiliario      | 8,025         | 941,412.75                         |
 | Operaciones con Activos Virtuales | 5,000         | 565,700.00                         |
 | Juegos de Apuesta y Sorteos  | 1,600         | 180,304.00                         |
 

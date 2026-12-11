@@ -30,7 +30,7 @@ La LFPIORPI, en su Artículo 18 reformado, introduce once fracciones que estable
 
 Las auditorías deben ser realizadas con una periodicidad adecuada que permita detectar a tiempo cualquier deficiencia en los procesos de cumplimiento. La ley no especifica una frecuencia exacta, dejando esta decisión a la discreción del sujeto obligado en función de su matriz de riesgo. Sin embargo, se espera que las auditorías sean lo suficientemente regulares como para garantizar la eficacia del sistema de prevención.
 
-Los umbrales que determinan la actividad vulnerable y, por ende, la necesidad de auditorías, están expresados en veces el valor de la Unidad de Medida y Actualización (UMA). Para 2026, el valor diario de la UMA es de $113.14 MXN. Por ejemplo, para actividades relacionadas con el desarrollo inmobiliario, ahora contempladas en la fracción V Bis del Artículo 17, operaciones que involucren montos superiores a 8,025 UMA (aproximadamente $908,098.50 MXN) requieren el reporte correspondiente y, por consiguiente, el aseguramiento de auditorías efectivas.
+Los umbrales que determinan la actividad vulnerable y, por ende, la necesidad de auditorías, están expresados en veces el valor de la Unidad de Medida y Actualización (UMA). Para 2026, el valor diario de la UMA es de $117.31 MXN. Por ejemplo, para actividades relacionadas con el desarrollo inmobiliario, ahora contempladas en la fracción V Bis del Artículo 17, operaciones que involucren montos superiores a 8,025 UMA (aproximadamente $941,412.75 MXN) requieren el reporte correspondiente y, por consiguiente, el aseguramiento de auditorías efectivas.
 
 Con la nueva definición de 'beneficiario controlador' en la fracción III del Artículo 3, las auditorías deben también enfocarse en verificar la correcta identificación y documentación de estos individuos, asegurando que los sujetos obligados no solo identifiquen, sino que mantengan actualizada esta información crítica.
 
@@ -58,7 +58,7 @@ Una inmobiliaria que vende 12 unidades por $2.8 millones de pesos mensuales, por
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de auditoría en materia de PLD puede tener consecuencias severas. Conforme al Artículo 54 de la LFPIORPI, las multas por incumplimiento pueden oscilar entre 200 y 65,000 veces la UMA, lo que equivale a sanciones que podrían alcanzar hasta $7,354,100 MXN.
+El incumplimiento de las obligaciones de auditoría en materia de PLD puede tener consecuencias severas. Conforme al Artículo 54 de la LFPIORPI, las multas por incumplimiento pueden oscilar entre 200 y 65,000 veces la UMA, lo que equivale a sanciones que podrían alcanzar hasta $7,625,150 MXN.
 
 Casos recientes han demostrado las repercusiones operativas de no realizar auditorías adecuadas. En 2025, la CNBV sancionó a una entidad financiera por deficiencias graves en sus procesos de auditoría interna, lo que resultó en una multa de 10,000 UMA y un requerimiento obligatorio de realizar auditorías externas por dos años consecutivos.
 

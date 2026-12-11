@@ -32,7 +32,7 @@ Conforme al Artículo 18 de la LFPIORPI, los sujetos obligados deben cumplir con
 
 Además, el Artículo 20 enfatiza la importancia de la capacitación continua, asignando al representante la tarea de implementar programas de formación anual para el personal, tal como se estipula en el Artículo 18, fracción IX. La reforma también introduce mecanismos para la auditoría anual de los sistemas de prevención, lo que refuerza la necesidad de una evaluación basada en riesgos documentada, conforme al Artículo 18, fracción VII.
 
-Los umbrales para las actividades vulnerables, expresados en veces el valor de la Unidad de Medida y Actualización (UMA), son un elemento crítico para la correcta implementación de la ley. En 2026, la UMA se sitúa en $113.14 MXN diarios, lo que afecta directamente la interpretación de los umbrales monetarios especificados en la LFPIORPI.
+Los umbrales para las actividades vulnerables, expresados en veces el valor de la Unidad de Medida y Actualización (UMA), son un elemento crítico para la correcta implementación de la ley. En 2026, la UMA se sitúa en $117.31 MXN diarios, lo que afecta directamente la interpretación de los umbrales monetarios especificados en la LFPIORPI.
 
 ## Análisis práctico
 
@@ -46,9 +46,9 @@ La implementación de mecanismos automatizados de monitoreo, conforme al Artícu
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en el Artículo 20 conlleva sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas pueden variar de 200 a 65,000 UMA, lo que equivale a aproximadamente $22,628 a $7,354,100 MXN en 2026. Además, el uso de recursos de procedencia ilícita puede resultar en penas de prisión de cuatro a diez años, según el Artículo 63.
+El incumplimiento de las obligaciones establecidas en el Artículo 20 conlleva sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas pueden variar de 200 a 65,000 UMA, lo que equivale a aproximadamente $23,462 a $7,625,150 MXN en 2026. Además, el uso de recursos de procedencia ilícita puede resultar en penas de prisión de cuatro a diez años, según el Artículo 63.
 
-Un caso relevante es el de una empresa del sector automotriz multada con 50,000 UMA (aproximadamente $5,657,000 MXN) por no reportar adecuadamente las operaciones sospechosas de sus clientes. Este incidente destaca la importancia de un cumplimiento riguroso de las normativas establecidas.
+Un caso relevante es el de una empresa del sector automotriz multada con 50,000 UMA (aproximadamente $5,865,500 MXN) por no reportar adecuadamente las operaciones sospechosas de sus clientes. Este incidente destaca la importancia de un cumplimiento riguroso de las normativas establecidas.
 
 Operativamente, el incumplimiento puede resultar en bloqueos de cuentas por parte de la Unidad de Inteligencia Financiera (UIF), como lo avaló la Suprema Corte de Justicia de la Nación (SCJN) en abril de 2026. Este tipo de acciones puede paralizar las operaciones de una empresa, afectando su reputación y capacidad de operar en el mercado.
 

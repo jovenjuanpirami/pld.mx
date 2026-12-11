@@ -18,7 +18,7 @@ artu_tema: pep
 
 ## Introducción analítica
 
-La Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, conocida como LFPIORPI, ha sido un pilar clave en la lucha contra el lavado de dinero en México desde su publicación el 17 de octubre de 2012. Con la última reforma publicada en el Diario Oficial de la Federación (DOF) el 16 de julio de 2025, la ley no solo ha ampliado el alcance de sus obligaciones, sino que también ha establecido umbrales más precisos en términos de la Unidad de Medida y Actualización (UMA) para 2026, que es de $113.14 MXN diarios. Este marco legal afecta a más de 8,500 sujetos obligados registrados ante el Servicio de Administración Tributaria (SAT), quienes deben cumplir con una serie de requisitos para evitar sanciones significativas.
+La Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, conocida como LFPIORPI, ha sido un pilar clave en la lucha contra el lavado de dinero en México desde su publicación el 17 de octubre de 2012. Con la última reforma publicada en el Diario Oficial de la Federación (DOF) el 16 de julio de 2025, la ley no solo ha ampliado el alcance de sus obligaciones, sino que también ha establecido umbrales más precisos en términos de la Unidad de Medida y Actualización (UMA) para 2026, que es de $117.31 MXN diarios. Este marco legal afecta a más de 8,500 sujetos obligados registrados ante el Servicio de Administración Tributaria (SAT), quienes deben cumplir con una serie de requisitos para evitar sanciones significativas.
 
 En el contexto actual, México ha sido señalado como el segundo destino global de dinero derivado de ciberdelitos, con 1,782 operaciones reportadas según el FBI Internet Crime Report 2025. Además, la Unidad de Inteligencia Financiera (UIF), bajo la dirección de Omar Reyes Colmenares desde 2024, ha inmovilizado aproximadamente 5,000 millones de pesos en la presente administración. Estas cifras subrayan la importancia crítica de que las empresas comprendan y cumplan con las obligaciones establecidas por la LFPIORPI.
 
@@ -38,7 +38,7 @@ El Artículo 18 de la LFPIORPI ahora contiene 11 fracciones de obligaciones que 
 - **Fracción X**: Los mecanismos automatizados de monitoreo son esenciales para detectar transacciones inusuales de manera proactiva.
 - **Fracción XI**: Se requiere una auditoría PLD, que puede ser interna o externa, para evaluar la efectividad de los controles implementados.
 
-Los umbrales para reportar actividades vulnerables ahora están expresados en UMA. Por ejemplo, una operación inmobiliaria que supere las 645 UMA (aproximadamente 73,000 pesos) requiere la presentación de un aviso de actividad vulnerable ante el SAT.
+Los umbrales para reportar actividades vulnerables ahora están expresados en UMA. Por ejemplo, una operación inmobiliaria que supere las 645 UMA (aproximadamente 75,665 pesos) requiere la presentación de un aviso de actividad vulnerable ante el SAT.
 
 ## Análisis práctico
 
@@ -62,7 +62,7 @@ Un ejemplo ilustrativo podría ser una notaría que autoriza una compraventa por
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de la LFPIORPI puede resultar en sanciones severas. Conforme al Artículo 54, las multas pueden variar de 200 a 65,000 UMA, lo que se traduce en aproximadamente entre 22,628 y 7,354,100 pesos mexicanos, o entre el 10% y el 100% del valor de la operación, dependiendo de la gravedad de la infracción.
+El incumplimiento de las obligaciones de la LFPIORPI puede resultar en sanciones severas. Conforme al Artículo 54, las multas pueden variar de 200 a 65,000 UMA, lo que se traduce en aproximadamente entre 23,462 y 7,625,150 pesos mexicanos, o entre el 10% y el 100% del valor de la operación, dependiendo de la gravedad de la infracción.
 
 Un caso documentado reciente involucra a una empresa de servicios financieros que no reportó adecuadamente sus operaciones con activos virtuales. La sanción impuesta fue de 15,000 UMA, cerca de 1.7 millones de pesos, destacando la importancia de implementar controles efectivos y realizar revisiones periódicas de cumplimiento.
 
@@ -90,11 +90,11 @@ Los sujetos obligados que lideran en el cumplimiento de la LFPIORPI suelen adopt
 
 | Actividad Vulnerable                          | Umbral en UMA | Umbral aproximado en MXN |
 |----------------------------------------------|---------------|--------------------------|
-| Operaciones Inmobiliarias                    | 645 UMA       | $73,000 MXN              |
+| Operaciones Inmobiliarias                    | 645 UMA       | $75,665 MXN              |
 | Juegos y Sorteos                             | 1,285 UMA     | $145,000 MXN             |
 | Servicios de Blindaje                        | 805 UMA       | $91,000 MXN              |
 | Obras de Arte                                | 1,600 UMA     | $180,000 MXN             |
-| Transacciones con Activos Virtuales          | 645 UMA       | $73,000 MXN              |
+| Transacciones con Activos Virtuales          | 645 UMA       | $75,665 MXN              |
 
 Estos umbrales son críticos para determinar cuándo es necesario presentar un aviso de actividad vulnerable ante el SAT.
 

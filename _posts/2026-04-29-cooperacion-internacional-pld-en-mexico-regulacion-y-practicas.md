@@ -32,11 +32,11 @@ La LFPIORPI, publicada el 17 de octubre de 2012, establece un marco robusto para
 - **Fracción X**: Se exige la implementación de mecanismos automatizados de monitoreo, lo cual es esencial para la detección oportuna de operaciones inusuales.
 - **Fracción XI**: Obliga a realizar auditorías PLD, internas o externas, para evaluar la efectividad de los controles implementados.
 
-Según el Artículo 17, se enumeran 16 fracciones de actividades vulnerables, con umbrales basados en el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, el valor de la UMA es de $113.14 MXN diarios, lo que implica que ciertos umbrales, como los $3,000 UMA para la compraventa de bienes inmuebles, equivalen aproximadamente a $339,420 MXN.
+Según el Artículo 17, se enumeran 16 fracciones de actividades vulnerables, con umbrales basados en el valor diario de la Unidad de Medida y Actualización (UMA). Para 2026, el valor de la UMA es de $117.31 MXN diarios, lo que implica que ciertos umbrales, como los $3,000 UMA para la compraventa de bienes inmuebles, equivalen aproximadamente a $351,930 MXN.
 
 ## Análisis práctico
 
-La implementación práctica de las regulaciones de PLD en México demanda un enfoque meticuloso por parte de los sujetos obligados. Tomemos como ejemplo una empresa de bienes raíces que realiza transacciones regulares de compra-venta. Si esta inmobiliaria vende 12 unidades al mes por un valor de $2.8 millones de pesos cada una, estaría obligada a presentar un aviso de actividad vulnerable por cada operación que exceda los $3,000 UMA, aproximadamente $339,420 MXN.
+La implementación práctica de las regulaciones de PLD en México demanda un enfoque meticuloso por parte de los sujetos obligados. Tomemos como ejemplo una empresa de bienes raíces que realiza transacciones regulares de compra-venta. Si esta inmobiliaria vende 12 unidades al mes por un valor de $2.8 millones de pesos cada una, estaría obligada a presentar un aviso de actividad vulnerable por cada operación que exceda los $3,000 UMA, aproximadamente $351,930 MXN.
 
 ### Procedimiento de implementación
 
@@ -48,9 +48,9 @@ La implementación práctica de las regulaciones de PLD en México demanda un en
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI puede tener consecuencias severas para los sujetos obligados. Las multas, conforme al Artículo 54, varían de 200 a 65,000 UMA, lo que representa entre $22,628 y $7,354,100 MXN, dependiendo de la gravedad del incumplimiento. Además, el Artículo 62 establece penas de prisión de 2 a 8 años por declarar falsamente o por no presentar los avisos requeridos.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI puede tener consecuencias severas para los sujetos obligados. Las multas, conforme al Artículo 54, varían de 200 a 65,000 UMA, lo que representa entre $23,462 y $7,625,150 MXN, dependiendo de la gravedad del incumplimiento. Además, el Artículo 62 establece penas de prisión de 2 a 8 años por declarar falsamente o por no presentar los avisos requeridos.
 
-Un caso reciente involucra a una institución financiera que fue sancionada con una multa de 50,000 UMA, equivalente a aproximadamente $5,657,000 MXN, por no realizar la debida diligencia del cliente correctamente. Este caso resalta la importancia de cumplir estrictamente con las regulaciones para evitar sanciones significativas.
+Un caso reciente involucra a una institución financiera que fue sancionada con una multa de 50,000 UMA, equivalente a aproximadamente $5,865,500 MXN, por no realizar la debida diligencia del cliente correctamente. Este caso resalta la importancia de cumplir estrictamente con las regulaciones para evitar sanciones significativas.
 
 ## Mejores prácticas
 
@@ -88,7 +88,7 @@ La cooperación internacional en materia de PLD es esencial para la integridad d
    La EBR es un proceso sistemático para identificar, evaluar y mitigar los riesgos de LD/FT asociados con las operaciones de una entidad. Se implementa mediante la creación de una matriz de riesgo que evalúa factores como el tipo de cliente, ubicación geográfica, productos y servicios ofrecidos. Esta evaluación debe ser documentada y revisada periódicamente para reflejar cambios en el perfil de riesgo.
 
 2. **¿Cuál es el impacto de no identificar adecuadamente al beneficiario controlador?**
-   El incumplimiento en la identificación del beneficiario controlador puede llevar a sanciones significativas, incluyendo multas de hasta 65,000 UMA, equivalentes a $7,354,100 MXN. Además, podría resultar en la inclusión de la entidad en listas de vigilancia por parte de organismos internacionales, afectando su reputación y operaciones internacionales.
+   El incumplimiento en la identificación del beneficiario controlador puede llevar a sanciones significativas, incluyendo multas de hasta 65,000 UMA, equivalentes a $7,625,150 MXN. Además, podría resultar en la inclusión de la entidad en listas de vigilancia por parte de organismos internacionales, afectando su reputación y operaciones internacionales.
 
 3. **¿Cómo afecta la inclusión de activos virtuales en la LFPIORPI a las empresas fintech?**
    La inclusión de activos virtuales como una actividad vulnerable significa que las empresas fintech deben implementar controles más estrictos para gestionar los riesgos asociados con el uso de criptomonedas. Esto incluye la identificación de clientes, evaluación de riesgos y presentación de avisos de actividades vulnerables.

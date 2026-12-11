@@ -48,7 +48,7 @@ Conforme al Artículo 18, las obligaciones abarcan desde la identificación y ve
 - **Fracción X:** Uso de mecanismos automatizados de monitoreo para detectar operaciones sospechosas.
 - **Fracción XI:** Realización de auditorías PLD internas o externas.
 
-Los umbrales para reportar actividades vulnerables se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 se ha fijado en 113.14 pesos mexicanos. Por ejemplo, para operaciones inmobiliarias, el umbral es de 8,025 veces la UMA, lo que equivale aproximadamente a 908,098.50 pesos mexicanos.
+Los umbrales para reportar actividades vulnerables se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 se ha fijado en 117.31 pesos mexicanos. Por ejemplo, para operaciones inmobiliarias, el umbral es de 8,025 veces la UMA, lo que equivale aproximadamente a 941,412.75 pesos mexicanos.
 
 ## Análisis práctico
 
@@ -72,7 +72,7 @@ La capacitación anual del personal, como dicta la fracción IX del Artículo 18
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de la LFPIORPI puede acarrear sanciones severas. Según el Artículo 54, las multas varían desde 200 hasta 65,000 veces la UMA, lo que representa entre 22,628 y 7,354,100 pesos mexicanos aproximadamente. Además, el Artículo 63 establece penas de prisión de 4 a 10 años para quienes utilicen recursos de procedencia ilícita.
+El incumplimiento de las obligaciones de la LFPIORPI puede acarrear sanciones severas. Según el Artículo 54, las multas varían desde 200 hasta 65,000 veces la UMA, lo que representa entre 23,462 y 7,625,150 pesos mexicanos aproximadamente. Además, el Artículo 63 establece penas de prisión de 4 a 10 años para quienes utilicen recursos de procedencia ilícita.
 
 ### Casos Documentados
 
@@ -109,9 +109,9 @@ Las organizaciones que han adoptado prácticas avanzadas en sus programas de PLD
 
 | Actividad Vulnerable          | Umbral (en UMA) | Equivalente en Pesos (aprox.) |
 |-------------------------------|----------------|-------------------------------|
-| Juegos con apuestas           | 645            | 72,962 MXN                    |
-| Desarrollo Inmobiliario       | 8,025          | 908,098 MXN                   |
-| Activos virtuales             | 1,605          | 181,518 MXN                   |
+| Juegos con apuestas           | 645            | 75,665 MXN                    |
+| Desarrollo Inmobiliario       | 8,025          | 941,413 MXN                   |
+| Activos virtuales             | 1,605          | 188,283 MXN                   |
 
 Estos umbrales, especificados en la LFPIORPI, son críticos para determinar cuándo se debe presentar un aviso de actividad vulnerable, y su cumplimiento es esencial para evitar sanciones.
 
@@ -123,7 +123,7 @@ La evolución del marco regulatorio en México obliga a sujetos obligados a repe
 
 **¿Qué umbrales debo considerar al reportar operaciones con activos virtuales?**
 
-Las operaciones con activos virtuales deben ser reportadas cuando superen 1,605 veces la UMA, lo que equivale aproximadamente a 181,518 pesos mexicanos en 2026. Esto aplica a todas las transacciones con ciudadanos mexicanos, sin importar la jurisdicción desde la cual se realizan.
+Las operaciones con activos virtuales deben ser reportadas cuando superen 1,605 veces la UMA, lo que equivale aproximadamente a 188,283 pesos mexicanos en 2026. Esto aplica a todas las transacciones con ciudadanos mexicanos, sin importar la jurisdicción desde la cual se realizan.
 
 **¿Cómo afecta el incumplimiento de la capacitación anual obligatoria?**
 
@@ -139,4 +139,4 @@ La ampliación de la definición en la fracción III del Artículo 3 para inclui
 
 **¿Qué consecuencias tiene no reportar operaciones con activos virtuales?**
 
-No reportar operaciones con activos virtuales que excedan los umbrales establecidos puede resultar en multas de hasta 65,000 UMA, aproximadamente 7,354,100 pesos mexicanos, y posibles repercusiones penales para los responsables, conforme a los Artículos 54 y 63 de la LFPIORPI.
+No reportar operaciones con activos virtuales que excedan los umbrales establecidos puede resultar en multas de hasta 65,000 UMA, aproximadamente 7,625,150 pesos mexicanos, y posibles repercusiones penales para los responsables, conforme a los Artículos 54 y 63 de la LFPIORPI.

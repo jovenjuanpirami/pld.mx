@@ -20,7 +20,7 @@ artu_tema: arte
 
 El comercio de obras de arte en México ha experimentado un crecimiento significativo en los últimos años, impulsado por el interés creciente tanto de coleccionistas nacionales como internacionales. Según un reporte del Instituto Nacional de Bellas Artes, el mercado de arte en México generó ventas por aproximadamente 500 millones de pesos en 2025. Este incremento ha puesto al sector bajo el escrutinio de las autoridades de prevención de lavado de dinero, dada la naturaleza del arte como un activo que puede ser fácilmente utilizado para ocultar el origen ilícito de fondos.
 
-La reforma a la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI), publicada en el Diario Oficial de la Federación (DOF) el 16 de julio de 2025, ha establecido umbrales específicos en Unidades de Medida y Actualización (UMA) para la compra-venta de obras de arte. Estos umbrales se han fijado en 2,410 y 4,815 UMA, con el objetivo de identificar y mitigar riesgos asociados al lavado de dinero en este sector. Para el año 2026, con la UMA establecida en 113.14 pesos diarios, estos umbrales representan aproximadamente 272,947 y 545,228 pesos mexicanos, respectivamente.
+La reforma a la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI), publicada en el Diario Oficial de la Federación (DOF) el 16 de julio de 2025, ha establecido [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) específicos en Unidades de Medida y Actualización (UMA) para la compra-venta de obras de arte. Estos umbrales se han fijado en 2,410 y 4,815 UMA, con el objetivo de identificar y mitigar riesgos asociados al lavado de dinero en este sector. Para el año 2026, con la UMA establecida en 117.31 pesos diarios, estos umbrales representan aproximadamente 272,947 y 545,228 pesos mexicanos, respectivamente.
 
 Estas cifras son fundamentales para los actores del mercado del arte, quienes ahora deben implementar medidas robustas de debida diligencia del cliente (DDC), evaluación de riesgos y monitoreo de operaciones. Con la creciente presión regulatoria, los galeristas, casas de subastas y comerciantes de arte enfrentan un entorno complejo donde el cumplimiento normativo es clave para evitar sanciones y proteger sus operaciones.
 
@@ -52,7 +52,7 @@ Este enfoque no solo asegura el cumplimiento normativo, sino que también proteg
 
 ## Riesgos y Consecuencias
 
-El incumplimiento de las obligaciones bajo la LFPIORPI puede resultar en severas sanciones para los sujetos obligados en el comercio de arte. Según el Artículo 54, las multas pueden oscilar entre 200 y 65,000 UMA, lo que equivale a un rango de 22,628 a 7,354,100 pesos mexicanos para el año 2026.
+El incumplimiento de las obligaciones bajo la LFPIORPI puede resultar en severas sanciones para los sujetos obligados en el comercio de arte. Según el Artículo 54, las multas pueden oscilar entre 200 y 65,000 UMA, lo que equivale a un rango de 23,462 a 7,625,150 pesos mexicanos para el año 2026.
 
 Estas sanciones pueden aplicarse en casos de omisión de reportes, falta de implementación de controles internos adecuados o por declaraciones falsas, las cuales también pueden llevar a penas de prisión de 2 a 8 años bajo el Artículo 62. Por ejemplo, una casa de subastas que no reporta una transacción por 3,000 UMA estaría expuesta a multas significativas y a una revisión exhaustiva por parte de las autoridades fiscales.
 
@@ -100,7 +100,7 @@ Finalmente, establecer una cultura de cumplimiento dentro de la organización no
 
 **¿Qué sucede si una transacción de arte no se reporta al SAT?**
 
-El incumplimiento de la obligación de reportar una transacción que supera el umbral de 2,410 UMA puede resultar en multas significativas, que van de 22,628 a 7,354,100 pesos mexicanos, dependiendo del caso. Además, la empresa puede ser objeto de una investigación por parte de las autoridades fiscales, lo que podría afectar su reputación y operación.
+El incumplimiento de la obligación de reportar una transacción que supera el umbral de 2,410 UMA puede resultar en multas significativas, que van de 23,462 a 7,625,150 pesos mexicanos, dependiendo del caso. Además, la empresa puede ser objeto de una investigación por parte de las autoridades fiscales, lo que podría afectar su reputación y operación.
 
 **¿Cómo afecta la definición de 'beneficiario controlador' a las transacciones de arte?**
 

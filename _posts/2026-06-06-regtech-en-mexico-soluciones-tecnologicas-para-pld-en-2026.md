@@ -30,7 +30,7 @@ La LFPIORPI, desde su publicación en 2012 y con sus reformas más recientes en 
 
 Entre las nuevas obligaciones, destaca la Fracción VII del Artículo 18, que requiere una Evaluación Basada en Riesgos documentada. Esta evaluación debe considerar todos los factores de riesgo relevantes, tales como el tipo de cliente, el perfil transaccional y las jurisdicciones geográficas involucradas. La Fracción VIII obliga a contar con un Manual de Políticas Internas PLD/FT, y la Fracción X exige implementar mecanismos automatizados de monitoreo.
 
-El uso de Unidades de Medida y Actualización (UMA) es crítico para determinar los umbrales de las actividades vulnerables. Por ejemplo, la Fracción V Bis del Artículo 17, referente a desarrollos inmobiliarios, establece que se debe presentar un aviso cuando se reciban recursos equivalentes a 8,025 veces la UMA, lo que equivale a aproximadamente 908,098.50 pesos mexicanos en 2026 (dado que la UMA 2026 es de 113.14 MXN diarios).
+El uso de Unidades de Medida y Actualización (UMA) es crítico para determinar los umbrales de las actividades vulnerables. Por ejemplo, la Fracción V Bis del Artículo 17, referente a desarrollos inmobiliarios, establece que se debe presentar un aviso cuando se reciban recursos equivalentes a 8,025 veces la UMA, lo que equivale a aproximadamente 941,412.75 pesos mexicanos en 2026 (dado que la UMA 2026 es de 117.31 MXN diarios).
 
 La definición de beneficiario controlador, ampliada en la Fracción III del Artículo 3, obliga a los sujetos obligados a identificar a las personas que tienen control efectivo directo o indirecto de al menos el 25% del capital o los derechos de voto en una entidad. Asimismo, conforme a la Fracción IX Bis del Artículo 3, se define a las Personas Políticamente Expuestas (PEP), quienes representan un riesgo elevado de lavado de dinero y requieren una diligencia reforzada.
 
@@ -52,7 +52,7 @@ El proceso de implementación de RegTech generalmente implica los siguientes pas
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones bajo la LFPIORPI puede acarrear sanciones significativas para los sujetos obligados. De acuerdo con el Artículo 54, las multas por incumplimiento oscilan entre 200 y 65,000 veces la UMA, lo que equivale a entre 22,628 y 7,354,100 pesos mexicanos en 2026. Además, el Artículo 62 establece penas de prisión de 2 a 8 años por declarar falsamente, y el Artículo 63 estipula penas de 4 a 10 años por el uso de recursos de procedencia ilícita.
+El incumplimiento de las obligaciones bajo la LFPIORPI puede acarrear sanciones significativas para los sujetos obligados. De acuerdo con el Artículo 54, las multas por incumplimiento oscilan entre 200 y 65,000 veces la UMA, lo que equivale a entre 23,462 y 7,625,150 pesos mexicanos en 2026. Además, el Artículo 62 establece penas de prisión de 2 a 8 años por declarar falsamente, y el Artículo 63 estipula penas de 4 a 10 años por el uso de recursos de procedencia ilícita.
 
 Un caso documentado de sanción en México es el de un banco que fue multado con 20 millones de pesos en 2025 por no reportar oportunamente operaciones de clientes que superaban los umbrales establecidos. Este tipo de infracciones no solo conlleva sanciones financieras, sino que también puede dañar la reputación de la entidad y afectar su relación con los reguladores.
 

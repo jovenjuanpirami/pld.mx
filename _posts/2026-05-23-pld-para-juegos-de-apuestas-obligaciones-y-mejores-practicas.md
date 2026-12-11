@@ -20,13 +20,13 @@ artu_tema: juegos
 
 El sector de juegos de apuestas, concursos y sorteos en México ha experimentado un notable crecimiento en los últimos años, con ingresos estimados superiores a los 50 mil millones de pesos anuales según datos de la Dirección General de Juegos y Sorteos de la Secretaría de Gobernación. Este sector se ha convertido en un foco de atención para las autoridades de prevención de lavado de dinero (PLD) debido a su alta propensión para ser utilizado como medio para blanquear capitales ilícitos. La Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI), publicada el 17 de octubre de 2012 y reformada sustancialmente el 16 de julio de 2025, establece obligaciones específicas para los sujetos obligados en este sector, particularmente bajo la fracción I del Artículo 17.
 
-Esta fracción define a los juegos con apuesta, concursos y sorteos como actividades vulnerables, imponiéndoles obligaciones estrictas de identificación y reporte para prevenir el lavado de dinero. Con la última reforma, los umbrales para estas actividades ahora se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 113.14 pesos mexicanos diarios. Este cambio normativo busca fortalecer el marco de vigilancia y control, alineando a México con los estándares internacionales del Grupo de Acción Financiera Internacional (GAFI).
+Esta fracción define a los juegos con apuesta, concursos y sorteos como actividades vulnerables, imponiéndoles obligaciones estrictas de identificación y reporte para prevenir el lavado de dinero. Con la última reforma, los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) para estas actividades ahora se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 117.31 pesos mexicanos diarios. Este cambio normativo busca fortalecer el marco de vigilancia y control, alineando a México con los estándares internacionales del Grupo de Acción Financiera Internacional (GAFI).
 
 En este contexto, la Unidad de Inteligencia Financiera (UIF), encabezada por Omar Reyes Colmenares desde 2024, ha intensificado sus operativos y el monitoreo de actividades en este sector, inmovilizando más de cinco mil millones de pesos en la actual administración. La creciente sofisticación de las operaciones de lavado de dinero en el ámbito de juegos de apuesta subraya la necesidad de que los operadores implementen sistemas robustos de cumplimiento, que no solo satisfagan las obligaciones reguladoras, sino que también protejan a las empresas de sanciones y pérdidas reputacionales.
 
 ## Marco legal detallado
 
-La LFPIORPI, en su Artículo 17 fracción I, específica que los juegos con apuesta, concursos y sorteos son considerados actividades vulnerables, sujetando a los operadores a diversas obligaciones. Estas incluyen la identificación de clientes y la presentación de avisos de operaciones relevantes. El umbral para la identificación de clientes se establece en operaciones que igualen o superen las 645 veces el valor de la UMA, lo que equivale aproximadamente a 72,975 pesos mexicanos en 2026.
+La LFPIORPI, en su Artículo 17 fracción I, específica que los juegos con apuesta, concursos y sorteos son considerados actividades vulnerables, sujetando a los operadores a diversas obligaciones. Estas incluyen la identificación de clientes y la presentación de avisos de operaciones relevantes. El umbral para la identificación de clientes se establece en operaciones que igualen o superen las 645 veces el valor de la UMA, lo que equivale aproximadamente a 75,665 pesos mexicanos en 2026.
 
 Además, el Artículo 18 impone 11 fracciones de obligaciones para los sujetos obligados, que ahora incluyen, tras la reforma de 2025, una Evaluación Basada en Riesgos (EBR) documentada (Fracción VII) y la implementación de mecanismos automatizados de monitoreo (Fracción X). Estas obligaciones buscan asegurar que los sujetos obligados puedan identificar y mitigar riesgos asociados al lavado de dinero de manera proactiva.
 
@@ -50,7 +50,7 @@ Implementar un programa efectivo de PLD en el sector de juegos de apuestas impli
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de PLD en el sector de juegos de apuesta puede tener consecuencias severas tanto financieras como legales. Según el Artículo 54 de la LFPIORPI, las multas por incumplimiento pueden oscilar entre 200 y 65,000 veces la UMA, es decir, desde aproximadamente 22,628 hasta 7,354,100 pesos mexicanos en 2026. Estas sanciones pueden aplicarse por no presentar avisos de actividad vulnerable, por no identificar adecuadamente a los clientes, o por cualquier otra falta de cumplimiento de las disposiciones establecidas.
+El incumplimiento de las obligaciones de PLD en el sector de juegos de apuesta puede tener consecuencias severas tanto financieras como legales. Según el Artículo 54 de la LFPIORPI, las multas por incumplimiento pueden oscilar entre 200 y 65,000 veces la UMA, es decir, desde aproximadamente 23,462 hasta 7,625,150 pesos mexicanos en 2026. Estas sanciones pueden aplicarse por no presentar avisos de actividad vulnerable, por no identificar adecuadamente a los clientes, o por cualquier otra falta de cumplimiento de las disposiciones establecidas.
 
 En términos operativos, el bloqueo de cuentas por parte de la UIF, que fue avalado por la Suprema Corte de Justicia de la Nación (SCJN) en abril de 2026, puede paralizar la operación de una empresa, causando pérdidas significativas no solo en términos económicos, sino también reputacionales. Un caso documentado de 2025 involucró a una empresa de apuestas deportivas que fue sancionada con más de 15 millones de pesos en multas y sufrió un bloqueo temporal de sus cuentas por no identificar a tiempo a varios de sus clientes de alto riesgo.
 
@@ -80,9 +80,9 @@ Para mitigar riesgos y asegurar el cumplimiento, los sujetos obligados en el sec
 
 | Actividad          | Umbral (UMA) | Umbral (MXN aprox.) | Obligación Principal               |
 |--------------------|--------------|---------------------|------------------------------------|
-| Juegos de apuestas | 645          | 72,975              | Identificación del cliente         |
-| Concursos          | 645          | 72,975              | Aviso de actividad vulnerable      |
-| Sorteos            | 645          | 72,975              | Monitoreo y reporte transaccional  |
+| Juegos de apuestas | 645          | 75,665              | Identificación del cliente         |
+| Concursos          | 645          | 75,665              | Aviso de actividad vulnerable      |
+| Sorteos            | 645          | 75,665              | Monitoreo y reporte transaccional  |
 
 La tabla anterior muestra los umbrales de identificación para cada tipo de actividad vulnerable en el sector de juegos con apuesta, concursos y sorteos, así como la obligación principal que cada uno de ellos debe cumplir según la LFPIORPI.
 
@@ -95,7 +95,7 @@ La implementación de un sistema de cumplimiento robusto y automatizado ofrece u
 ## FAQ OBLIGATORIO — 5 preguntas específicas del tema
 
 1. **¿Qué tipo de transacciones deben ser reportadas al SAT en el sector de juegos de apuestas?**
-   Las transacciones que superen el umbral de 645 veces la UMA, es decir, aproximadamente 72,975 pesos mexicanos en 2026, deben ser reportadas al Servicio de Administración Tributaria (SAT) como actividades vulnerables. Esto incluye cualquier transacción financiera que se realice dentro de los juegos de apuestas, concursos y sorteos.
+   Las transacciones que superen el umbral de 645 veces la UMA, es decir, aproximadamente 75,665 pesos mexicanos en 2026, deben ser reportadas al Servicio de Administración Tributaria (SAT) como actividades vulnerables. Esto incluye cualquier transacción financiera que se realice dentro de los juegos de apuestas, concursos y sorteos.
 
 2. **¿Cómo afecta la definición de Beneficiario Controlador a las casas de apuestas?**
    La definición ampliada de Beneficiario Controlador bajo la LFPIORPI obliga a las casas de apuestas a identificar no solo a los clientes directos, sino también a cualquier persona que tenga control efectivo sobre las transacciones. Esto implica realizar una diligencia exhaustiva para identificar a los propietarios reales o beneficiarios finales detrás de las operaciones.
@@ -104,7 +104,7 @@ La implementación de un sistema de cumplimiento robusto y automatizado ofrece u
    Una Evaluación Basada en Riesgos (EBR) documentada permite a las casas de apuestas identificar y mitigar de manera proactiva los riesgos específicos de lavado de dinero asociados a sus operaciones. Al documentar la evaluación, los sujetos obligados pueden demostrar a las autoridades su compromiso con el cumplimiento normativo y su capacidad para gestionar riesgos de manera efectiva.
 
 4. **¿Qué sanciones se pueden imponer por no cumplir con la LFPIORPI en este sector?**
-   Las sanciones por incumplimiento de la LFPIORPI pueden incluir multas de entre 200 y 65,000 veces la UMA, lo que equivale aproximadamente a entre 22,628 y 7,354,100 pesos mexicanos. Además, el incumplimiento puede resultar en el bloqueo de cuentas y, en casos graves, penas de prisión para los responsables de las infracciones.
+   Las sanciones por incumplimiento de la LFPIORPI pueden incluir multas de entre 200 y 65,000 veces la UMA, lo que equivale aproximadamente a entre 23,462 y 7,625,150 pesos mexicanos. Además, el incumplimiento puede resultar en el bloqueo de cuentas y, en casos graves, penas de prisión para los responsables de las infracciones.
 
 5. **¿Cómo puede Artu ayudar a una casa de apuestas a cumplir con la LFPIORPI?**
    Artu ofrece soluciones tecnológicas avanzadas que automatizan procesos críticos de PLD, como la identificación de clientes, el monitoreo transaccional y la presentación de avisos al SAT. Con su implementación modular y capacidades de análisis predictivo, Artu ayuda a las casas de apuestas a cumplir con las regulaciones de manera eficiente y efectiva, reduciendo significativamente el riesgo de sanciones.

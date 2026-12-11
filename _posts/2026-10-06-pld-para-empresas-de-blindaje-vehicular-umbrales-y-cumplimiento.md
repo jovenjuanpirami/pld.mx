@@ -20,7 +20,7 @@ artu_tema: blindaje
 
 En México, el mercado de blindaje vehicular ha experimentado un crecimiento sostenido debido a la creciente demanda de seguridad. Según datos del Instituto Nacional de Estadística y Geografía (INEGI), el mercado de vehículos blindados alcanzó un valor de aproximadamente 1,000 millones de pesos en 2025, con una tasa de crecimiento anual del 8 por ciento. Este crecimiento ha sido impulsado por el aumento de la inseguridad en diversas regiones del país. Ante este contexto, las empresas de blindaje vehicular son reconocidas como sujetos obligados bajo la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI), lo cual implica obligaciones específicas en materia de Prevención de Lavado de Dinero (PLD).
 
-La última reforma sustantiva de la LFPIORPI, publicada en el Diario Oficial de la Federación (DOF) el 16 de julio de 2025, introdujo cambios significativos que afectan directamente a estas empresas. Uno de los cambios más relevantes es la actualización de los umbrales monetarios utilizados para determinar cuándo una operación debe ser reportada como actividad vulnerable. Ahora, estos umbrales se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), en lugar del salario mínimo general. Para el año 2026, el valor diario de la UMA es de 113.14 pesos mexicanos.
+La última reforma sustantiva de la LFPIORPI, publicada en el Diario Oficial de la Federación (DOF) el 16 de julio de 2025, introdujo cambios significativos que afectan directamente a estas empresas. Uno de los cambios más relevantes es la actualización de los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) monetarios utilizados para determinar cuándo una operación debe ser reportada como actividad vulnerable. Ahora, estos umbrales se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), en lugar del salario mínimo general. Para el año 2026, el valor diario de la UMA es de 117.31 pesos mexicanos.
 
 Específicamente, las empresas de blindaje vehicular deben cumplir con un umbral de 2,410 UMA, lo que equivale a aproximadamente 272,000 pesos. Esto implica que cualquier operación que supere este monto debe ser reportada a las autoridades correspondientes, a través del envío de un aviso de actividad vulnerable al Servicio de Administración Tributaria (SAT).
 
@@ -50,7 +50,7 @@ La implementación práctica de estas obligaciones puede ser un desafío para la
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de PLD puede tener consecuencias severas para las empresas de blindaje vehicular. Según el Artículo 54 de la LFPIORPI, las sanciones por no reportar una actividad vulnerable pueden incluir multas de entre 200 y 65,000 UMA, lo que equivale a entre 22,628 y 7,354,100 pesos mexicanos, aproximadamente.
+El incumplimiento de las obligaciones de PLD puede tener consecuencias severas para las empresas de blindaje vehicular. Según el Artículo 54 de la LFPIORPI, las sanciones por no reportar una actividad vulnerable pueden incluir multas de entre 200 y 65,000 UMA, lo que equivale a entre 23,462 y 7,625,150 pesos mexicanos, aproximadamente.
 
 Además, el Artículo 62 establece penas de prisión de dos a ocho años para quienes declaren falsamente ante las autoridades. Esto subraya la importancia de la precisión y honestidad en los reportes y la documentación presentada.
 

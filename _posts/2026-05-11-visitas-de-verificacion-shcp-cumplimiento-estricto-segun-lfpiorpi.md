@@ -30,7 +30,7 @@ El Capítulo V de la LFPIORPI, específicamente el Artículo 35, establece las d
 
 Las visitas de verificación están diseñadas para evaluar el cumplimiento con las obligaciones estipuladas en el Artículo 18 de la LFPIORPI, que ahora incluye 11 fracciones tras la reforma de 2025. Estas fracciones cubren desde la identificación de clientes y beneficiarios controladores hasta la presentación de avisos de actividades vulnerables y la implementación de auditorías internas o externas. El incumplimiento de cualquiera de estas obligaciones puede resultar en sanciones significativas, tanto económicas como legales.
 
-Es importante destacar que, con la actualización a la Unidad de Medida y Actualización (UMA) ahora en $113.14 MXN diarios, los umbrales para diversas actividades vulnerables también se han ajustado. Por ejemplo, actividades como la compra de bienes inmuebles, que anteriormente estaban sujetas a un umbral basado en el salario mínimo general, ahora deben calcularse con base en la UMA, lo cual impacta directamente en la presentación de avisos y documentación requerida.
+Es importante destacar que, con la actualización a la Unidad de Medida y Actualización (UMA) ahora en $117.31 MXN diarios, los umbrales para diversas actividades vulnerables también se han ajustado. Por ejemplo, actividades como la compra de bienes inmuebles, que anteriormente estaban sujetas a un umbral basado en el salario mínimo general, ahora deben calcularse con base en la UMA, lo cual impacta directamente en la presentación de avisos y documentación requerida.
 
 La LFPIORPI, en su Artículo 17, detalla 16 fracciones de actividades consideradas vulnerables, incluyendo la reciente adición de la recepción de recursos para el desarrollo inmobiliario. Esta ampliación del marco legal busca cubrir el espectro completo de riesgos asociados a las operaciones financieras y de bienes raíces.
 
@@ -46,7 +46,7 @@ En la práctica, muchas empresas han optado por centralizar sus procesos de cump
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones estipuladas en la LFPIORPI puede tener consecuencias severas tanto para la empresa como para sus directivos. Según el Artículo 54, las sanciones por incumplimiento pueden variar desde multas que oscilan entre 200 y 65,000 UMA, lo cual equivale a un rango aproximado de $22,628 a $7,354,100 MXN, hasta el 10-100% del valor de la operación en cuestión.
+El incumplimiento de las obligaciones estipuladas en la LFPIORPI puede tener consecuencias severas tanto para la empresa como para sus directivos. Según el Artículo 54, las sanciones por incumplimiento pueden variar desde multas que oscilan entre 200 y 65,000 UMA, lo cual equivale a un rango aproximado de $23,462 a $7,625,150 MXN, hasta el 10-100% del valor de la operación en cuestión.
 
 Además de las sanciones económicas, los delitos establecidos en el Artículo 62 y 63 de la LFPIORPI contemplan penas de prisión de 2 a 8 años por declarar falsamente y de 4 a 10 años por el uso de recursos de procedencia ilícita. Estas consecuencias legales subrayan la importancia de un cumplimiento riguroso y la necesidad de contar con sistemas y procesos que aseguren la transparencia y la integridad de las operaciones.
 

@@ -28,14 +28,14 @@ Este artículo desglosará el marco legal detallado de la EBR, cómo se implemen
 
 La Evaluación Basada en Riesgos, como se encuentra en la fracción VII del Artículo 18 de la LFPIORPI, obliga a los sujetos obligados a implementar un enfoque documentado para identificar, evaluar y mitigar los riesgos de PLD/FT. Esta obligación se suma a las ya existentes, como la debida diligencia del cliente (DDC) y la presentación de avisos de actividad vulnerable al SAT.
 
-La reforma de 2025 incrementó el número de obligaciones de seis a once fracciones en el Artículo 18, reflejando una estrategia más integral contra el lavado de dinero. Los umbrales para la identificación de operaciones ahora se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de $113.14 MXN. Por ejemplo, si un umbral es de 805 UMA, equivale aproximadamente a $91,100 MXN.
+La reforma de 2025 incrementó el número de obligaciones de seis a once fracciones en el Artículo 18, reflejando una estrategia más integral contra el lavado de dinero. Los umbrales para la identificación de operaciones ahora se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de $117.31 MXN. Por ejemplo, si un umbral es de 805 UMA, equivale aproximadamente a $94,435 MXN.
 
 Una EBR documentada debe considerar factores de riesgo inherentes, tales como:
 - El tipo de cliente o relación comercial
 - La naturaleza de los productos, servicios y transacciones ofrecidos
 - La ubicación geográfica de las operaciones
 
-Es crucial entender que el incumplimiento de estas obligaciones puede resultar en sanciones significativas. Según el Artículo 54 de la LFPIORPI, las multas pueden variar desde 200 hasta 65,000 UMA, lo que equivale a entre $22,628 y $7,354,100 MXN.
+Es crucial entender que el incumplimiento de estas obligaciones puede resultar en sanciones significativas. Según el Artículo 54 de la LFPIORPI, las multas pueden variar desde 200 hasta 65,000 UMA, lo que equivale a entre $23,462 y $7,625,150 MXN.
 
 ## Análisis práctico
 
@@ -55,7 +55,7 @@ La EBR debe estar documentada y ser revisada regularmente para reflejar cambios 
 
 ## Riesgos y consecuencias
 
-El incumplimiento de la obligación de realizar una EBR documentada puede tener consecuencias severas para los sujetos obligados. Las sanciones, según el Artículo 54 de la LFPIORPI, pueden alcanzar hasta 65,000 UMA, unos $7,354,100 MXN. Además de las sanciones financieras, el incumplimiento puede resultar en daño reputacional y pérdida de licencias.
+El incumplimiento de la obligación de realizar una EBR documentada puede tener consecuencias severas para los sujetos obligados. Las sanciones, según el Artículo 54 de la LFPIORPI, pueden alcanzar hasta 65,000 UMA, unos $7,625,150 MXN. Además de las sanciones financieras, el incumplimiento puede resultar en daño reputacional y pérdida de licencias.
 
 Un caso notorio es el de una institución financiera sancionada en 2025 por la Comisión Nacional Bancaria y de Valores (CNBV) por no implementar adecuadamente una EBR. La multa, cercana a 30,000 UMA, fue acompañada de medidas correctivas obligatorias.
 
@@ -81,8 +81,8 @@ Para cumplir con la fracción VII del Artículo 18 de la LFPIORPI, los sujetos o
 
 | Actividad Vulnerable                                      | Antes de 2025 (Salario Mínimo) | Después de 2025 (UMA) |
 |-----------------------------------------------------------|-------------------------------|-----------------------|
-| Compra de bienes inmuebles                                | 8,025 veces el SM (~$1,200,000) | 8,025 UMA (~$908,098) |
-| Operaciones con metales preciosos, piedras y joyas        | 805 veces el SM (~$120,000)   | 805 UMA (~$91,100)    |
+| Compra de bienes inmuebles                                | 8,025 veces el SM (~$1,200,000) | 8,025 UMA (~$941,413) |
+| Operaciones con metales preciosos, piedras y joyas        | 805 veces el SM (~$120,000)   | 805 UMA (~$94,435)    |
 | Juegos con apuestas, concursos y sorteos                  | 1,605 veces el SM (~$240,000) | 1,605 UMA (~$181,743) |
 
 ## Conclusión estratégica
@@ -105,7 +105,7 @@ El uso de soluciones tecnológicas avanzadas, como Artu, puede facilitar signifi
 
 **¿Cuáles son las sanciones por no implementar una EBR documentada?**
 
-El incumplimiento de la obligación de implementar una EBR documentada puede resultar en sanciones significativas, que van desde 200 hasta 65,000 UMA, equivalentes a entre $22,628 y $7,354,100 MXN. Además de las multas, las entidades enfrentan riesgos de daño reputacional y pérdida de licencias operativas.
+El incumplimiento de la obligación de implementar una EBR documentada puede resultar en sanciones significativas, que van desde 200 hasta 65,000 UMA, equivalentes a entre $23,462 y $7,625,150 MXN. Además de las multas, las entidades enfrentan riesgos de daño reputacional y pérdida de licencias operativas.
 
 **¿Con qué frecuencia debo revisar mi EBR?**
 

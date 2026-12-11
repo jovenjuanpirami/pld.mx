@@ -38,7 +38,7 @@ La LFPIORPI, reformada en su última instancia el 16 de julio de 2025, establece
 
 - **Artículo 18, Fracción X**: Introduce la necesidad de utilizar mecanismos automatizados de monitoreo, los cuales permiten un rastreo continuo y eficaz de las operaciones, facilitando la identificación de operaciones inusuales o preocupantes.
 
-Los umbrales expresados en Unidades de Medida y Actualización (UMA) han sido ajustados conforme a la reforma, siendo la UMA para 2026 de 113.14 pesos mexicanos diarios. Por ejemplo, el umbral para la actividad de desarrollo inmobiliario, una de las nuevas actividades vulnerables bajo la fracción V Bis del Artículo 17, ahora se establece en 8,025 UMA, que equivale a aproximadamente 908,098.50 pesos mexicanos.
+Los umbrales expresados en Unidades de Medida y Actualización (UMA) han sido ajustados conforme a la reforma, siendo la UMA para 2026 de 117.31 pesos mexicanos diarios. Por ejemplo, el umbral para la actividad de desarrollo inmobiliario, una de las nuevas actividades vulnerables bajo la fracción V Bis del Artículo 17, ahora se establece en 8,025 UMA, que equivale a aproximadamente 941,412.75 pesos mexicanos.
 
 A continuación, exploraremos cómo estas disposiciones se implementan en la práctica, destacando ejemplos concretos y procesos detallados.
 
@@ -62,7 +62,7 @@ Este enfoque no solo facilita el cumplimiento regulatorio, sino que también mej
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones contenidas en la LFPIORPI puede tener serias repercusiones para los sujetos obligados, tanto en términos de sanciones económicas como de impacto reputacional. Las multas por incumplimiento, como se indica en el Artículo 54 de la ley, pueden variar entre 200 y 65,000 UMA, lo cual se traduce en montos que van de 22,628 a 7,354,100 pesos mexicanos aproximadamente para 2026.
+El incumplimiento de las obligaciones contenidas en la LFPIORPI puede tener serias repercusiones para los sujetos obligados, tanto en términos de sanciones económicas como de impacto reputacional. Las multas por incumplimiento, como se indica en el Artículo 54 de la ley, pueden variar entre 200 y 65,000 UMA, lo cual se traduce en montos que van de 23,462 a 7,625,150 pesos mexicanos aproximadamente para 2026.
 
 ### Sanciones y casos documentados
 

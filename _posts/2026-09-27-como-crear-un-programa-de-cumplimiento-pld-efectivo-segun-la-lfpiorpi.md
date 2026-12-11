@@ -36,7 +36,7 @@ El Artículo 18, reformado en 2025, detalla 11 fracciones de obligaciones que lo
 - **Fracción X**: Implementación de mecanismos automatizados de monitoreo, indispensables para detectar operaciones inusuales o preocupantes de manera oportuna.
 - **Fracción XI**: Realización de auditorías PLD, internas o externas, para evaluar la efectividad del programa de cumplimiento.
 
-Los umbrales para la presentación de avisos de actividades vulnerables se expresan ahora en veces el valor diario de la Unidad de Medida y Actualización (UMA). En 2026, la UMA se fijó en $113.14 pesos diarios. Por ejemplo, una operación que supere las 8,025 UMA, equivalente aproximadamente a 909,000 pesos mexicanos, requeriría la presentación de un aviso ante las autoridades competentes.
+Los umbrales para la presentación de avisos de actividades vulnerables se expresan ahora en veces el valor diario de la Unidad de Medida y Actualización (UMA). En 2026, la UMA se fijó en $117.31 pesos diarios. Por ejemplo, una operación que supere las 8,025 UMA, equivalente aproximadamente a 909,000 pesos mexicanos, requeriría la presentación de un aviso ante las autoridades competentes.
 
 ## Análisis práctico
 
@@ -52,13 +52,13 @@ Implementar un programa de cumplimiento efectivo implica una serie de pasos estr
 
 5. **Realización de Auditorías**: Finalmente, conforme a la fracción XI, se deben llevar a cabo auditorías PLD para evaluar y mejorar continuamente el programa de cumplimiento. Las auditorías pueden ser internas o externas y deben documentar hallazgos y recomendaciones.
 
-Un caso práctico es el de una casa de cambio que realiza transacciones diarias por montos superiores a 2,000 UMA (226,280 pesos aproximadamente). Esta entidad debería implementar controles estrictos para verificar la identidad de los clientes y el origen de los fondos, reportando cualquier operación que se considere sospechosa.
+Un caso práctico es el de una casa de cambio que realiza transacciones diarias por montos superiores a 2,000 UMA (234,620 pesos aproximadamente). Esta entidad debería implementar controles estrictos para verificar la identidad de los clientes y el origen de los fondos, reportando cualquier operación que se considere sospechosa.
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI puede acarrear sanciones severas, tal como se estipula en el Artículo 54. Las multas pueden variar de 200 a 65,000 veces la UMA, lo que equivale a entre 22,628 y 7,354,100 pesos mexicanos. Además, el Artículo 62 establece penas de prisión de 2 a 8 años por declarar falsamente información relevante para la identificación de operaciones con recursos ilícitos.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI puede acarrear sanciones severas, tal como se estipula en el Artículo 54. Las multas pueden variar de 200 a 65,000 veces la UMA, lo que equivale a entre 23,462 y 7,625,150 pesos mexicanos. Además, el Artículo 62 establece penas de prisión de 2 a 8 años por declarar falsamente información relevante para la identificación de operaciones con recursos ilícitos.
 
-Un ejemplo de las consecuencias del incumplimiento es el caso de una firma inmobiliaria que no presentó avisos de actividades vulnerables correspondientes a transacciones que excedieron los umbrales. Como resultado, la firma enfrentó una multa de 30,000 UMA, aproximadamente 3,393,000 pesos.
+Un ejemplo de las consecuencias del incumplimiento es el caso de una firma inmobiliaria que no presentó avisos de actividades vulnerables correspondientes a transacciones que excedieron los umbrales. Como resultado, la firma enfrentó una multa de 30,000 UMA, aproximadamente 3,519,300 pesos.
 
 Operativamente, las fallas en el cumplimiento pueden resultar en la inmovilización de cuentas, lo cual puede paralizar las operaciones de la empresa. La Unidad de Inteligencia Financiera ha sido proactiva en el uso de inmovilizaciones sin orden judicial, un mecanismo ratificado por la Suprema Corte de Justicia de la Nación en abril de 2026.
 
@@ -92,10 +92,10 @@ Los sujetos obligados que han implementado programas de cumplimiento efectivos s
 |---------------------------------------|---------------|---------------------------------|
 | Compra de bienes inmuebles            | 8,025         | 909,000                         |
 | Operaciones con activos virtuales     | 8,025         | 909,000                         |
-| Juegos y sorteos                      | 3,210         | 363,000                         |
-| Servicios de blindaje                 | 3,210         | 363,000                         |
+| Juegos y sorteos                      | 3,210         | 376,565                         |
+| Servicios de blindaje                 | 3,210         | 376,565                         |
 | Venta de vehículos nuevos             | 2,410         | 272,000                         |
-| Obras de arte                         | 3,210         | 363,000                         |
+| Obras de arte                         | 3,210         | 376,565                         |
 
 ## Conclusión estratégica
 

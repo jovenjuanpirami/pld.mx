@@ -30,7 +30,7 @@ La LFPIORPI, reformada en 2025, establece un marco legal detallado para la regul
 
 El Artículo 18, ampliado tras la reforma, impone once fracciones de obligaciones a los sujetos obligados. Destacan las nuevas exigencias de Evaluación Basada en Riesgos (fracción VII), la implementación de un Manual de Políticas Internas (fracción VIII), y la capacitación anual del personal (fracción IX). Además, se requiere el uso de mecanismos automatizados de monitoreo (fracción X) y la realización de auditorías internas o externas (fracción XI).
 
-El umbral para la identificación y reporte de operaciones con activos virtuales está definido en el reglamento reformado. El valor de la Unidad de Medida y Actualización (UMA) para 2026 se fija en $113.14 MXN diarios. Así, cualquier operación que exceda las 645 UMA (aproximadamente $73,000 MXN) debe ser reportada, asegurando que las transacciones significativas no pasen desapercibidas.
+El [umbral](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) para la identificación y reporte de operaciones con activos virtuales está definido en el reglamento reformado. El valor de la Unidad de Medida y Actualización (UMA) para 2026 se fija en $117.31 MXN diarios. Así, cualquier operación que exceda las 210 UMA (aproximadamente $24,635 MXN) debe ser reportada, asegurando que las transacciones significativas no pasen desapercibidas.
 
 Con una comprensión clara del marco legal, podemos proceder a analizar cómo se implementa esto en la práctica.
 
@@ -42,7 +42,7 @@ Un ejemplo concreto es una empresa que actúa como intermediario de criptomoneda
 
 ### Procedimientos Paso a Paso
 
-1. **Identificación del Cliente (KYC)**: Los sujetos obligados deben implementar procedimientos de Conozca a su Cliente (KYC) para verificar la identidad de los usuarios que realizan transacciones que superen el umbral de 645 UMA.
+1. **Identificación del Cliente (KYC)**: Los sujetos obligados deben implementar procedimientos de Conozca a su Cliente (KYC) para verificar la identidad de los usuarios que realizan transacciones que superen el umbral de 210 UMA.
    
 2. **Monitoreo de Transacciones**: Utilizar sistemas automatizados para seguir y analizar las transacciones en tiempo real. Esto permite detectar operaciones inusuales que podrían indicar lavado de dinero.
    
@@ -56,7 +56,7 @@ La implementación efectiva de estas prácticas no solo cumple con la LFPIORPI, 
 
 ## Riesgos y Consecuencias
 
-El incumplimiento de los requisitos de la LFPIORPI puede resultar en sanciones significativas. El Artículo 54 de la ley establece multas de entre 200 a 65,000 UMA, lo que equivale aproximadamente a entre $22,628 y $7,354,100 MXN. Asimismo, el uso de recursos de procedencia ilícita puede ser castigado con penas de prisión de 4 a 10 años según el Artículo 63.
+El incumplimiento de los requisitos de la LFPIORPI puede resultar en sanciones significativas. El Artículo 54 de la ley establece multas de entre 200 a 65,000 UMA, lo que equivale aproximadamente a entre $23,462 y $7,625,150 MXN. Asimismo, el uso de recursos de procedencia ilícita puede ser castigado con penas de prisión de 4 a 10 años según el Artículo 63.
 
 Un caso documentado en 2025 involucró a una plataforma de criptomonedas que fue sancionada con multas superiores a 45,000 UMA por no reportar transacciones sospechosas que excedían el umbral establecido. Este caso resalta la importancia de mantener un cumplimiento riguroso.
 
@@ -82,7 +82,7 @@ Estas prácticas no solo cumplen con las obligaciones legales, sino que también
 
 | Obligación | Antes de la Reforma | Después de la Reforma 2025 |
 |------------|---------------------|----------------------------|
-| Umbral de Reporte | 1,600 UMA | 645 UMA |
+| Umbral de Reporte | 1,600 UMA | 210 UMA |
 | Obligaciones | 6 fracciones | 11 fracciones |
 | Auditoría | No requerida | Requerida |
 | EBR | No requerida | Requerida |
@@ -99,7 +99,7 @@ Recomendamos a los sujetos obligados que inviertan en soluciones tecnológicas q
 
 **1. ¿Qué cambios introduce la reforma de 2025 en la regulación de criptomonedas?**
 
-La reforma de 2025 a la LFPIORPI redujo el umbral de reporte para operaciones con activos virtuales a 645 UMA, aproximadamente $73,000 MXN. También amplió las obligaciones a 11 fracciones, incluyendo la Evaluación Basada en Riesgos y la obligación de auditoría. Estos cambios buscan alinear la regulación mexicana con estándares internacionales como los de GAFI.
+La reforma de 2025 a la LFPIORPI redujo el umbral de reporte para operaciones con activos virtuales a 210 UMA, aproximadamente $24,635 MXN. También amplió las obligaciones a 11 fracciones, incluyendo la Evaluación Basada en Riesgos y la obligación de auditoría. Estos cambios buscan alinear la regulación mexicana con estándares internacionales como los de GAFI.
 
 **2. ¿Cómo afecta la EBR a las plataformas de intercambio de criptomonedas?**
 
@@ -107,7 +107,7 @@ La Evaluación Basada en Riesgos (EBR) requiere que las plataformas de intercamb
 
 **3. ¿Qué sanciones enfrentan las empresas que no cumplen con la LFPIORPI?**
 
-Las empresas que no cumplen con la LFPIORPI pueden enfrentar multas de hasta 65,000 UMA, equivalentes a más de $7,354,100 MXN, y penas de prisión para directivos de 4 a 10 años por el uso de recursos de procedencia ilícita. Además, existe el riesgo de perder la licencia operativa y sufrir un daño reputacional significativo.
+Las empresas que no cumplen con la LFPIORPI pueden enfrentar multas de hasta 65,000 UMA, equivalentes a más de $7,625,150 MXN, y penas de prisión para directivos de 4 a 10 años por el uso de recursos de procedencia ilícita. Además, existe el riesgo de perder la licencia operativa y sufrir un daño reputacional significativo.
 
 **4. ¿Qué rol juega la tecnología en el cumplimiento de PLD para criptomonedas?**
 

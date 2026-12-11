@@ -28,9 +28,9 @@ En este artículo, abordaremos las disposiciones legales específicas aplicables
 
 La LFPIORPI, vigente desde el 17 de octubre de 2012 y reformada en 2025, establece las bases legales para la prevención del lavado de dinero en diversas actividades vulnerables. En el caso de los agentes y agencias aduanales, las obligaciones se encuentran principalmente en la fracción XIV del Artículo 17. Esta fracción clasifica como actividad vulnerable "la prestación habitual o profesional de servicios de agente aduanal, incluidas las agencias aduanales".
 
-Conforme a esta clasificación, los agentes aduanales están obligados a presentar avisos de actividad vulnerable al Servicio de Administración Tributaria (SAT) cuando realicen ciertas operaciones que superen umbrales específicos. A partir de la última reforma, estos umbrales se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 se fija en 113.14 pesos mexicanos.
+Conforme a esta clasificación, los agentes aduanales están obligados a presentar avisos de actividad vulnerable al Servicio de Administración Tributaria (SAT) cuando realicen ciertas operaciones que superen [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) específicos. A partir de la última reforma, estos umbrales se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 se fija en 117.31 pesos mexicanos.
 
-Por ejemplo, si un agente aduanal gestiona operaciones por un monto que supera las 3,210 veces la UMA, equivalentes a aproximadamente 363,000 pesos mexicanos, deberá presentar un aviso de actividad vulnerable. Además, el Artículo 18, que ahora incluye 11 fracciones de obligaciones, establece que estos sujetos deben implementar una Evaluación Basada en Riesgos (EBR) documentada, mantener un Manual de Políticas Internas de PLD/FT, y cumplir con mecanismos de monitoreo automatizado, entre otros requerimientos.
+Por ejemplo, si un agente aduanal gestiona operaciones por un monto que supera las 3,210 veces la UMA, equivalentes a aproximadamente 376,565 pesos mexicanos, deberá presentar un aviso de actividad vulnerable. Además, el Artículo 18, que ahora incluye 11 fracciones de obligaciones, establece que estos sujetos deben implementar una Evaluación Basada en Riesgos (EBR) documentada, mantener un Manual de Políticas Internas de PLD/FT, y cumplir con mecanismos de monitoreo automatizado, entre otros requerimientos.
 
 Estos cambios reflejan un esfuerzo por alinear las prácticas mexicanas con las recomendaciones internacionales del Grupo de Acción Financiera Internacional (GAFI), lo que implica un aumento en las responsabilidades de los agentes aduanales para prevenir y detectar operaciones sospechosas.
 
@@ -38,7 +38,7 @@ Estos cambios reflejan un esfuerzo por alinear las prácticas mexicanas con las 
 
 La implementación de estas obligaciones en la práctica requiere una comprensión profunda de los procesos aduanales y de los riesgos asociados. Un agente aduanal, al manejar el despacho de mercancías, interactúa con múltiples partes y documentos, lo que aumenta la complejidad de identificar operaciones preocupantes.
 
-**Ejemplo de implementación**: Supongamos que una agencia aduanal maneja importaciones de maquinaria valuadas en 500,000 pesos mexicanos. Dado que este monto supera las 4,420 veces el valor diario de la UMA, se debe presentar un aviso de actividad vulnerable al SAT. El proceso para hacerlo involucra los siguientes pasos:
+**Ejemplo de implementación**: Supongamos que una agencia aduanal maneja importaciones de maquinaria valuadas en 518,510 pesos mexicanos. Dado que este monto supera las 4,420 veces el valor diario de la UMA, se debe presentar un aviso de actividad vulnerable al SAT. El proceso para hacerlo involucra los siguientes pasos:
 
 1. **Evaluación Inicial**: Realizar una evaluación de riesgos para identificar las características de las operaciones y clientes.
 2. **Documentación**: Recopilar todos los documentos relacionados con la transacción, incluyendo facturas, pedimentos y contratos.
@@ -50,7 +50,7 @@ Este enfoque sistemático no solo asegura el cumplimiento legal, sino que tambi�
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI puede acarrear sanciones severas. Según el Artículo 54, las multas pueden oscilar entre 200 y 65,000 veces la UMA, lo que se traduce en sanciones de aproximadamente 22,628 a 7,354,100 pesos mexicanos. Además, el Artículo 62 estipula penas de prisión de 2 a 8 años para quienes declaren falsamente.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI puede acarrear sanciones severas. Según el Artículo 54, las multas pueden oscilar entre 200 y 65,000 veces la UMA, lo que se traduce en sanciones de aproximadamente 23,462 a 7,625,150 pesos mexicanos. Además, el Artículo 62 estipula penas de prisión de 2 a 8 años para quienes declaren falsamente.
 
 En la práctica, esto significa que una agencia aduanal que no presente avisos de actividad vulnerable puede enfrentar no solo multas significativas, sino también el riesgo de ver bloqueadas sus cuentas por la Unidad de Inteligencia Financiera (UIF). En 2026, se registraron casos donde agentes aduanales enfrentaron sanciones por no identificar adecuadamente al beneficiario controlador de sus clientes, lo que subraya la importancia de cumplir con todas las disposiciones legales.
 
@@ -83,9 +83,9 @@ Estas prácticas no solo ayudan a cumplir con las obligaciones legales, sino que
 
 | Actividad Vulnerable             | Umbral en UMA | Aproximado en Pesos Mexicanos |
 |----------------------------------|---------------|-------------------------------|
-| Servicio de agente aduanal       | 3,210         | 363,000                       |
-| Importación de maquinaria        | 4,420         | 500,000                       |
-| Consultoría en comercio exterior | 1,000         | 113,140                       |
+| Servicio de agente aduanal       | 3,210         | 376,565                       |
+| Importación de maquinaria        | 4,420         | 518,510                       |
+| Consultoría en comercio exterior | 1,000         | 117,310                       |
 
 Esta tabla resume algunos de los umbrales más comunes que enfrentan los agentes aduanales, facilitando la comprensión de cuándo es necesario presentar avisos de actividad vulnerable.
 
@@ -99,7 +99,7 @@ Recomendamos a las agencias que revisen y actualicen regularmente sus matrices d
 
 **1. ¿Qué ocurre si un agente aduanal no presenta un aviso de actividad vulnerable?**
 
-El incumplimiento de esta obligación puede resultar en sanciones significativas, incluyendo multas que oscilan entre 22,628 y 7,354,100 pesos mexicanos, además del riesgo de intervención de la UIF. La falta de presentación también puede llevar a consecuencias legales más severas, como la prisión para los responsables si se determina que hubo intención de ocultar operaciones ilícitas.
+El incumplimiento de esta obligación puede resultar en sanciones significativas, incluyendo multas que oscilan entre 23,462 y 7,625,150 pesos mexicanos, además del riesgo de intervención de la UIF. La falta de presentación también puede llevar a consecuencias legales más severas, como la prisión para los responsables si se determina que hubo intención de ocultar operaciones ilícitas.
 
 **2. ¿Cómo deben los agentes aduanales identificar al beneficiario controlador?**
 

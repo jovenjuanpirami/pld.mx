@@ -20,7 +20,7 @@ artu_tema: lfpiorpi
 
 La Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, conocida como LFPIORPI, establece un marco regulatorio crucial para combatir el lavado de dinero en México. Desde su publicación el 17 de octubre de 2012, y con la última reforma sustantiva el 16 de julio de 2025, la ley ha evolucionado para adaptarse a las nuevas tendencias en la economía global y los desafíos del financiamiento ilícito. En particular, el Artículo 17 de la LFPIORPI enumera 16 fracciones de actividades vulnerables, que los sujetos obligados deben monitorear y reportar. Estas actividades van desde los juegos con apuestas hasta las operaciones con activos virtuales, abarcando sectores con alta susceptibilidad a ser utilizados para el lavado de dinero.
 
-Un cambio relevante introducido por la reforma de 2025 es el ajuste de los umbrales de reporte, que ahora se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA) en lugar del salario mínimo general. Para 2026, la UMA se sitúa en $113.14 MXN diarios. Este ajuste permite una mayor coherencia y actualización de las obligaciones conforme a la inflación y cambios económicos. Según el padrón público del SAT, más de 8,500 sujetos obligados están registrados en México, lo que subraya la importancia de un entendimiento preciso del Artículo 17 para cumplir con las obligaciones regulatorias.
+Un cambio relevante introducido por la reforma de 2025 es el ajuste de los umbrales de reporte, que ahora se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA) en lugar del salario mínimo general. Para 2026, la UMA se sitúa en $117.31 MXN diarios. Este ajuste permite una mayor coherencia y actualización de las obligaciones conforme a la inflación y cambios económicos. Según el padrón público del SAT, más de 8,500 sujetos obligados están registrados en México, lo que subraya la importancia de un entendimiento preciso del Artículo 17 para cumplir con las obligaciones regulatorias.
 
 La modificación del umbral no solo afecta el reporte de actividades, sino también la capacidad de las empresas para implementar mecanismos de monitoreo efectivos. Con el crecimiento del lavado de dinero a través de criptomonedas, que aumentó un 55.8% en 2025 según SILIKN, la necesidad de un cumplimiento riguroso es más crítica que nunca. Este artículo ofrece un análisis detallado del catálogo completo de actividades vulnerables bajo el Artículo 17, proporcionando un contexto esencial para las entidades sujetas a la LFPIORPI.
 
@@ -47,11 +47,11 @@ Cada fracción del Artículo 17 se refiere a actividades específicas:
 - **Fracción XV**: Servicios de dinero electrónico.
 - **Fracción XVI**: Operaciones con activos virtuales, ampliada para incluir transacciones con ciudadanos mexicanos desde cualquier jurisdicción.
 
-Los umbrales específicos para cada actividad se fijan en términos de UMA. Por ejemplo, para juegos con apuestas, el umbral de reporte es de 645 UMA, lo que equivale a aproximadamente $72,945 MXN para 2026. Esta especificidad permite un seguimiento detallado por parte de las autoridades como la Unidad de Inteligencia Financiera (UIF) y el Servicio de Administración Tributaria (SAT), supervisando a través de la Administración General de Auditoría y Control de Comercio Exterior (AGACE).
+Los umbrales específicos para cada actividad se fijan en términos de UMA. Por ejemplo, para juegos con apuestas, el umbral de reporte es de 645 UMA, lo que equivale a aproximadamente $75,665 MXN para 2026. Esta especificidad permite un seguimiento detallado por parte de las autoridades como la Unidad de Inteligencia Financiera (UIF) y el Servicio de Administración Tributaria (SAT), supervisando a través de la Administración General de Auditoría y Control de Comercio Exterior (AGACE).
 
 ## Análisis práctico
 
-La implementación práctica del Artículo 17 requiere que los sujetos obligados establezcan sistemas robustos para identificar, monitorear y reportar actividades vulnerables. Un ejemplo concreto es una inmobiliaria que vende 12 unidades por un total de $2.8 millones de pesos mensuales. Dado que el umbral para reportar operaciones inmobiliarias es de 8,025 UMA, equivalente a aproximadamente $908,098.50 MXN, dicha inmobiliaria deberá presentar avisos mensuales al SAT por cada transacción que supere ese umbral.
+La implementación práctica del Artículo 17 requiere que los sujetos obligados establezcan sistemas robustos para identificar, monitorear y reportar actividades vulnerables. Un ejemplo concreto es una inmobiliaria que vende 12 unidades por un total de $2.8 millones de pesos mensuales. Dado que el umbral para reportar operaciones inmobiliarias es de 8,025 UMA, equivalente a aproximadamente $941,412.75 MXN, dicha inmobiliaria deberá presentar avisos mensuales al SAT por cada transacción que supere ese umbral.
 
 Este proceso comienza con la debida diligencia del cliente (DDC), donde la empresa debe verificar la identidad del comprador, identificar el beneficiario controlador y evaluar el riesgo asociado a la transacción. La Evaluación Basada en Riesgos (EBR), ahora una obligación documentada bajo la Fracción VII del Artículo 18, juega un papel crucial en este contexto. 
 
@@ -61,9 +61,9 @@ La tecnología juega un papel esencial en este proceso. Soluciones como Artu, qu
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en el Artículo 17 de la LFPIORPI puede tener consecuencias severas. Las sanciones, conforme al Artículo 54, pueden variar desde multas de 200 a 65,000 UMA, lo que se traduce en aproximadamente $22,628 a $7,354,100 MXN, o incluso entre el 10% y el 100% del valor de la operación.
+El incumplimiento de las obligaciones establecidas en el Artículo 17 de la LFPIORPI puede tener consecuencias severas. Las sanciones, conforme al Artículo 54, pueden variar desde multas de 200 a 65,000 UMA, lo que se traduce en aproximadamente $23,462 a $7,625,150 MXN, o incluso entre el 10% y el 100% del valor de la operación.
 
-Un caso documentado reportado por El Financiero en abril de 2026 involucró a una empresa de blindaje de vehículos que no reportó operaciones que excedían de los 645 UMA. La falta de reporte resultó en una sanción de 12,000 UMA, cercana a $1,357,680 MXN. Además de las sanciones monetarias, las empresas enfrentan riesgos reputacionales significativos, que pueden afectar su relación con socios comerciales y clientes.
+Un caso documentado reportado por El Financiero en abril de 2026 involucró a una empresa de blindaje de vehículos que no reportó operaciones que excedían de los 645 UMA. La falta de reporte resultó en una sanción de 12,000 UMA, cercana a $1,407,720 MXN. Además de las sanciones monetarias, las empresas enfrentan riesgos reputacionales significativos, que pueden afectar su relación con socios comerciales y clientes.
 
 Desde la perspectiva operativa, el incumplimiento también puede resultar en la suspensión de actividades comerciales, bloqueos de cuentas por parte de la UIF, y procesos legales que conllevan costos adicionales y disrupciones a la operación normal de la empresa. La reciente validación por la Suprema Corte de Justicia de la Nación (SCJN) del bloqueo de cuentas sin orden judicial amplifica la seriedad de estos riesgos.
 
@@ -83,10 +83,10 @@ Estas prácticas ayudan a los sujetos obligados a mantener un cumplimiento proac
 
 | Actividad Vulnerable | Fracción | Umbral en UMA | Aproximado en MXN 2026 |
 |----------------------|----------|--------------|------------------------|
-| Juegos de apuestas   | I        | 645          | $72,945                |
-| Operaciones inmobiliarias | XI   | 8,025        | $908,098.50            |
-| Comercialización de vehículos | VII | 1,285     | $145,365.70            |
-| Activos virtuales    | XVI      | 1,605        | $181,659.70            |
+| Juegos de apuestas   | I        | 645          | $75,665                |
+| Operaciones inmobiliarias | XI   | 8,025        | $941,412.75            |
+| Comercialización de vehículos | VII | 1,285     | $150,743.35            |
+| Activos virtuales    | XVI      | 1,605        | $188,282.55            |
 
 La tabla anterior resume los umbrales clave para algunas actividades vulnerables, facilitando la comprensión rápida de las obligaciones de reporte.
 
@@ -102,13 +102,13 @@ Recomendamos a los sujetos obligados que revisen sus sistemas de cumplimiento y 
    La reforma de 2025 al Artículo 17 añadió la fracción V Bis, que cubre el desarrollo inmobiliario y la recepción de recursos para construcción. Adicionalmente, la fracción XVI sobre activos virtuales fue ampliada para incluir operaciones con ciudadanos mexicanos desde cualquier jurisdicción, en línea con la Recomendación 15 del GAFI.
 
 2. **¿Cómo se calculan los umbrales en el Artículo 17?**
-   Los umbrales en el Artículo 17 se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA) en lugar del salario mínimo general. Para 2026, la UMA se sitúa en $113.14 MXN diarios, lo que permite ajustar los umbrales de manera coherente con la inflación y cambios económicos.
+   Los umbrales en el Artículo 17 se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA) en lugar del salario mínimo general. Para 2026, la UMA se sitúa en $117.31 MXN diarios, lo que permite ajustar los umbrales de manera coherente con la inflación y cambios económicos.
 
 3. **¿Qué debe incluir un aviso de actividad vulnerable?**
    Un aviso de actividad vulnerable debe incluir información detallada sobre la operación, tales como el monto, la fecha y los datos del cliente. Además, debe indicar cualquier comportamiento sospechoso observado. Este aviso debe presentarse al SAT dentro de los primeros 17 días del mes siguiente a la operación, como estipula el Artículo 18 fracción VI.
 
 4. **¿Qué sanciones existen por incumplimiento del Artículo 17?**
-   Las sanciones por incumplimiento del Artículo 17 pueden incluir multas de 200 a 65,000 UMA, equivalente a aproximadamente $22,628 a $7,354,100 MXN, o entre el 10% y el 100% del valor de la operación. Además, pueden aplicarse bloqueos de cuentas y otras acciones legales.
+   Las sanciones por incumplimiento del Artículo 17 pueden incluir multas de 200 a 65,000 UMA, equivalente a aproximadamente $23,462 a $7,625,150 MXN, o entre el 10% y el 100% del valor de la operación. Además, pueden aplicarse bloqueos de cuentas y otras acciones legales.
 
 5. **¿Cómo puede Artu ayudar en el cumplimiento del Artículo 17?**
    Artu es un software de compliance 360 que automatiza diversas obligaciones del Artículo 18, incluyendo KYC/KYB, monitoreo transaccional, y la generación de reportes en formato XML para el SAT. Su implementación modular y auditable se completa en aproximadamente cuatro semanas, facilitando un cumplimiento eficiente y reduciendo riesgos de incumplimiento.

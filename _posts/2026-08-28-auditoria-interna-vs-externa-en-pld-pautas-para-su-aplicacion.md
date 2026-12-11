@@ -30,7 +30,7 @@ La LFPIORPI es la normativa principal que regula la prevención del lavado de di
 
 La elección entre auditoría interna o externa depende de varios factores, incluyendo el tamaño de la organización, la complejidad de sus operaciones y el nivel de riesgo asociado a las actividades vulnerables. Por ejemplo, una empresa dedicada al desarrollo inmobiliario, que es ahora considerada actividad vulnerable bajo la nueva fracción V Bis del Artículo 17, debe evaluar si sus recursos internos son suficientes para realizar una auditoría efectiva o si es necesaria la contratación de un auditor externo para asegurar la objetividad y profundidad del análisis.
 
-Además, los umbrales para ciertas actividades vulnerables están expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA). En 2026, el valor de la UMA es de 113.14 pesos diarios. Un ejemplo práctico sería una casa de cambio que realiza operaciones por más de 3,210 veces la UMA, o aproximadamente 363,000 pesos mensuales, lo cual la obliga a presentar avisos al SAT y realizar auditorías periódicas para garantizar el cumplimiento.
+Además, los umbrales para ciertas actividades vulnerables están expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA). En 2026, el valor de la UMA es de 117.31 pesos diarios. Un ejemplo práctico sería una casa de cambio que realiza operaciones por más de 3,210 veces la UMA, o aproximadamente 376,565 pesos mensuales, lo cual la obliga a presentar avisos al SAT y realizar auditorías periódicas para garantizar el cumplimiento.
 
 ## Análisis práctico
 
@@ -49,7 +49,7 @@ Un ejemplo concreto es una firma de abogados que maneja fideicomisos por montos 
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de auditoría PLD puede resultar en severas sanciones para los sujetos obligados. Según el Artículo 54 de la LFPIORPI, las multas pueden variar desde 200 hasta 65,000 veces la UMA, es decir, entre 22,628 y 7,354,100 pesos aproximadamente. Además, el Artículo 62 establece penas de prisión de dos a ocho años por declarar falsamente o por no presentar los avisos correspondientes.
+El incumplimiento de las obligaciones de auditoría PLD puede resultar en severas sanciones para los sujetos obligados. Según el Artículo 54 de la LFPIORPI, las multas pueden variar desde 200 hasta 65,000 veces la UMA, es decir, entre 23,462 y 7,625,150 pesos aproximadamente. Además, el Artículo 62 establece penas de prisión de dos a ocho años por declarar falsamente o por no presentar los avisos correspondientes.
 
 Un caso documentado en 2025 involucró a una casa de bolsa que fue multada con 500,000 veces la UMA, cerca de 56.5 millones de pesos, por no realizar las auditorías externas requeridas y por omitir avisos de operaciones inusuales. Este caso subraya la importancia de cumplir con las disposiciones legales para evitar sanciones que pueden afectar seriamente la reputación y operaciones de la empresa.
 

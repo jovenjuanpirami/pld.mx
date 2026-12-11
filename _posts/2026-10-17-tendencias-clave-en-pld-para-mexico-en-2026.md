@@ -30,7 +30,7 @@ Pasemos ahora a explorar el marco legal detallado que sustenta estas tendencias 
 
 La reforma de la LFPIORPI en 2025 introdujo cambios significativos en las obligaciones de los sujetos obligados, detalladas en el Artículo 18. Este artículo, que originalmente contenía 6 fracciones, ahora se ha expandido a 11, incorporando elementos como la Evaluación Basada en Riesgos (EBR) documentada (fracción VII), la implementación de un Manual de Políticas Internas PLD/FT (fracción VIII), y la capacitación anual del personal (fracción IX).
 
-El Artículo 17, por su parte, enumera 16 fracciones de actividades vulnerables. Una incorporación notable es la fracción V Bis, que cubre el desarrollo inmobiliario, específicamente la recepción de recursos para la construcción. Este tipo de actividad ahora requiere la presentación de avisos al SAT cuando se superan ciertos umbrales expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de $113.14 pesos mexicanos. Por ejemplo, una operación que implique el manejo de recursos por más de 8,025 veces la UMA, aproximadamente novecientos mil pesos, debe ser reportada bajo los nuevos lineamientos.
+El Artículo 17, por su parte, enumera 16 fracciones de actividades vulnerables. Una incorporación notable es la fracción V Bis, que cubre el desarrollo inmobiliario, específicamente la recepción de recursos para la construcción. Este tipo de actividad ahora requiere la presentación de avisos al SAT cuando se superan ciertos umbrales expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de $117.31 pesos mexicanos. Por ejemplo, una operación que implique el manejo de recursos por más de 8,025 veces la UMA, aproximadamente novecientos mil pesos, debe ser reportada bajo los nuevos lineamientos.
 
 En el caso de activos virtuales, la fracción XVI del Artículo 17 ha sido ajustada para incluir operaciones con ciudadanos mexicanos desde cualquier jurisdicción, alineándose así con la Recomendación 15 del GAFI. Este alineamiento global refleja un esfuerzo por cerrar brechas que anteriormente permitían el lavado de dinero a través de plataformas de criptomonedas.
 
@@ -54,7 +54,7 @@ Los sujetos obligados también deben mantener registros de todas las transaccion
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las disposiciones de la LFPIORPI puede resultar en severas sanciones, tanto financieras como penales. Según el Artículo 54, las multas por incumplimiento pueden oscilar entre 200 y 65,000 UMA, lo que se traduce en aproximadamente entre 22,628 y 7,354,100 pesos mexicanos. Además, el uso de recursos de procedencia ilícita puede llevar a penas de prisión de 4 a 10 años, conforme al Artículo 63.
+El incumplimiento de las disposiciones de la LFPIORPI puede resultar en severas sanciones, tanto financieras como penales. Según el Artículo 54, las multas por incumplimiento pueden oscilar entre 200 y 65,000 UMA, lo que se traduce en aproximadamente entre 23,462 y 7,625,150 pesos mexicanos. Además, el uso de recursos de procedencia ilícita puede llevar a penas de prisión de 4 a 10 años, conforme al Artículo 63.
 
 Un caso reciente destacado por El Financiero en abril de 2026, involucró a una empresa de bienes raíces sancionada con una multa de 500,000 UMA, equivalente a aproximadamente 56.57 millones de pesos, por no identificar correctamente al beneficiario controlador en múltiples transacciones. Este caso subraya la importancia de identificar y reportar adecuadamente las transacciones que representan un riesgo de lavado de dinero.
 
@@ -93,7 +93,7 @@ Los controles documentales son críticos para asegurar el cumplimiento y la efic
 | Juegos y Sorteos          | 2,410        | ~270,000 MXN               |
 | Vehículos Aéreos/Marítimos| 2,010        | ~230,000 MXN               |
 
-* Los valores aproximados en pesos mexicanos se basan en la UMA de $113.14 para 2026.
+* Los valores aproximados en pesos mexicanos se basan en la UMA de $117.31 para 2026.
 
 Esta tabla ofrece un resumen claro de los umbrales a partir de los cuales los sujetos obligados deben presentar avisos de actividades vulnerables al SAT. Establecer un control riguroso sobre estos umbrales es esencial para evitar sanciones.
 
@@ -125,4 +125,4 @@ Los avisos de operaciones preocupantes deben presentarse dentro de un plazo de 2
 
 **5. ¿Cómo se calcula la multa por incumplimiento en la presentación de avisos?**
 
-Las multas por incumplimiento se calculan entre 200 y 65,000 UMA, lo que equivale aproximadamente a entre 22,628 y 7,354,100 pesos mexicanos. Este cálculo se basa en la gravedad y frecuencia del incumplimiento, así como en la capacidad económica del sujeto obligado. Adicionalmente, el uso de recursos de procedencia ilícita puede llevar a penas de prisión, añadiendo un incentivo significativo para el cumplimiento adecuado de las obligaciones de PLD.
+Las multas por incumplimiento se calculan entre 200 y 65,000 UMA, lo que equivale aproximadamente a entre 23,462 y 7,625,150 pesos mexicanos. Este cálculo se basa en la gravedad y frecuencia del incumplimiento, así como en la capacidad económica del sujeto obligado. Adicionalmente, el uso de recursos de procedencia ilícita puede llevar a penas de prisión, añadiendo un incentivo significativo para el cumplimiento adecuado de las obligaciones de PLD.

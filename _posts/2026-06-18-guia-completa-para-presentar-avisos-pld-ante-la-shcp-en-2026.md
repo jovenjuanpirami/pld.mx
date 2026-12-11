@@ -26,7 +26,7 @@ En 2026, con la reforma del Reglamento de la LFPIORPI del 27 de marzo de 2026, s
 
 La LFPIORPI, en su Artículo 17, define una serie de actividades vulnerables que requieren la presentación de avisos ante la SHCP. Estas actividades, distribuidas en 16 fracciones, abarcan desde la transmisión de derechos reales sobre inmuebles hasta operaciones con activos virtuales. La reforma de 2025 ha añadido la Fracción V Bis, que incluye el desarrollo inmobiliario, y la Fracción XVI, que abarca operaciones con activos virtuales, reflejando las recomendaciones del GAFI y alineando la regulación mexicana con estándares internacionales.
 
-El Artículo 18 establece once fracciones de obligaciones, siendo clave la obligación de presentar [avisos de actividad vulnerable](https://artu.ai/avisos-sppld/?utm_source=pldmx&utm_medium=referral&utm_campaign=guia-completa-para-presentar-avisos-pld-ante-la-shcp-en-2026). Estos avisos deben presentarse cuando las operaciones excedan los umbrales establecidos, expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para el 2026 es de $113.14 MXN diarios. Por ejemplo, para operaciones con bienes raíces, el umbral es de 8,025 veces la UMA, lo que equivale aproximadamente a novecientos mil pesos.
+El Artículo 18 establece once fracciones de obligaciones, siendo clave la obligación de presentar [avisos de actividad vulnerable](https://artu.ai/avisos-sppld/?utm_source=pldmx&utm_medium=referral&utm_campaign=guia-completa-para-presentar-avisos-pld-ante-la-shcp-en-2026). Estos avisos deben presentarse cuando las operaciones excedan los umbrales establecidos, expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para el 2026 es de $117.31 MXN diarios. Por ejemplo, para operaciones con bienes raíces, el umbral es de 8,025 veces la UMA, lo que equivale aproximadamente a novecientos mil pesos.
 
 Además, la fracción VI del Artículo 18 establece que los sujetos obligados deben reportar cualquier operación preocupante dentro de las 24 horas de identificarla, subrayando la importancia de mecanismos de monitoreo en tiempo real.
 
@@ -77,8 +77,8 @@ Las empresas líderes en cumplimiento están adoptando un enfoque proactivo para
 
 | Actividad Vulnerable | Umbral en UMA | Umbral en MXN (aprox.) |
 |----------------------|--------------|------------------------|
-| Bienes raíces        | 8,025        | $908,098               |
-| Activos virtuales    | 1,605        | $181,619               |
+| Bienes raíces        | 8,025        | $941,413               |
+| Activos virtuales    | 1,605        | $188,283               |
 | Juegos de azar       | 3,210        | $362,346               |
 
 Esta tabla resume los umbrales de algunas de las actividades vulnerables más relevantes. Es crucial que los sujetos obligados se mantengan actualizados con los umbrales para cada tipo de operación.

@@ -23,11 +23,11 @@ El sector de empresas de traslado de valores en México es un componente crític
 
 La reforma más reciente de la LFPIORPI, publicada en el Diario Oficial de la Federación (DOF) el 16 de julio de 2025, introdujo cambios significativos que afectan a las empresas de [traslado de valores](https://artu.ai/articles/guia-sistema-automatizado-pld-traslado-custodia-dinero-valores/?utm_source=pldmx&utm_medium=referral&utm_campaign=cumplimiento-pld-para-empresas-de-traslado-de-valores-en-mex), específicamente bajo la fracción X del Artículo 17. Esta fracción establece que las actividades relacionadas con la transportación y custodia de dinero en efectivo y valores son consideradas actividades vulnerables, obligando a estas empresas a cumplir con una serie de requisitos para prevenir el lavado de dinero.
 
-Con la nueva reforma, los umbrales y obligaciones se han ajustado, lo que requiere que las empresas de traslado de valores implementen controles más rigurosos para el monitoreo y reporte de operaciones. La actualización de los umbrales en Unidad de Medida y Actualización (UMA), que para 2026 es de 113.14 pesos diarios, es un aspecto clave para determinar las operaciones que deben ser reportadas. Este contexto de mercado y la evolución regulatoria subrayan la importancia de que las empresas de traslado de valores no solo se mantengan al día con las obligaciones, sino que también fortalezcan sus sistemas de cumplimiento.
+Con la nueva reforma, los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) y obligaciones se han ajustado, lo que requiere que las empresas de traslado de valores implementen controles más rigurosos para el monitoreo y reporte de operaciones. La actualización de los umbrales en Unidad de Medida y Actualización (UMA), que para 2026 es de 117.31 pesos diarios, es un aspecto clave para determinar las operaciones que deben ser reportadas. Este contexto de mercado y la evolución regulatoria subrayan la importancia de que las empresas de traslado de valores no solo se mantengan al día con las obligaciones, sino que también fortalezcan sus sistemas de cumplimiento.
 
 ## Marco Legal Detallado
 
-La fracción X del Artículo 17 de la LFPIORPI clasifica las actividades de traslado de valores como vulnerables, requiriendo a las empresas involucradas en esta actividad cumplir con ciertos umbrales y obligaciones. Según el Artículo 17, fracción X, las empresas que realicen transportación y custodia de dinero en efectivo y valores deben reportar operaciones que excedan los 3,210 veces la UMA, lo cual equivale a aproximadamente 363,000 pesos para 2026.
+La fracción X del Artículo 17 de la LFPIORPI clasifica las actividades de traslado de valores como vulnerables, requiriendo a las empresas involucradas en esta actividad cumplir con ciertos umbrales y obligaciones. Según el Artículo 17, fracción X, las empresas que realicen transportación y custodia de dinero en efectivo y valores deben reportar operaciones que excedan los 3,210 veces la UMA, lo cual equivale a aproximadamente 376,565 pesos para 2026.
 
 La LFPIORPI también detalla en el Artículo 18 las obligaciones que deben cumplir los sujetos obligados, como las empresas de traslado de valores. Estas obligaciones incluyen la presentación de avisos de actividad vulnerable y la implementación de un sistema de Evaluación Basada en Riesgos (EBR). La reciente reforma ha ampliado estas obligaciones, incluyendo la necesidad de tener un Manual de Políticas Internas para la Prevención de Lavado de Dinero (Fracción VIII), la capacitación anual del personal sobre PLD/FT (Fracción IX) y auditorías internas o externas para verificar el cumplimiento (Fracción XI).
 
@@ -37,7 +37,7 @@ Estas disposiciones legales no solo tienen el objetivo de prevenir el lavado de 
 
 La implementación práctica de estas obligaciones para las empresas de traslado de valores requiere un enfoque sistemático y bien estructurado. En primer lugar, las empresas deben elaborar un Manual de Políticas Internas de PLD/FT que detalle los procedimientos y controles necesarios para identificar operaciones sospechosas. Este manual debe ser un documento vivo que se actualice conforme a cambios normativos y a la evolución del perfil de riesgo de la empresa.
 
-Un ejemplo concreto es el de una empresa de traslado de valores que diariamente maneja aproximadamente 5 millones de pesos en efectivo. Esta empresa debe implementar un sistema de monitoreo automatizado (Fracción X del Art. 18) que le permita identificar transacciones que excedan el umbral de 363,000 pesos. Una vez identificada una operación que supera este umbral, la empresa debe presentar un aviso de actividad vulnerable al SAT dentro de los 17 días del mes siguiente al que se realizó la operación, conforme al plazo establecido por la LFPIORPI.
+Un ejemplo concreto es el de una empresa de traslado de valores que diariamente maneja aproximadamente 5 millones de pesos en efectivo. Esta empresa debe implementar un sistema de monitoreo automatizado (Fracción X del Art. 18) que le permita identificar transacciones que excedan el umbral de 376,565 pesos. Una vez identificada una operación que supera este umbral, la empresa debe presentar un aviso de actividad vulnerable al SAT dentro de los 17 días del mes siguiente al que se realizó la operación, conforme al plazo establecido por la LFPIORPI.
 
 Los pasos para cumplir con estas obligaciones son los siguientes:
 
@@ -50,9 +50,9 @@ Además, las empresas deben estar preparadas para llevar a cabo una debida dilig
 
 ## Riesgos y Consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI puede tener severas consecuencias para las empresas de traslado de valores. Según el Artículo 54, las sanciones pueden incluir multas que oscilan entre 200 y 65,000 veces la UMA, es decir, entre aproximadamente 22,628 y 7,354,100 pesos mexicanos. Estas sanciones pueden ser impuestas tanto por la falta de presentación de avisos de actividades vulnerables como por la omisión de implementar un sistema de control efectivo.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI puede tener severas consecuencias para las empresas de traslado de valores. Según el Artículo 54, las sanciones pueden incluir multas que oscilan entre 200 y 65,000 veces la UMA, es decir, entre aproximadamente 23,462 y 7,625,150 pesos mexicanos. Estas sanciones pueden ser impuestas tanto por la falta de presentación de avisos de actividades vulnerables como por la omisión de implementar un sistema de control efectivo.
 
-Un caso documentado es el de una empresa de traslado de valores que en 2025 fue multada con 3,000 UMA, equivalentes a aproximadamente 339,420 pesos, por no reportar a tiempo una operación preocupante. La Unidad de Inteligencia Financiera (UIF), bajo la dirección de Omar Reyes Colmenares, ha intensificado las acciones de supervisión y sanción, inmovilizando activos por alrededor de 5,000 millones de pesos durante su administración.
+Un caso documentado es el de una empresa de traslado de valores que en 2025 fue multada con 3,000 UMA, equivalentes a aproximadamente 351,930 pesos, por no reportar a tiempo una operación preocupante. La Unidad de Inteligencia Financiera (UIF), bajo la dirección de Omar Reyes Colmenares, ha intensificado las acciones de supervisión y sanción, inmovilizando activos por alrededor de 5,000 millones de pesos durante su administración.
 
 Las implicaciones operativas del incumplimiento no solo se limitan a sanciones financieras. Las empresas pueden enfrentar la suspensión de operaciones y dañar su reputación en el mercado, lo que podría resultar en la pérdida de clientes y contratos valiosos. Además, los directivos de las empresas pueden ser sujetos de acciones legales, incluyendo penas de prisión de 2 a 8 años, según el Artículo 62, por declarar falsamente o no cumplir con las obligaciones de PLD.
 
@@ -102,7 +102,7 @@ En última instancia, el cumplimiento eficaz de las obligaciones de PLD no solo 
 ## FAQ
 
 1. **¿Qué umbral en pesos mexicanos aplica para reportar operaciones en empresas de traslado de valores?**
-   Las operaciones que superen los 3,210 veces la UMA, equivalentes a aproximadamente 363,000 pesos para 2026, deben ser reportadas como actividades vulnerables bajo la fracción X del Artículo 17 de la LFPIORPI.
+   Las operaciones que superen los 3,210 veces la UMA, equivalentes a aproximadamente 376,565 pesos para 2026, deben ser reportadas como actividades vulnerables bajo la fracción X del Artículo 17 de la LFPIORPI.
 
 2. **¿Qué implica la Evaluación Basada en Riesgos para estas empresas?**
    La Evaluación Basada en Riesgos (EBR) requiere que las empresas identifiquen, evalúen y documenten los riesgos de lavado de dinero asociados a sus operaciones, ajustando sus controles internos para mitigar estos riesgos de manera efectiva.
@@ -111,7 +111,7 @@ En última instancia, el cumplimiento eficaz de las obligaciones de PLD no solo 
    La falta de capacitación anual viola la fracción IX del Artículo 18 de la LFPIORPI, exponiendo a la empresa a sanciones y limitando su capacidad para identificar operaciones sospechosas de manera efectiva.
 
 4. **¿Qué sanciones se aplican por no reportar una operación preocupante?**
-   Las sanciones pueden variar entre 200 y 65,000 UMA, aproximadamente entre 22,628 y 7,354,100 pesos, dependiendo de la gravedad del incumplimiento y las circunstancias específicas del caso.
+   Las sanciones pueden variar entre 200 y 65,000 UMA, aproximadamente entre 23,462 y 7,625,150 pesos, dependiendo de la gravedad del incumplimiento y las circunstancias específicas del caso.
 
 5. **¿Es obligatorio tener un Manual de Políticas Internas para PLD/FT?**
    Sí, conforme a la fracción VIII del Artículo 18 de la LFPIORPI, es obligatorio que las empresas de traslado de valores cuenten con un Manual de Políticas Internas que detalle los procedimientos y controles para el cumplimiento efectivo de sus obligaciones de PLD/FT.

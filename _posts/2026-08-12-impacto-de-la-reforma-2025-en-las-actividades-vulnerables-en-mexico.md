@@ -20,7 +20,7 @@ artu_tema: lfpiorpi
 
 El 16 de julio de 2025, el Diario Oficial de la Federación publicó una reforma trascendental a la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI). Este cambio regulatorio tiene implicaciones significativas para las más de 8,500 entidades registradas como sujetos obligados en México, según el padrón público del SAT. La LFPIORPI, vigente desde 2012, ha sido un pilar en la lucha contra el lavado de dinero y el financiamiento del terrorismo. Sin embargo, las reformas de 2025 reflejan un esfuerzo por adaptarse a las dinámicas cambiantes del delito financiero, incluyendo el auge de los activos virtuales y el incremento del uso de tecnologías financieras.
 
-La reforma ha incorporado cambios en los umbrales para actividades vulnerables, ahora expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), eliminando la referencia al salario mínimo. En 2026, el valor de la UMA es de $113.14 MXN diarios. Además, se han ampliado las obligaciones de los sujetos obligados, pasando de seis a once fracciones en el Artículo 18, lo que exige una adaptación profunda de los sistemas de cumplimiento de las empresas.
+La reforma ha incorporado cambios en los umbrales para actividades vulnerables, ahora expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), eliminando la referencia al salario mínimo. En 2026, el valor de la UMA es de $117.31 MXN diarios. Además, se han ampliado las obligaciones de los sujetos obligados, pasando de seis a once fracciones en el Artículo 18, lo que exige una adaptación profunda de los sistemas de cumplimiento de las empresas.
 
 Este artículo explorará en detalle cómo estas reformas impactan las actividades vulnerables, ofreciendo un análisis legal detallado, ejemplos prácticos de implementación, así como los riesgos y consecuencias del incumplimiento. También se discutirán las mejores prácticas adoptadas por sujetos obligados avanzados y se proporcionará una tabla comparativa para clarificar los cambios específicos en los umbrales y plazos de reporte.
 
@@ -46,7 +46,7 @@ Finalmente, la auditoría PLD, ya sea interna o externa, según la fracción XI 
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas por la LFPIORPI puede tener consecuencias severas. Según el Artículo 54 de la LFPIORPI, las sanciones pueden variar desde multas de 200 a 65,000 UMA, que en 2026 equivale a un rango de $22,628 a $7,354,100 MXN aproximadamente, o incluso de 10 a 100 por ciento del valor de la operación. Por ejemplo, una empresa que no reporte una operación relevante podría enfrentar una multa que iguale el valor total de la transacción.
+El incumplimiento de las obligaciones establecidas por la LFPIORPI puede tener consecuencias severas. Según el Artículo 54 de la LFPIORPI, las sanciones pueden variar desde multas de 200 a 65,000 UMA, que en 2026 equivale a un rango de $23,462 a $7,625,150 MXN aproximadamente, o incluso de 10 a 100 por ciento del valor de la operación. Por ejemplo, una empresa que no reporte una operación relevante podría enfrentar una multa que iguale el valor total de la transacción.
 
 Además de las sanciones monetarias, las empresas enfrentan riesgos reputacionales significativos. Las noticias de incumplimiento pueden afectar la confianza de los clientes y socios comerciales, lo que puede tener un impacto duradero en la sostenibilidad del negocio. Un ejemplo reciente es el caso de una casa de empeño que fue multada con 500,000 UMA por no reportar operaciones sospechosas, lo que resultó en una pérdida de clientes considerable y una revisión exhaustiva de sus operaciones por parte del SAT.
 
@@ -80,7 +80,7 @@ Ante estos desafíos, los sujetos obligados más avanzados han adoptado una seri
 |-------------------------------------------------|-------------------|--------------------|
 | Comercialización de joyas (Art. 17, frac. VIII) | 805               | $91,150            |
 | Desarrollo inmobiliario (Art. 17, frac. V Bis)  | 2,400             | $271,536           |
-| Juegos y sorteos (Art. 17, frac. X)             | 2,000             | $226,280           |
+| Juegos y sorteos (Art. 17, frac. X)             | 2,000             | $234,620           |
 
 Esta tabla resume algunos de los umbrales claves tras la reforma de 2025. Los sujetos obligados deben prestar atención a estos cambios para asegurar el cumplimiento.
 
@@ -97,7 +97,7 @@ La reforma de 2025 introduce la fracción V Bis en el Artículo 17, que clasific
 La EBR es un requerimiento introducido en la fracción VII del Artículo 18 que obliga a los sujetos obligados a documentar una evaluación detallada de los riesgos de lavado de dinero asociados a sus operaciones. Esto incluye la identificación de factores de riesgo, la ponderación de esos factores y el desarrollo de controles para mitigar los riesgos identificados. La EBR debe revisarse y actualizarse regularmente para reflejar cambios en el entorno operativo o regulatorio.
 
 **¿Cuáles son las sanciones por incumplimiento de la LFPIORPI?**
-Las sanciones por incumplimiento pueden incluir multas de 200 a 65,000 UMA, o entre 10% y 100% del valor de la operación no reportada. En términos monetarios, esto puede significar multas desde $22,628 hasta $7,354,100 pesos, dependiendo del caso. Además de las sanciones económicas, el incumplimiento puede resultar en daños reputacionales y operativos significativos para la empresa.
+Las sanciones por incumplimiento pueden incluir multas de 200 a 65,000 UMA, o entre 10% y 100% del valor de la operación no reportada. En términos monetarios, esto puede significar multas desde $23,462 hasta $7,625,150 pesos, dependiendo del caso. Además de las sanciones económicas, el incumplimiento puede resultar en daños reputacionales y operativos significativos para la empresa.
 
 **¿Es obligatorio implementar sistemas automatizados de monitoreo?**
 Sí, la fracción X del Artículo 18 establece que los sujetos obligados deben contar con mecanismos automatizados de monitoreo para detectar, prevenir y reportar operaciones inusuales o preocupantes. Estos sistemas son cruciales para asegurar el cumplimiento con las exigencias regulatorias y mitigar el riesgo de sanciones.

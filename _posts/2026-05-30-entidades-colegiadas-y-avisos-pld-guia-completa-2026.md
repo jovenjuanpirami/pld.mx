@@ -26,7 +26,7 @@ La sofisticación del mercado y el incremento en las actividades vulnerables han
 
 ## Marco legal detallado
 
-La LFPIORPI establece en su Artículo 17, diversas actividades clasificadas como vulnerables, las cuales deben ser reportadas mediante avisos a las autoridades competentes. Con la reforma de 2025, se han actualizado los umbrales ahora expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), que en 2026 es de 113.14 pesos mexicanos diarios. El Artículo 18, que detalla las obligaciones de los sujetos obligados, ha aumentado de seis a once fracciones, incluyendo obligaciones como la Evaluación Basada en Riesgos (EBR) documentada y la implementación de mecanismos automatizados de monitoreo.
+La LFPIORPI establece en su Artículo 17, diversas actividades clasificadas como vulnerables, las cuales deben ser reportadas mediante avisos a las autoridades competentes. Con la reforma de 2025, se han actualizado los umbrales ahora expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), que en 2026 es de 117.31 pesos mexicanos diarios. El Artículo 18, que detalla las obligaciones de los sujetos obligados, ha aumentado de seis a once fracciones, incluyendo obligaciones como la Evaluación Basada en Riesgos (EBR) documentada y la implementación de mecanismos automatizados de monitoreo.
 
 Las entidades colegiadas, según lo dispuesto en la LFPIORPI, actúan como representantes de múltiples sujetos obligados para la presentación de avisos. Esta figura es particularmente relevante en los casos donde un grupo económico opera bajo una estructura corporativa que incluye varias entidades jurídicas o personas físicas sujetas a la ley. La fracción VII del Artículo 18 enfatiza la necesidad de una EBR, la cual debe ser realizada y documentada por cada sujeto obligado, pero puede ser coordinada a nivel de entidad colegiada para asegurar consistencia y mitigación adecuada de riesgos.
 
@@ -42,7 +42,7 @@ Implementar un sistema de presentación de avisos a través de entidades colegia
 
 3. **Capacitación y documentación**: La entidad colegiada debe proporcionar capacitación anual a todo el personal involucrado en el cumplimiento de PLD/FT, conforme a la fracción IX del Artículo 18. Además, se debe mantener un manual de políticas internas (fracción VIII) que sea accesible y comprensible para todos los empleados.
 
-4. **Presentación de avisos**: Una vez que se ha identificado una operación que cumple con los criterios de actividad vulnerable, la entidad colegiada debe preparar y enviar el aviso correspondiente dentro del plazo legalmente establecido. Por ejemplo, una inmobiliaria que vende propiedades por un valor superior a 8,025 veces la UMA (aproximadamente 908,098 pesos mexicanos) debe presentar un aviso dentro de los primeros 17 días del mes siguiente a la realización de la operación.
+4. **Presentación de avisos**: Una vez que se ha identificado una operación que cumple con los criterios de actividad vulnerable, la entidad colegiada debe preparar y enviar el aviso correspondiente dentro del plazo legalmente establecido. Por ejemplo, una inmobiliaria que vende propiedades por un valor superior a 8,025 veces la UMA (aproximadamente 941,413 pesos mexicanos) debe presentar un aviso dentro de los primeros 17 días del mes siguiente a la realización de la operación.
 
 5. **Uso de tecnologías automatizadas**: Implementar sistemas de monitoreo automatizado que faciliten la detección de operaciones inusuales o preocupantes. Esto no solo ayuda a cumplir con la fracción X del Artículo 18, sino que también mejora la capacidad de respuesta ante posibles intentos de lavado de dinero.
 
@@ -50,7 +50,7 @@ Implementar un sistema de presentación de avisos a través de entidades colegia
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones de presentación de avisos a través de entidades colegiadas puede acarrear sanciones administrativas y penales significativas. Según el Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 veces la UMA, lo que equivale a un rango de aproximadamente 22,628 a 7,354,100 pesos mexicanos. Además, en casos de declaraciones falsas o uso de recursos de procedencia ilícita, los responsables podrían enfrentar penas de prisión que van de dos a ocho años, conforme a los Artículos 62 y 63.
+El incumplimiento de las obligaciones de presentación de avisos a través de entidades colegiadas puede acarrear sanciones administrativas y penales significativas. Según el Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 veces la UMA, lo que equivale a un rango de aproximadamente 23,462 a 7,625,150 pesos mexicanos. Además, en casos de declaraciones falsas o uso de recursos de procedencia ilícita, los responsables podrían enfrentar penas de prisión que van de dos a ocho años, conforme a los Artículos 62 y 63.
 
 Casos documentados han demostrado las serias consecuencias del incumplimiento. En un caso reciente reportado por El Financiero en marzo de 2026, una entidad colegiada fue sancionada con una multa de 4 millones de pesos, equivalente a más de 35,000 veces la UMA, por no reportar operaciones sospechosas en el sector financiero. Este ejemplo subraya la importancia de establecer procesos robustos de cumplimiento y monitoreo.
 
@@ -84,8 +84,8 @@ Las entidades colegiadas que han logrado un cumplimiento efectivo de la LFPIORPI
 
 | Actividad Vulnerable | Umbral en UMA 2026 | Equivalente en MXN |
 |----------------------|--------------------|--------------------|
-| Compraventa de bienes inmuebles | 8,025 UMA | ~$908,098 MXN |
-| Comercialización de obras de arte | 3,210 UMA | ~$363,215 MXN |
+| Compraventa de bienes inmuebles | 8,025 UMA | ~$941,413 MXN |
+| Comercialización de obras de arte | 3,210 UMA | ~$376,565 MXN |
 | Administración de recursos de terceros | 5,100 UMA | ~$577,914 MXN |
 | Operaciones con activos virtuales | 2,500 UMA | ~$283,850 MXN |
 
@@ -104,7 +104,7 @@ Una entidad colegiada es un organismo que representa a múltiples sujetos obliga
 La reforma de 2025 de la LFPIORPI introdujo nuevas obligaciones para los sujetos obligados, como la Evaluación Basada en Riesgos y el uso de mecanismos automatizados de monitoreo. Esto incrementa la importancia de las entidades colegiadas, quienes deben garantizar que todos los sujetos bajo su representación cumplan con estas nuevas exigencias.
 
 **¿Qué sanciones enfrentan las entidades colegiadas por incumplimiento?**
-Las sanciones pueden incluir multas que van de 22,628 a 7,354,100 pesos mexicanos, dependiendo de la gravedad del incumplimiento, conforme al Artículo 54 de la LFPIORPI. Además, pueden enfrentarse a penas de prisión de dos a ocho años si se detecta el uso de recursos de procedencia ilícita o declaraciones falsas.
+Las sanciones pueden incluir multas que van de 23,462 a 7,625,150 pesos mexicanos, dependiendo de la gravedad del incumplimiento, conforme al Artículo 54 de la LFPIORPI. Además, pueden enfrentarse a penas de prisión de dos a ocho años si se detecta el uso de recursos de procedencia ilícita o declaraciones falsas.
 
 **¿Cuál es el papel de la tecnología en el cumplimiento a través de entidades colegiadas?**
 La tecnología juega un papel crucial, permitiendo la implementación de sistemas de monitoreo automatizado y el análisis de big data para la detección temprana de actividades sospechosas. Herramientas como Amlock de Infocorp facilitan el cumplimiento eficiente y efectivo de las obligaciones regulatorias.

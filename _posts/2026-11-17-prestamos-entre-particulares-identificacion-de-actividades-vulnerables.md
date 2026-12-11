@@ -27,7 +27,7 @@ En este contexto, el cambio más relevante es la inclusión de nuevas fracciones
 
 ## Marco legal detallado
 
-La LFPIORPI clasifica ciertas actividades como vulnerables, las cuales están sujetas a regulaciones estrictas. Según el Artículo 17, fracción V, las actividades financieras, incluyendo la concesión de préstamos, son consideradas vulnerables cuando los montos involucrados superan los umbrales establecidos. Para 2026, estos umbrales se expresan en Unidades de Medida y Actualización (UMA), con la UMA siendo $113.14 MXN diarios.
+La LFPIORPI clasifica ciertas actividades como vulnerables, las cuales están sujetas a regulaciones estrictas. Según el Artículo 17, fracción V, las actividades financieras, incluyendo la concesión de préstamos, son consideradas vulnerables cuando los montos involucrados superan los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) establecidos. Para 2026, estos umbrales se expresan en Unidades de Medida y Actualización (UMA), con la UMA siendo $117.31 MXN diarios.
 
 Específicamente, la fracción V Bis del Artículo 17, incorporada en la reforma de 2025, se refiere al desarrollo inmobiliario y la recepción de recursos para la construcción. Sin embargo, los préstamos entre particulares que no están mediadas por instituciones financieras también caen bajo el radar de actividades vulnerables cuando se superan ciertos umbrales. Por ejemplo, si un préstamo particular involucra más de 8,025 veces la UMA, es decir, aproximadamente 908 mil pesos, debe considerarse una actividad vulnerable.
 
@@ -51,7 +51,7 @@ Para cumplir con las obligaciones legales, la plataforma debe:
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI puede tener severas consecuencias legales y financieras. De acuerdo con el Artículo 54, las sanciones por no presentar avisos de actividad vulnerable o no implementar controles adecuados varían entre 200 y 65,000 UMA, es decir, entre 22,628 y 7,354,100 pesos aproximadamente.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI puede tener severas consecuencias legales y financieras. De acuerdo con el Artículo 54, las sanciones por no presentar avisos de actividad vulnerable o no implementar controles adecuados varían entre 200 y 65,000 UMA, es decir, entre 23,462 y 7,625,150 pesos aproximadamente.
 
 Un caso documentado en 2025 involucró a una plataforma de préstamos entre particulares que fue multada con 500,000 UMA (aproximadamente 56.57 millones de pesos) por no declarar correctamente los beneficiarios controladores y no presentar avisos en tiempo y forma. Este ejemplo subraya la importancia de cumplir con cada aspecto del marco regulatorio.
 
@@ -83,9 +83,9 @@ Los sujetos obligados que han avanzado en el cumplimiento de la LFPIORPI en el c
 
 | Actividad Vulnerable | Umbral en UMA 2026 | Equivalente en Pesos MXN |
 |----------------------|--------------------|--------------------------|
-| Préstamos particulares | 8,025 UMA         | ≈ 908,000 MXN            |
+| Préstamos particulares | 8,025 UMA         | ≈ 941,413 MXN            |
 | Desarrollo inmobiliario | 16,000 UMA       | ≈ 1,812,000 MXN          |
-| Activos virtuales      | 3,200 UMA         | ≈ 362,000 MXN            |
+| Activos virtuales      | 3,200 UMA         | ≈ 375,392 MXN            |
 
 Esta tabla proporciona una comparación de umbrales para distintas actividades vulnerables según la LFPIORPI reformada.
 
@@ -111,7 +111,7 @@ Para identificar al Beneficiario Controlador, una plataforma debe llevar a cabo 
 
 **4. ¿Qué sanciones se enfrentan por no cumplir con las obligaciones de la LFPIORPI en el contexto de préstamos entre particulares?**
 
-El incumplimiento puede resultar en sanciones significativas. Según el Artículo 54 de la LFPIORPI, las multas por no presentar avisos o no implementar controles adecuados pueden variar de 200 a 65,000 UMA, lo que equivale a entre aproximadamente 22,628 y 7,354,100 pesos mexicanos. Además, existen riesgos de bloqueos de cuentas y daños a la reputación.
+El incumplimiento puede resultar en sanciones significativas. Según el Artículo 54 de la LFPIORPI, las multas por no presentar avisos o no implementar controles adecuados pueden variar de 200 a 65,000 UMA, lo que equivale a entre aproximadamente 23,462 y 7,625,150 pesos mexicanos. Además, existen riesgos de bloqueos de cuentas y daños a la reputación.
 
 **5. ¿Qué tipo de capacitación es recomendable para el personal de una plataforma de préstamos entre particulares?**
 

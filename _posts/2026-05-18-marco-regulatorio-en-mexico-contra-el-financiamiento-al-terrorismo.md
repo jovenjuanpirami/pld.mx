@@ -30,7 +30,7 @@ El financiamiento al terrorismo en México está regulado principalmente bajo la
 
 Con la reforma de 2025, el Artículo 18 introduce nuevas fracciones que amplían las obligaciones de los sujetos obligados. Ahora, deben documentar una Evaluación Basada en Riesgos (EBR) conforme a la Fracción VII, mantener un Manual de Políticas Internas PLD/FT según la Fracción VIII, y realizar auditorías internas o externas como lo establece la Fracción XI. Estas medidas buscan asegurar que los sujetos obligados no solo identifiquen y reporten operaciones sospechosas, sino que también construyan un marco de control interno robusto.
 
-Los umbrales para reportar operaciones preocupantes se establecen en veces el valor de la Unidad de Medida y Actualización (UMA), que para 2026 es de 113.14 pesos diarios. Por ejemplo, una compra de bienes inmuebles que exceda las 8,025 UMA, es decir, aproximadamente 908,098.50 pesos, requiere la presentación de un aviso.
+Los umbrales para reportar operaciones preocupantes se establecen en veces el valor de la Unidad de Medida y Actualización (UMA), que para 2026 es de 117.31 pesos diarios. Por ejemplo, una compra de bienes inmuebles que exceda las 8,025 UMA, es decir, aproximadamente 941,412.75 pesos, requiere la presentación de un aviso.
 
 ## Análisis práctico
 
@@ -42,7 +42,7 @@ Además, los sujetos obligados deben establecer un sistema de monitoreo transacc
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones en materia de prevención de financiamiento al terrorismo puede acarrear sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 UMA, es decir, de aproximadamente 22,628 a 7,354,100 pesos. Además, el uso de recursos de procedencia ilícita está penado con prisión de cuatro a diez años, conforme al Artículo 63.
+El incumplimiento de las obligaciones en materia de prevención de financiamiento al terrorismo puede acarrear sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas pueden oscilar entre 200 y 65,000 UMA, es decir, de aproximadamente 23,462 a 7,625,150 pesos. Además, el uso de recursos de procedencia ilícita está penado con prisión de cuatro a diez años, conforme al Artículo 63.
 
 Casos documentados en México han demostrado que las consecuencias operativas del incumplimiento no solo se reflejan en sanciones económicas, sino también en daño reputacional significativo. Por ejemplo, en 2025, la CNBV (Comisión Nacional Bancaria y de Valores) impuso una multa histórica a una institución financiera por fallas en su sistema de prevención de lavado de dinero, lo que subraya la importancia de un cumplimiento riguroso.
 
@@ -59,9 +59,9 @@ Los sujetos obligados más avanzados en la prevención del financiamiento al ter
 
 | Actividad Vulnerable              | Umbral en UMA | Equivalente en MXN |
 |----------------------------------|---------------|--------------------|
-| Operaciones con activos virtuales| 645 UMA       | 72,948.30 MXN      |
-| Desarrollo inmobiliario          | 8,025 UMA     | 908,098.50 MXN     |
-| Juegos de apuesta y sorteos      | 3,210 UMA     | 363,047.40 MXN     |
+| Operaciones con activos virtuales| 645 UMA       | 75,664.95 MXN      |
+| Desarrollo inmobiliario          | 8,025 UMA     | 941,412.75 MXN     |
+| Juegos de apuesta y sorteos      | 3,210 UMA     | 376,565.10 MXN     |
 
 Los umbrales especificados en la tabla anterior ilustran las cantidades a partir de las cuales los sujetos obligados deben presentar avisos de actividad vulnerable, de acuerdo con lo dispuesto en la LFPIORPI.
 
@@ -80,7 +80,7 @@ Dado que el financiamiento al terrorismo es una amenaza dinámica en constante e
    Según la LFPIORPI, el beneficiario controlador es la persona física que, directa o indirectamente, controla al menos el 25% del capital o los votos de una entidad. Esta definición, ampliada en la Fracción III del Artículo 3 tras la reforma de 2025, incluye tanto al beneficiario final como al propietario real, buscando asegurar la transparencia en las estructuras corporativas.
 
 3. **¿Qué consecuencias enfrentan los sujetos obligados por no cumplir con las obligaciones de la LFPIORPI?**
-   El incumplimiento de las obligaciones establecidas por la LFPIORPI puede resultar en multas de entre 22,628 y 7,354,100 pesos, así como penas de prisión de hasta diez años en casos de uso de recursos de procedencia ilícita. Además, el daño reputacional y la pérdida de confianza del cliente son implicaciones significativas a considerar.
+   El incumplimiento de las obligaciones establecidas por la LFPIORPI puede resultar en multas de entre 23,462 y 7,625,150 pesos, así como penas de prisión de hasta diez años en casos de uso de recursos de procedencia ilícita. Además, el daño reputacional y la pérdida de confianza del cliente son implicaciones significativas a considerar.
 
 4. **¿Cómo pueden los sujetos obligados mejorar su monitoreo transaccional?**
    Los sujetos obligados pueden mejorar su monitoreo transaccional mediante la adopción de soluciones tecnológicas avanzadas como Artu, que ofrecen módulos integrados para el monitoreo en tiempo real, identificación de patrones sospechosos y generación de reportes automatizados para el SAT, facilitando el cumplimiento de las obligaciones legales.

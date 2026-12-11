@@ -28,7 +28,7 @@ La última reforma ha introducido nuevas obligaciones como la Evaluación Basada
 
 ## Marco legal detallado
 
-La LFPIORPI, en su artículo 17, enumera 16 actividades vulnerables que deben ser reportadas. Entre las reformas clave está la redacción de umbrales ahora en Unidades de Medida y Actualización (UMA), en lugar del salario mínimo general. Para el año 2026, el valor diario de la UMA es de 113.14 pesos mexicanos. Por ejemplo, para las actividades de desarrollo inmobiliario, un umbral podría ser la recepción de recursos equivalentes a 645 UMA, o aproximadamente 72,985 pesos mexicanos.
+La LFPIORPI, en su artículo 17, enumera 16 actividades vulnerables que deben ser reportadas. Entre las reformas clave está la redacción de umbrales ahora en Unidades de Medida y Actualización (UMA), en lugar del salario mínimo general. Para el año 2026, el valor diario de la UMA es de 117.31 pesos mexicanos. Por ejemplo, para las actividades de desarrollo inmobiliario, un umbral podría ser la recepción de recursos equivalentes a 645 UMA, o aproximadamente 75,665 pesos mexicanos.
 
 El Artículo 18, tras la reforma de 2025, ahora requiere que los sujetos obligados cumplan con nuevas fracciones, como la Fracción VII que estipula que las empresas deben realizar una Evaluación Basada en Riesgos (EBR) documentada. La Fracción VIII exige que las empresas cuenten con un Manual de Políticas Internas para la prevención de lavado de dinero y financiamiento al terrorismo (PLD/FT). Además, la Fracción X introduce la obligación de implementar mecanismos automatizados de monitoreo para detectar operaciones inusuales o preocupantes.
 
@@ -44,9 +44,9 @@ Además, la capacitación anual al personal, como lo exige la Fracción IX, es e
 
 ## Riesgos y consecuencias
 
-El incumplimiento de estas obligaciones puede resultar en sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas pueden variar de 200 a 65,000 UMA, lo que equivale a entre 22,628 pesos y 7,354,100 pesos mexicanos aproximadamente. En casos más graves, las sanciones pueden alcanzar hasta el 100% del valor de la operación no reportada.
+El incumplimiento de estas obligaciones puede resultar en sanciones severas. Según el Artículo 54 de la LFPIORPI, las multas pueden variar de 200 a 65,000 UMA, lo que equivale a entre 23,462 pesos y 7,625,150 pesos mexicanos aproximadamente. En casos más graves, las sanciones pueden alcanzar hasta el 100% del valor de la operación no reportada.
 
-Un caso documentado de sanción fue el de una casa de cambio multada por no reportar adecuadamente operaciones con criptomonedas, resultando en una multa de 30,000 UMA, aproximadamente 3,393,400 pesos mexicanos. Esto subraya la importancia de mantener sistemas robustos para el monitoreo y reporte oportuno de actividades vulnerables.
+Un caso documentado de sanción fue el de una casa de cambio multada por no reportar adecuadamente operaciones con criptomonedas, resultando en una multa de 30,000 UMA, aproximadamente 3,519,300 pesos mexicanos. Esto subraya la importancia de mantener sistemas robustos para el monitoreo y reporte oportuno de actividades vulnerables.
 
 Además de las sanciones monetarias, el incumplimiento puede llevar a la pérdida de reputación y confianza del mercado, lo que podría afectar negativamente las operaciones de negocios a largo plazo.
 
@@ -64,7 +64,7 @@ Las empresas más avanzadas en cumplimiento PLD han adoptado una serie de práct
 
 | Actividad Vulnerable       | Umbral en UMA | Equivalente en Pesos (MXN) |
 |----------------------------|---------------|---------------------------|
-| Desarrollo Inmobiliario    | 645 UMA       | 72,985 MXN                |
+| Desarrollo Inmobiliario    | 645 UMA       | 75,665 MXN                |
 | Compra de Metales Preciosos| 815 UMA       | 92,313 MXN                |
 | Subasta de Obras de Arte   | 2,025 UMA     | 229,285 MXN               |
 

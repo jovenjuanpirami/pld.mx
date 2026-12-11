@@ -23,7 +23,7 @@ En el contexto actual de cumplimiento de la Ley Federal para la Prevención e Id
 
 La reforma de 2025 ha ampliado las obligaciones de los sujetos obligados bajo el Artículo 18, introduciendo nuevas fracciones que requieren, entre otras cosas, un Manual de Políticas Internas PLD/FT y la implementación de mecanismos automatizados de monitoreo. Estos cambios reflejan la creciente complejidad del entorno regulatorio del PLD en México, que exige una adaptación constante por parte de las empresas, especialmente aquellas que operan bajo la estructura de un grupo empresarial.
 
-Frente a este panorama, surge la pregunta sobre cómo estos grupos pueden organizar eficazmente su cumplimiento PLD. La integración de políticas y mecanismos de monitoreo efectivos en todas las entidades del grupo es crucial para evitar sanciones que pueden ascender a 65,000 veces la UMA, es decir, aproximadamente 7,354,100 pesos mexicanos. A través de este artículo, exploraremos las estrategias prácticas y los marcos legales que guían el cumplimiento en grupos empresariales, proporcionando una guía detallada para su implementación efectiva.
+Frente a este panorama, surge la pregunta sobre cómo estos grupos pueden organizar eficazmente su cumplimiento PLD. La integración de políticas y mecanismos de monitoreo efectivos en todas las entidades del grupo es crucial para evitar sanciones que pueden ascender a 65,000 veces la UMA, es decir, aproximadamente 7,625,150 pesos mexicanos. A través de este artículo, exploraremos las estrategias prácticas y los marcos legales que guían el cumplimiento en grupos empresariales, proporcionando una guía detallada para su implementación efectiva.
 
 ## Marco legal detallado
 
@@ -33,7 +33,7 @@ Para los grupos empresariales, la EBR es una herramienta clave para identificar 
 
 Además, el Artículo 18, Fracción X, exige la implementación de mecanismos automatizados de monitoreo, lo que en la práctica significa que los grupos empresariales deben establecer sistemas centralizados para detectar y reportar operaciones preocupantes. Estas operaciones deben ser notificadas a la UIF (Unidad de Inteligencia Financiera) en un plazo de 24 horas, conforme al segundo párrafo de la Fracción VI del Artículo 18.
 
-Los umbrales monetarios para actividades vulnerables ahora se expresan en veces el valor diario de la UMA, que en 2026 es de 113.14 pesos mexicanos por día. Por ejemplo, para la compraventa de bienes inmuebles, el umbral es de 8,025 UMA, lo que equivale aproximadamente a 908,098.50 pesos. Estos umbrales determinan cuándo se debe presentar un aviso de actividad vulnerable al SAT.
+Los umbrales monetarios para actividades vulnerables ahora se expresan en veces el valor diario de la UMA, que en 2026 es de 117.31 pesos mexicanos por día. Por ejemplo, para la compraventa de bienes inmuebles, el umbral es de 8,025 UMA, lo que equivale aproximadamente a 941,412.75 pesos. Estos umbrales determinan cuándo se debe presentar un aviso de actividad vulnerable al SAT.
 
 ## Análisis práctico
 
@@ -55,9 +55,9 @@ Los pasos esenciales para implementar un sistema eficaz de cumplimiento PLD en u
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las disposiciones de la LFPIORPI puede resultar en sanciones significativas y consecuencias legales para los grupos empresariales. Las sanciones previstas en el Artículo 54 de la ley incluyen multas que oscilan entre 200 y 65,000 UMA, es decir, desde 22,628 hasta 7,354,100 pesos mexicanos aproximadamente, o entre el diez y el cien por ciento del valor de la operación involucrada.
+El incumplimiento de las disposiciones de la LFPIORPI puede resultar en sanciones significativas y consecuencias legales para los grupos empresariales. Las sanciones previstas en el Artículo 54 de la ley incluyen multas que oscilan entre 200 y 65,000 UMA, es decir, desde 23,462 hasta 7,625,150 pesos mexicanos aproximadamente, o entre el diez y el cien por ciento del valor de la operación involucrada.
 
-Un caso documentado reciente es el de un grupo financiero que enfrentó una multa de 50,000 UMA, aproximadamente 5,657,000 pesos, por no implementar adecuadamente mecanismos de monitoreo automatizados, lo cual es ahora una exigencia explícita tras la reforma de 2025. Esta sanción no solo representa un impacto financiero significativo, sino que también acarrea riesgos reputacionales que pueden afectar la confianza de los clientes y socios comerciales.
+Un caso documentado reciente es el de un grupo financiero que enfrentó una multa de 50,000 UMA, aproximadamente 5,865,500 pesos, por no implementar adecuadamente mecanismos de monitoreo automatizados, lo cual es ahora una exigencia explícita tras la reforma de 2025. Esta sanción no solo representa un impacto financiero significativo, sino que también acarrea riesgos reputacionales que pueden afectar la confianza de los clientes y socios comerciales.
 
 Además, las consecuencias operativas del incumplimiento pueden incluir la suspensión de operaciones por parte de la UIF, lo que podría paralizar las actividades de las empresas del grupo hasta que se rectifiquen las deficiencias. Esto subraya la importancia de contar con un sistema de cumplimiento robusto y proactivo que no solo cumpla con los requisitos legales mínimos, sino que también anticipe y mitigue riesgos potenciales.
 
@@ -119,7 +119,7 @@ Los grupos empresariales deben adoptar un enfoque proactivo, ajustando sus estra
 
 3. **¿Qué sanciones enfrenta un grupo empresarial por incumplimiento de la LFPIORPI?**
    
-   Las sanciones por incumplimiento de la LFPIORPI pueden incluir multas de hasta 65,000 UMA, es decir, aproximadamente 7,354,100 pesos, además de riesgos reputacionales y operativos significativos. También pueden enfrentarse a la suspensión de operaciones por parte de la UIF, lo que podría paralizar las actividades del grupo hasta que se implementen medidas correctivas adecuadas.
+   Las sanciones por incumplimiento de la LFPIORPI pueden incluir multas de hasta 65,000 UMA, es decir, aproximadamente 7,625,150 pesos, además de riesgos reputacionales y operativos significativos. También pueden enfrentarse a la suspensión de operaciones por parte de la UIF, lo que podría paralizar las actividades del grupo hasta que se implementen medidas correctivas adecuadas.
 
 4. **¿Cómo pueden los grupos empresariales utilizar la tecnología para mejorar el cumplimiento PLD?**
    

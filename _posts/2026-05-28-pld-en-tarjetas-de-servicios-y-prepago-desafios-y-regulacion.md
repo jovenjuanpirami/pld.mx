@@ -20,7 +20,7 @@ artu_tema: tarjetas
 
 En un mundo cada vez más digitalizado, las tarjetas de servicios y los instrumentos de prepago han ganado popularidad como formas convenientes de manejar transacciones diarias. Según un informe de El Economista, para el cierre de 2025, el mercado de tarjetas de servicios y prepago en México alcanzó los 90 mil millones de pesos, reflejando un crecimiento del 15% respecto al año anterior. Este crecimiento es indicativo del cambio hacia métodos de pago más flexibles y accesibles, y también plantea desafíos significativos en términos de prevención de lavado de dinero (PLD) y financiamiento al terrorismo (FT).
 
-La Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI) ha sido un pilar fundamental en la regulación de actividades vulnerables en México desde su publicación en 2012, con reformas significativas en 2025 que afectan directamente a este sector. Uno de los cambios más relevantes es la actualización de los umbrales de reporte para actividades vulnerables, ahora expresados en Unidades de Medida y Actualización (UMA), que para el año 2026 se fijan en $113.14 pesos mexicanos diarios.
+La Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI) ha sido un pilar fundamental en la regulación de actividades vulnerables en México desde su publicación en 2012, con reformas significativas en 2025 que afectan directamente a este sector. Uno de los cambios más relevantes es la actualización de los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) de reporte para actividades vulnerables, ahora expresados en Unidades de Medida y Actualización (UMA), que para el año 2026 se fijan en $117.31 pesos mexicanos diarios.
 
 La necesidad de un marco regulatorio robusto se hace evidente con la creciente utilización de estos instrumentos financieros, que, aunque ofrecen ventajas operativas, también representan un cierto nivel de riesgo para el sistema financiero si no se gestionan adecuadamente. Los sujetos obligados, en este contexto, deben estar equipados con las herramientas y el conocimiento necesario para cumplir con las exigencias de la LFPIORPI y mitigar los riesgos asociados con estas formas de pago.
 
@@ -28,7 +28,7 @@ La necesidad de un marco regulatorio robusto se hace evidente con la creciente u
 
 La LFPIORPI establece un conjunto de obligaciones precisas para los sujetos obligados que manejan tarjetas de servicios y prepago. Estas obligaciones están detalladas principalmente en el Artículo 17, que enumera dieciséis fracciones de actividades vulnerables. En particular, las tarjetas de servicios y prepago se clasifican bajo la fracción XI del Artículo 17, que incluye "la emisión y comercialización de tarjetas de crédito, de servicios, de prepago y cualquier otra que permita la transferencia de recursos".
 
-El umbral para la identificación de clientes y la presentación de avisos es de 645 veces la UMA, lo que equivale a aproximadamente 72,953 pesos mexicanos para 2026. Esto significa que cualquier operación que iguale o supere este monto debe ser reportada a la Unidad de Inteligencia Financiera (UIF).
+El umbral para la identificación de clientes y la presentación de avisos es de 645 veces la UMA, lo que equivale a aproximadamente 75,665 pesos mexicanos para 2026. Esto significa que cualquier operación que iguale o supere este monto debe ser reportada a la Unidad de Inteligencia Financiera (UIF).
 
 Además, el Artículo 18 de la LFPIORPI, reformado en 2025, especifica once fracciones de obligaciones generales para los sujetos obligados, de las cuales son particularmente relevantes para este sector las siguientes:
 
@@ -56,7 +56,7 @@ La Fracción IX del Artículo 18 enfatiza la importancia de la capacitación con
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones PLD/FT para tarjetas de servicios y prepago puede tener consecuencias severas. Según el Artículo 54 de la LFPIORPI, las sanciones pueden variar desde multas de 200 hasta 65,000 UMA, lo que equivale a un rango de aproximadamente 22,628 a 7,354,100 pesos mexicanos. Además, el Artículo 62 establece penas de prisión de 2 a 8 años por declarar falsamente.
+El incumplimiento de las obligaciones PLD/FT para tarjetas de servicios y prepago puede tener consecuencias severas. Según el Artículo 54 de la LFPIORPI, las sanciones pueden variar desde multas de 200 hasta 65,000 UMA, lo que equivale a un rango de aproximadamente 23,462 a 7,625,150 pesos mexicanos. Además, el Artículo 62 establece penas de prisión de 2 a 8 años por declarar falsamente.
 
 Un caso notable ocurrió en 2025, cuando una empresa de tecnología financiera fue sancionada con una multa de 5 millones de pesos por no implementar mecanismos adecuados de monitoreo, lo que resultó en la facilitación de operaciones de lavado con tarjetas de prepago. Esto subraya la importancia de contar con sistemas robustos y efectivos para la detección y reporte de actividades sospechosas.
 
@@ -103,10 +103,10 @@ Es imperativo que los sujetos obligados no solo cumplan con las obligaciones leg
 ## FAQ
 
 **1. ¿Cuál es el umbral de reporte para las tarjetas de prepago en 2026?**
-El umbral de reporte se establece en 645 veces la Unidad de Medida y Actualización (UMA), lo que equivale aproximadamente a 72,953 pesos mexicanos para el año 2026. Cualquier operación que iguale o supere este monto debe ser reportada a la Unidad de Inteligencia Financiera (UIF).
+El umbral de reporte se establece en 645 veces la Unidad de Medida y Actualización (UMA), lo que equivale aproximadamente a 75,665 pesos mexicanos para el año 2026. Cualquier operación que iguale o supere este monto debe ser reportada a la Unidad de Inteligencia Financiera (UIF).
 
 **2. ¿Qué sanciones se aplican por incumplimiento de las obligaciones de PLD?**
-El incumplimiento puede resultar en sanciones severas según el Artículo 54 de la LFPIORPI, incluyendo multas que van desde 200 hasta 65,000 UMA, aproximadamente 22,628 a 7,354,100 pesos mexicanos. Además, declarar falsamente puede conllevar penas de prisión de 2 a 8 años según el Artículo 62.
+El incumplimiento puede resultar en sanciones severas según el Artículo 54 de la LFPIORPI, incluyendo multas que van desde 200 hasta 65,000 UMA, aproximadamente 23,462 a 7,625,150 pesos mexicanos. Además, declarar falsamente puede conllevar penas de prisión de 2 a 8 años según el Artículo 62.
 
 **3. ¿Cómo se implementa la Evaluación Basada en Riesgos (EBR)?**
 La EBR debe ser un proceso documentado que identifique y evalúe los riesgos asociados a las operaciones de la empresa. Esto implica analizar tipos de clientes, productos y servicios, y geografías operativas para evaluar las vulnerabilidades específicas y desarrollar controles para mitigar estos riesgos.

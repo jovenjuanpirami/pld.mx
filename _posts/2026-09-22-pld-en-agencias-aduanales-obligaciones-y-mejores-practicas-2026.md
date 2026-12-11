@@ -39,7 +39,7 @@ La reciente reforma también ha ampliado la definición de beneficiario controla
 
 ## Análisis práctico
 
-Implementar estas obligaciones en la práctica requiere un enfoque sistemático y preciso. Un ejemplo concreto: una agencia aduanal que procesa mensualmente importaciones por un valor de diez millones de pesos deberá presentar avisos si las operaciones individuales exceden los umbrales establecidos. Esto implica que cualquier importación individual que supere los 8,025 UMA debe ser reportada dentro de los primeros 17 días del mes siguiente.
+Implementar estas obligaciones en la práctica requiere un enfoque sistemático y preciso. Un ejemplo concreto: una agencia aduanal que procesa mensualmente importaciones por un valor de diez millones de pesos deberá presentar avisos si las operaciones individuales exceden los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) establecidos. Esto implica que cualquier importación individual que supere los 8,025 UMA debe ser reportada dentro de los primeros 17 días del mes siguiente.
 
 El proceso comienza con la identificación de las operaciones sujetas a aviso. Las agencias deben establecer criterios claros para determinar qué transacciones califican según los umbrales y otros factores de riesgo identificados en la EBR. Posteriormente, el personal capacitado debe recopilar la documentación necesaria que soporte cada aviso, asegurando que la información sea completa y precisa.
 

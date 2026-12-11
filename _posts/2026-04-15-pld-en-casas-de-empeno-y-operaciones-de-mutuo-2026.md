@@ -20,7 +20,7 @@ artu_tema: prestamos
 
 Las casas de empeño y las operaciones de mutuo representan un sector significativo en el ecosistema financiero mexicano, con un volumen de transacciones que supera los 50,000 millones de pesos anuales, según datos de la Asociación Mexicana de Empresas de Servicios Prendarios (AMESPRE). Este sector, debido a su naturaleza, está particularmente expuesto a riesgos de lavado de dinero, lo que justifica su inclusión como actividad vulnerable bajo la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, conocida como LFPIORPI.
 
-La reforma de 2025 a la LFPIORPI, publicada en el Diario Oficial de la Federación el 16 de julio de 2025, introdujo cambios significativos en las obligaciones de los sujetos obligados, incluyendo las casas de empeño y las operaciones de mutuo. Estos cambios buscan reforzar la transparencia y la supervisión en el sector, imponiendo nuevas obligaciones y redefiniendo ciertos umbrales para la identificación y reporte de operaciones.
+La reforma de 2025 a la LFPIORPI, publicada en el Diario Oficial de la Federación el 16 de julio de 2025, introdujo cambios significativos en las obligaciones de los sujetos obligados, incluyendo las casas de empeño y las operaciones de mutuo. Estos cambios buscan reforzar la transparencia y la supervisión en el sector, imponiendo nuevas obligaciones y redefiniendo ciertos [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) para la identificación y reporte de operaciones.
 
 En este contexto, es crucial para las casas de empeño y entidades que operan mutuos, comprender y adaptarse a estas reformas para mitigar los riesgos de sanciones y mejorar su cumplimiento normativo. A lo largo de este artículo, exploraremos el marco legal detallado, el análisis práctico de la implementación, los riesgos y consecuencias del incumplimiento, y las mejores prácticas que pueden adoptar los sujetos obligados para asegurar una operación alineada con la normativa vigente.
 
@@ -28,7 +28,7 @@ En este contexto, es crucial para las casas de empeño y entidades que operan mu
 
 La fracción IV del Artículo 17 de la LFPIORPI especifica que las casas de empeño y las operaciones de mutuo son consideradas actividades vulnerables. Esto implica una serie de obligaciones detalladas en el Artículo 18 de la misma ley, que se aplican a los sujetos obligados para prevenir el uso de estos servicios en actividades de lavado de dinero.
 
-Conforme a la fracción IV del Artículo 17, las operaciones de mutuo, préstamo o crédito, con o sin garantía, se consideran vulnerables cuando el monto de la operación supera las 805 veces la Unidad de Medida y Actualización (UMA), lo cual equivale aproximadamente a $91,201.70 pesos mexicanos en 2026, considerando que el valor diario de la UMA para ese año es de $113.14 pesos.
+Conforme a la fracción IV del Artículo 17, las operaciones de mutuo, préstamo o crédito, con o sin garantía, se consideran vulnerables cuando el monto de la operación supera las 805 veces la Unidad de Medida y Actualización (UMA), lo cual equivale aproximadamente a $91,201.70 pesos mexicanos en 2026, considerando que el valor diario de la UMA para ese año es de $117.31 pesos.
 
 Las obligaciones para estos sujetos, detalladas en el Artículo 18, incluyen:
 - **Evaluación Basada en Riesgos (EBR) documentada**: Fracción VII
@@ -57,7 +57,7 @@ Por ejemplo, una casa de empeño que realiza transacciones de empeño por un mon
 
 ## Riesgos y consecuencias
 
-El incumplimiento de estas obligaciones conlleva sanciones significativas. Según el Artículo 54 de la LFPIORPI, las multas por no presentar avisos pueden oscilar entre 200 y 65,000 UMA, lo que representa montos entre $22,628 y $7,354,100 pesos mexicanos aproximadamente para 2026. Además del impacto financiero, estas sanciones pueden afectar la reputación de la empresa y su capacidad para operar.
+El incumplimiento de estas obligaciones conlleva sanciones significativas. Según el Artículo 54 de la LFPIORPI, las multas por no presentar avisos pueden oscilar entre 200 y 65,000 UMA, lo que representa montos entre $23,462 y $7,625,150 pesos mexicanos aproximadamente para 2026. Además del impacto financiero, estas sanciones pueden afectar la reputación de la empresa y su capacidad para operar.
 
 En 2025, la Unidad de Inteligencia Financiera (UIF) sancionó a varias casas de empeño por no realizar los reportes necesarios, evidenciando la importancia de contar con un sistema robusto de cumplimiento. Estas sanciones no solo implicaron multas económicas, sino también la inmovilización temporal de cuentas, lo que afectó gravemente sus operaciones.
 

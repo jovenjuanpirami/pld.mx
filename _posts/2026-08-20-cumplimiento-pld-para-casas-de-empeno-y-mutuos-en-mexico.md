@@ -20,7 +20,7 @@ artu_tema: prestamos
 
 En México, las casas de empeño y las operaciones de mutuo representan una parte significativa del sector financiero no bancarizado. Según datos del Instituto Nacional de Estadística y Geografía (INEGI), existen más de 6,000 casas de empeño registradas en el país. Estas entidades manejan un volumen considerable de transacciones, lo que las convierte en puntos críticos para la aplicación de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI).
 
-La regulación de estas actividades está principalmente encapsulada en la fracción IV del Artículo 17 de la LFPIORPI, que califica estas operaciones como actividades vulnerables. Con la última reforma publicada en el Diario Oficial de la Federación (DOF) el 16 de julio de 2025, se han introducido cambios significativos que afectan directamente a las casas de empeño y a las operaciones de mutuo, incluyendo nuevos umbrales expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de $113.14 MXN diarios.
+La regulación de estas actividades está principalmente encapsulada en la fracción IV del Artículo 17 de la LFPIORPI, que califica estas operaciones como actividades vulnerables. Con la última reforma publicada en el Diario Oficial de la Federación (DOF) el 16 de julio de 2025, se han introducido cambios significativos que afectan directamente a las casas de empeño y a las operaciones de mutuo, incluyendo nuevos [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/) expresados en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de $117.31 MXN diarios.
 
 Este artículo ofrece un análisis profundo de cómo estas reformas impactan a las casas de empeño y operaciones de mutuo, así como las obligaciones específicas que deben cumplir para alinearse con la LFPIORPI. También se discuten las implicaciones operativas, las mejores prácticas y las sanciones por incumplimiento.
 
@@ -30,7 +30,7 @@ La LFPIORPI establece en su Artículo 17, fracción IV, que las operaciones de m
 
 ### Umbrales y obligaciones
 
-Los umbrales para las operaciones de mutuo y casas de empeño están definidos en función de la UMA. A partir de 2025, cualquier operación que supere las 645 UMAs, aproximadamente $72,949 MXN, debe ser reportada. Este umbral es crucial ya que determina la obligación de presentar un aviso de actividad vulnerable ante la Secretaría de Hacienda y Crédito Público (SHCP) a través del Servicio de Administración Tributaria (SAT).
+Los umbrales para las operaciones de mutuo y casas de empeño están definidos en función de la UMA. A partir de 2025, cualquier operación que supere las 645 UMAs, aproximadamente $75,665 MXN, debe ser reportada. Este umbral es crucial ya que determina la obligación de presentar un aviso de actividad vulnerable ante la Secretaría de Hacienda y Crédito Público (SHCP) a través del Servicio de Administración Tributaria (SAT).
 
 Además de los umbrales, el Artículo 18 establece 11 fracciones de obligaciones, entre las cuales las más relevantes para estos sujetos obligados incluyen:
 
@@ -72,7 +72,7 @@ Consideremos una casa de empeño que realiza un préstamo con garantía de $150,
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI puede resultar en sanciones severas. Según el Artículo 54, las multas pueden oscilar entre 200 y 65,000 UMAs, lo que equivale a aproximadamente entre $22,628 y $7,354,100 MXN.
+El incumplimiento de las obligaciones establecidas en la LFPIORPI puede resultar en sanciones severas. Según el Artículo 54, las multas pueden oscilar entre 200 y 65,000 UMAs, lo que equivale a aproximadamente entre $23,462 y $7,625,150 MXN.
 
 ### Casos documentados
 
@@ -104,8 +104,8 @@ Para cumplir eficazmente con las regulaciones, las casas de empeño avanzadas es
 
 | Actividad Vulnerable | Umbral (UMA) | Equivalente en MXN | Plazo de Reporte |
 |----------------------|--------------|-------------------|------------------|
-| Operación de Mutuo   | 645 UMA      | $72,949 MXN       | 17 días          |
-| Casa de Empeño       | 645 UMA      | $72,949 MXN       | 17 días          |
+| Operación de Mutuo   | 645 UMA      | $75,665 MXN       | 17 días          |
+| Casa de Empeño       | 645 UMA      | $75,665 MXN       | 17 días          |
 
 ## Conclusión estratégica
 
@@ -121,11 +121,11 @@ La capacitación continua del personal y el establecimiento de políticas intern
 
 2. **¿Cuáles son las sanciones por incumplimiento de las obligaciones PLD?**
    
-   Las sanciones por incumplimiento de las obligaciones bajo la LFPIORPI pueden incluir multas de 200 a 65,000 UMAs, equivalentes a aproximadamente entre $22,628 y $7,354,100 MXN. Además de las sanciones financieras, el incumplimiento puede llevar al daño reputacional y la pérdida de licencias para operar.
+   Las sanciones por incumplimiento de las obligaciones bajo la LFPIORPI pueden incluir multas de 200 a 65,000 UMAs, equivalentes a aproximadamente entre $23,462 y $7,625,150 MXN. Además de las sanciones financieras, el incumplimiento puede llevar al daño reputacional y la pérdida de licencias para operar.
 
 3. **¿Cómo se calcula el umbral en UMA para reportar una operación vulnerable?**
    
-   El umbral para reportar una operación vulnerable se calcula utilizando la Unidad de Medida y Actualización (UMA). Para 2026, cualquier operación que supere las 645 UMAs, aproximadamente $72,949 MXN, debe ser reportada al SAT. Este umbral se utiliza para determinar cuándo es necesario presentar un aviso de actividad vulnerable.
+   El umbral para reportar una operación vulnerable se calcula utilizando la Unidad de Medida y Actualización (UMA). Para 2026, cualquier operación que supere las 645 UMAs, aproximadamente $75,665 MXN, debe ser reportada al SAT. Este umbral se utiliza para determinar cuándo es necesario presentar un aviso de actividad vulnerable.
 
 4. **¿Cuánto tiempo deben conservarse los documentos relacionados con operaciones de mutuo y casas de empeño?**
    

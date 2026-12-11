@@ -26,9 +26,9 @@ En este contexto, es crucial para los operadores de juegos de apuestas entender 
 
 ## Marco legal detallado
 
-La LFPIORPI, en su Artículo 17, fracción I, establece que son actividades vulnerables los juegos con apuesta, concursos y sorteos. Esta disposición requiere que los sujetos obligados implementen medidas de prevención de lavado de dinero (PLD) y financiamiento del terrorismo (FT). La reforma de 2025 introdujo cambios en los umbrales, ahora expresados en Unidades de Medida y Actualización (UMA), afectando directamente las operaciones que deben ser reportadas.
+La LFPIORPI, en su Artículo 17, fracción I, establece que son actividades vulnerables los juegos con apuesta, concursos y sorteos. Esta disposición requiere que los sujetos obligados implementen medidas de prevención de lavado de dinero (PLD) y financiamiento del terrorismo (FT). La reforma de 2025 introdujo cambios en los [umbrales](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/), ahora expresados en Unidades de Medida y Actualización (UMA), afectando directamente las operaciones que deben ser reportadas.
 
-Para 2026, el valor diario de la UMA es de 113.14 pesos mexicanos. Los umbrales para reportar actividades vulnerables están especificados en la fracción I del Artículo 17 y varían según la naturaleza de la actividad. Por ejemplo, cualquier operación que exceda las 645 UMAs, es decir, aproximadamente 72 mil 950 pesos, debe ser reportada a la Unidad de Inteligencia Financiera (UIF) a través del SAT.
+Para 2026, el valor diario de la UMA es de 117.31 pesos mexicanos. Los umbrales para reportar actividades vulnerables están especificados en la fracción I del Artículo 17 y varían según la naturaleza de la actividad. Por ejemplo, cualquier operación que exceda las 645 UMAs, es decir, aproximadamente 72 mil 950 pesos, debe ser reportada a la Unidad de Inteligencia Financiera (UIF) a través del SAT.
 
 Además, el Artículo 18 de la LFPIORPI detalla las obligaciones de los sujetos obligados, ampliadas en la reforma de 2025. Las nuevas obligaciones incluyen la obligación de realizar una Evaluación Basada en Riesgos documentada (fracción VII), el desarrollo de un Manual de Políticas Internas PLD/FT (fracción VIII), y la implementación de mecanismos automatizados de monitoreo (fracción X). Estas medidas buscan garantizar que los operadores de juegos de apuestas identifiquen y mitiguen los riesgos de lavado de dinero de manera efectiva.
 
@@ -66,8 +66,8 @@ Una notaría que autoriza sorteos debe asegurarse de que su matriz de riesgo est
 
 | Actividad Vulnerable                       | Umbral en UMAs | Aproximado en Pesos Mex. |
 |--------------------------------------------|----------------|--------------------------|
-| Juegos de apuestas, concursos y sorteos    | 645 UMAs       | ~72,950 MXN              |
-| Venta de bienes inmuebles                  | 8,025 UMAs     | ~908,098 MXN             |
+| Juegos de apuestas, concursos y sorteos    | 645 UMAs       | ~75,665 MXN              |
+| Venta de bienes inmuebles                  | 8,025 UMAs     | ~941,413 MXN             |
 | Prestación de servicios de blindaje        | 3,210 UMAs     | ~363,500 MXN             |
 
 Esta tabla resume los umbrales de algunas actividades vulnerables comunes, destacando cómo las regulaciones específicas se traducen en cifras concretas.

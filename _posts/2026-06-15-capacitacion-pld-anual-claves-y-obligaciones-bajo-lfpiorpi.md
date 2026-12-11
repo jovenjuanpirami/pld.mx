@@ -30,9 +30,9 @@ La LFPIORPI, en su artículo 18 fracción IX, establece la obligación de los su
 
 Con la reforma de 2025, la capacitación anual ahora requiere ser documentada y alineada con las necesidades específicas de cada organización, basándose en una evaluación de riesgos rigurosa. Esto implica que las entidades deben desarrollar programas de capacitación que respondan a los riesgos específicos identificados en sus matrices de riesgo, una obligación establecida bajo la fracción VII del mismo artículo.
 
-Los umbrales para actividades vulnerables, expresados en días de la Unidad de Medida y Actualización (UMA), complementan estas exigencias. Para 2026, la UMA se sitúa en 113.14 pesos mexicanos diarios, lo que establece umbrales claros para identificar cuándo una transacción debe ser reportada como actividad vulnerable.
+Los umbrales para actividades vulnerables, expresados en días de la Unidad de Medida y Actualización (UMA), complementan estas exigencias. Para 2026, la UMA se sitúa en 117.31 pesos mexicanos diarios, lo que establece umbrales claros para identificar cuándo una transacción debe ser reportada como actividad vulnerable.
 
-Por ejemplo, una actividad inmobiliaria que implique transacciones superiores a 8,025 UMA, aproximadamente 908,098.50 pesos, debe ser reportada. La capacitación del personal debe abordar cómo identificar y reportar adecuadamente estas actividades.
+Por ejemplo, una actividad inmobiliaria que implique transacciones superiores a 8,025 UMA, aproximadamente 941,412.75 pesos, debe ser reportada. La capacitación del personal debe abordar cómo identificar y reportar adecuadamente estas actividades.
 
 ## Análisis práctico
 
@@ -50,7 +50,7 @@ Consideremos un ejemplo práctico: una empresa del sector inmobiliario que manej
 
 ## Riesgos y consecuencias
 
-El incumplimiento de la obligación de capacitación anual puede tener consecuencias severas para los sujetos obligados. Conforme al artículo 54 de la LFPIORPI, se pueden imponer sanciones que van desde 200 hasta 65,000 UMA, lo que equivale a multas de entre 22,628 y 7,354,100 pesos mexicanos, dependiendo de la gravedad de la infracción.
+El incumplimiento de la obligación de capacitación anual puede tener consecuencias severas para los sujetos obligados. Conforme al artículo 54 de la LFPIORPI, se pueden imponer sanciones que van desde 200 hasta 65,000 UMA, lo que equivale a multas de entre 23,462 y 7,625,150 pesos mexicanos, dependiendo de la gravedad de la infracción.
 
 Además de las sanciones monetarias, el incumplimiento puede llevar a una serie de implicaciones operativas, como la pérdida de confianza por parte de los socios comerciales y una mayor escrutinio regulatorio. En algunos casos, el incumplimiento reiterado podría incluso resultar en la suspensión de actividades comerciales.
 
@@ -94,7 +94,7 @@ Es esencial que las organizaciones no solo cumplan con el requisito mínimo de c
 ## FAQ
 
 **¿Qué sucede si mi empresa no realiza la capacitación anual en PLD?**
-El incumplimiento de la capacitación anual puede resultar en sanciones que van desde 22,628 hasta 7,354,100 pesos, según el artículo 54 de la LFPIORPI. Además, puede llevar a una mayor escrutinio regulatorio y afectar la reputación de la empresa.
+El incumplimiento de la capacitación anual puede resultar en sanciones que van desde 23,462 hasta 7,625,150 pesos, según el artículo 54 de la LFPIORPI. Además, puede llevar a una mayor escrutinio regulatorio y afectar la reputación de la empresa.
 
 **¿Cómo puedo adaptar la capacitación a las necesidades de mi empresa?**
 Es crucial realizar una evaluación de riesgos para identificar las áreas críticas y diseñar un programa de capacitación que cubra esos aspectos. Personaliza el contenido para reflejar los desafíos específicos de tu sector y utiliza tecnología para facilitar el aprendizaje.

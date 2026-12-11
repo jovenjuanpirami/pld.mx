@@ -24,7 +24,7 @@ El marco legal no solo busca prevenir operaciones ilícitas, sino que también e
 
 ## Marco legal detallado
 
-La LFPIORPI, en sus artículos 62 a 65, establece un régimen claro de sanciones penales. El artículo 62, por ejemplo, impone penas de prisión de 2 a 8 años para aquellos que declaren falsamente en los avisos de actividad vulnerable. Esta disposición destaca la importancia de la transparencia y la veracidad en los reportes que los sujetos obligados deben presentar al SAT (Servicio de Administración Tributaria). Dado el valor actual de la Unidad de Medida y Actualización (UMA) en 2026, de 113.14 pesos diarios, estas penas se complementan con multas que pueden oscilar entre 200 y 65,000 veces la UMA, es decir, entre 22,628 y 7,354,100 pesos aproximadamente.
+La LFPIORPI, en sus artículos 62 a 65, establece un régimen claro de sanciones penales. El artículo 62, por ejemplo, impone penas de prisión de 2 a 8 años para aquellos que declaren falsamente en los avisos de actividad vulnerable. Esta disposición destaca la importancia de la transparencia y la veracidad en los reportes que los sujetos obligados deben presentar al SAT (Servicio de Administración Tributaria). Dado el valor actual de la Unidad de Medida y Actualización (UMA) en 2026, de 117.31 pesos diarios, estas penas se complementan con multas que pueden oscilar entre 200 y 65,000 veces la UMA, es decir, entre 23,462 y 7,625,150 pesos aproximadamente.
 
 El artículo 63 aborda el uso de recursos de procedencia ilícita, tipificando como delito la participación en operaciones con dichos recursos, con penas de 4 a 10 años de prisión. Este artículo subraya la necesidad de que los sujetos obligados efectúen una debida diligencia del cliente (DDC) exhaustiva para evitar ser implicados en actividades delictivas, lo cual es clave para mantener la integridad del sistema financiero.
 
@@ -32,7 +32,7 @@ Adicionalmente, el artículo 64 penaliza con prisión de 2 a 6 años a quienes, 
 
 ## Análisis práctico
 
-La implementación práctica de las disposiciones de la LFPIORPI requiere de una comprensión detallada de las obligaciones de los sujetos obligados. Por ejemplo, una desarrolladora inmobiliaria que comercializa unidades habitacionales por un valor que supera las 8,025 UMAs (aproximadamente 908,098.50 pesos) debe presentar un aviso de actividad vulnerable al SAT, conforme al artículo 17 fracción V Bis. Este procedimiento implica la recopilación de información detallada sobre el beneficiario controlador y la evaluación del riesgo asociado a cada transacción.
+La implementación práctica de las disposiciones de la LFPIORPI requiere de una comprensión detallada de las obligaciones de los sujetos obligados. Por ejemplo, una desarrolladora inmobiliaria que comercializa unidades habitacionales por un valor que supera las 8,025 UMAs (aproximadamente 941,412.75 pesos) debe presentar un aviso de actividad vulnerable al SAT, conforme al artículo 17 fracción V Bis. Este procedimiento implica la recopilación de información detallada sobre el beneficiario controlador y la evaluación del riesgo asociado a cada transacción.
 
 Para ilustrar, consideremos una notaría pública que autoriza compraventas de inmuebles por montos superiores a este umbral. Esta notaría está obligada a presentar un aviso dentro de los primeros 17 días del mes siguiente a la transacción, detallando la identidad del comprador, la fuente de los fondos y cualquier otra información relevante para la identificación de operaciones sospechosas. La falta de cumplimiento en este aspecto no solo conlleva sanciones administrativas, sino que también puede implicar responsabilidades penales si se determina que el notario colaboró intencionalmente en el ocultamiento de recursos ilícitos.
 
@@ -40,7 +40,7 @@ Los procedimientos para cumplir con estos requisitos incluyen la implementación
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las disposiciones de la LFPIORPI puede tener consecuencias severas tanto a nivel administrativo como penal. Las multas, calculadas en UMAs, pueden significar un impacto financiero considerable para las empresas, además de dañar su reputación. Por ejemplo, una entidad financiera que omite reportar una operación preocupante podría enfrentar una multa cercana a los 7,354,100 pesos, además de la posible revocación de licencias y permisos para operar.
+El incumplimiento de las disposiciones de la LFPIORPI puede tener consecuencias severas tanto a nivel administrativo como penal. Las multas, calculadas en UMAs, pueden significar un impacto financiero considerable para las empresas, además de dañar su reputación. Por ejemplo, una entidad financiera que omite reportar una operación preocupante podría enfrentar una multa cercana a los 7,625,150 pesos, además de la posible revocación de licencias y permisos para operar.
 
 En términos de consecuencias penales, los casos documentados por la UIF muestran un enfoque cada vez más riguroso en la persecución de delitos financieros. En 2025, se reportó que aproximadamente el 15% de las sanciones impuestas incluyó penas de prisión, un incremento significativo respecto a años anteriores, reflejando un entorno de mayor escrutinio y aplicación de la ley.
 

@@ -32,7 +32,7 @@ El Artículo 17 de la LFPIORPI enumera las actividades consideradas vulnerables,
 
 El Artículo 18 ha sido expandido de seis a once fracciones, añadiendo obligaciones como la Evaluación Basada en Riesgos (EBR) documentada (fracción VII), el Manual de Políticas Internas PLD/FT (fracción VIII), y la implementación de mecanismos automatizados de monitoreo (fracción X). Estas nuevas obligaciones exigen que los sujetos obligados adapten sus procedimientos internos para garantizar la integridad de sus operaciones.
 
-En términos de umbrales, las operaciones consideradas vulnerables están ahora expresadas en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 113.14 pesos mexicanos. Por ejemplo, las operaciones inmobiliarias que superen las 1,605 UMA (aproximadamente 181,786 pesos) deben ser reportadas a las autoridades, asegurando que no se utilicen para enmascarar el origen ilícito de fondos.
+En términos de umbrales, las operaciones consideradas vulnerables están ahora expresadas en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de 117.31 pesos mexicanos. Por ejemplo, las operaciones inmobiliarias que superen las 1,605 UMA (aproximadamente 181,786 pesos) deben ser reportadas a las autoridades, asegurando que no se utilicen para enmascarar el origen ilícito de fondos.
 
 ## Análisis práctico
 
@@ -44,7 +44,7 @@ El proceso de Evaluación Basada en Riesgos, ahora obligatorio, implica la elabo
 
 ## Riesgos y consecuencias
 
-El incumplimiento de las obligaciones bajo la LFPIORPI puede resultar en sanciones severas. Según el Artículo 54, las multas pueden oscilar entre 200 y 65,000 UMA, lo que equivale a aproximadamente entre 22,628 y 7,354,100 pesos mexicanos. Además, las sanciones pueden ser proporcionales al valor de la operación, llegando hasta el 100% del mismo.
+El incumplimiento de las obligaciones bajo la LFPIORPI puede resultar en sanciones severas. Según el Artículo 54, las multas pueden oscilar entre 200 y 65,000 UMA, lo que equivale a aproximadamente entre 23,462 y 7,625,150 pesos mexicanos. Además, las sanciones pueden ser proporcionales al valor de la operación, llegando hasta el 100% del mismo.
 
 Casos recientes han demostrado la severidad de estas sanciones. Por ejemplo, en 2026, una conocida casa de bolsa en México fue multada con 3,245,000 pesos por no reportar operaciones sospechosas a tiempo, reflejando la creciente vigilancia por parte de las autoridades.
 
@@ -91,10 +91,10 @@ Recomendamos a las organizaciones fortalecer su infraestructura tecnológica y c
    La reforma del 16 de julio de 2025 expandió las obligaciones de los sujetos obligados de seis a once fracciones en el Artículo 18, incluyendo la Evaluación Basada en Riesgos documentada y la implementación de mecanismos automatizados de monitoreo.
 
 2. **¿Cómo afecta el cambio de salario mínimo a UMA en los umbrales de reporte?**
-   El uso de la UMA en lugar del salario mínimo como base para establecer umbrales asegura una mayor estabilidad y uniformidad en los montos de reporte, considerando que la UMA para 2026 es de 113.14 pesos mexicanos.
+   El uso de la UMA en lugar del salario mínimo como base para establecer umbrales asegura una mayor estabilidad y uniformidad en los montos de reporte, considerando que la UMA para 2026 es de 117.31 pesos mexicanos.
 
 3. **¿Qué sanciones enfrentan las empresas por incumplimiento de PLD?**
-   Las sanciones pueden variar desde multas de 200 a 65,000 UMA, equivalentes aproximadamente a 22,628 a 7,354,100 pesos mexicanos, además de posibles daños reputacionales y restricciones operativas.
+   Las sanciones pueden variar desde multas de 200 a 65,000 UMA, equivalentes aproximadamente a 23,462 a 7,625,150 pesos mexicanos, además de posibles daños reputacionales y restricciones operativas.
 
 4. **¿La capacitación anual al personal es obligatoria para todas las empresas?**
    Sí, según la fracción IX del Artículo 18 de la LFPIORPI, la capacitación anual es obligatoria para todos los sujetos obligados, asegurando que el personal esté actualizado sobre las últimas regulaciones y métodos de PLD.
