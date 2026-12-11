@@ -78,7 +78,7 @@ Las multas por incumplir las obligaciones del artículo 18 están en el artícul
 4. **Respaldo** fuera del equipo de trabajo, con pruebas periódicas de recuperación.
 5. **Bitácora** de accesos y cambios.
 
-Una plataforma especializada puede llevar este control de forma automática y dejar un [expediente digital auditable por 10 años](https://artu.ai/articles/de-5-a-10-anos-resguardo-de-evidencia-y-expediente-digital-auditable-en-compliance-pld-(lfpiorpi-2025)-y-como-lograrlo-con-software-pld/?utm_source=pldmx&utm_medium=referral&utm_campaign=conservacion-de-documentos-pld-requisitos-y-plazos-de-10-anos), con cada documento y búsqueda fechados.
+Una plataforma especializada puede llevar este control de forma automática y dejar un [expediente digital auditable por 10 años](https://artu.ai/articles/de-5-a-10-anos-resguardo-de-evidencia-y-expediente-digital-auditable-en-compliance-pld-%28lfpiorpi-2025%29-y-como-lograrlo-con-software-pld/?utm_source=pldmx&utm_medium=referral&utm_campaign=conservacion-de-documentos-pld-requisitos-y-plazos-de-10-anos), con cada documento y búsqueda fechados.
 
 ## Preguntas frecuentes
 

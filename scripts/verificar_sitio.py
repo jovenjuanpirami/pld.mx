@@ -12,6 +12,7 @@ import html
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -23,6 +24,7 @@ paginas = [p for p in site.rglob("*.html") if "assets" not in p.parts]
 redirecciones = {}
 h1_multiple, sin_h1 = [], []
 ligas_artu: dict[str, set[str]] = {}
+internas: dict[str, set[str]] = {}   # destino interno -> páginas que lo ligan
 
 for p in paginas:
     s = p.read_text(encoding="utf-8", errors="ignore")
@@ -39,6 +41,8 @@ for p in paginas:
     for u in re.findall(r'href="(https://artu\.ai[^"#]*)"', s):
         base = html.unescape(u).split("?")[0]
         ligas_artu.setdefault(base, set()).add(ruta)
+    for h in re.findall(r'href="((?:https?://(?:www\.)?pld\.mx)?/(?!/)[^"#?]*)', s):
+        internas.setdefault(urllib.parse.unquote(re.sub(r"^https?://(www\.)?pld\.mx", "", html.unescape(h))), set()).add(ruta)
 
 print(f"páginas: {len(paginas)} · redirecciones: {len(redirecciones)} · URLs de artu.ai distintas: {len(ligas_artu)}")
 if h1_multiple:
@@ -56,6 +60,22 @@ for origen, destino in redirecciones.items():
         problemas.append(f"redirección {origen} -> {destino}: el destino no existe en el sitio")
     elif re.search(r'http-equiv="refresh"', archivo.read_text(encoding="utf-8", errors="ignore")):
         problemas.append(f"redirección en cadena: {origen} -> {destino} (el destino también redirige)")
+
+# ligas internas: que el destino exista y que no sea una página que solo redirige
+rotas, a_redireccion = [], []
+for d, origenes in internas.items():
+    archivo = site / d.lstrip("/")
+    if d.endswith("/") or not archivo.suffix:
+        archivo = archivo / "index.html" if not archivo.is_file() else archivo
+    if not archivo.exists():
+        rotas.append((d, sorted(origenes)[:2]))
+    elif d in redirecciones or (d.rstrip("/") + "/") in redirecciones:
+        a_redireccion.append((d, sorted(origenes)[:2]))
+print(f"ligas internas distintas: {len(internas)} · rotas: {len(rotas)} · a redirecciones: {len(a_redireccion)}")
+if rotas:
+    problemas.append(f"{len(rotas)} ligas internas rotas: {rotas[:8]}")
+if a_redireccion:
+    problemas.append(f"{len(a_redireccion)} ligas internas apuntan a una redirección (deben ir al destino final): {a_redireccion[:8]}")
 
 # sitemap y archivos especiales
 sitemap = (site / "sitemap.xml").read_text(encoding="utf-8") if (site / "sitemap.xml").exists() else ""
@@ -94,4 +114,5 @@ if problemas:
     for x in problemas:
         print(" -", x)
     sys.exit(1)
-print("Todo bien: un solo H1 por página, redirecciones con destino real, ligas a artu.ai con 200, sitemap y llms.txt correctos.")
+print("Todo bien: un solo H1 por página, redirecciones con destino real, ligas internas sin romper ni a redirecciones, "
+      "ligas a artu.ai con 200, sitemap y llms.txt correctos.")

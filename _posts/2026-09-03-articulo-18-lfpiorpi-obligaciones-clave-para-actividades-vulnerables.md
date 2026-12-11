@@ -46,7 +46,7 @@ El Artículo 18 de la LFPIORPI, tras la reforma del 2025, ahora detalla once obl
 
 9. **Auditoría PLD (interna o externa)**: La fracción XI indica que una auditoría de los procesos de prevención debe realizarse, ya sea interna o externamente, para asegurar el cumplimiento.
 
-10. **Identificación del [Beneficiario Controlador](https://artu.ai/articles/beneficiario-controlador-y-dueno-beneficiario-en-mexico-el-dueno-real-que-tu-compliance-pld-no-puede-ignorar-(kyc-software-lfpiorpi)/?utm_source=pldmx&utm_medium=referral&utm_campaign=articulo-18-lfpiorpi-obligaciones-clave-para-actividades-vul)**: Los sujetos obligados deben identificar al beneficiario controlador, definido como aquel que tiene control efectivo directo o indirecto del 25% del capital o derechos de voto, tal como se detalla en la fracción III del Artículo 3.
+10. **Identificación del [Beneficiario Controlador](https://artu.ai/articles/beneficiario-controlador-y-dueno-beneficiario-en-mexico-el-dueno-real-que-tu-compliance-pld-no-puede-ignorar-%28kyc-software-lfpiorpi%29/?utm_source=pldmx&utm_medium=referral&utm_campaign=articulo-18-lfpiorpi-obligaciones-clave-para-actividades-vul)**: Los sujetos obligados deben identificar al beneficiario controlador, definido como aquel que tiene control efectivo directo o indirecto del 25% del capital o derechos de voto, tal como se detalla en la fracción III del Artículo 3.
 
 11. **Evaluación y actualización de la matriz de riesgo**: Esta última obligación no solo implica evaluar, sino también actualizar regularmente la matriz de riesgo en función de cambios en el entorno operativo o la incorporación de nuevos productos.
 

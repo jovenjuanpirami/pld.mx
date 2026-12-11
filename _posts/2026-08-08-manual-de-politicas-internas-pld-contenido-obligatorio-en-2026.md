@@ -72,7 +72,7 @@ El manual debe describir cómo cumple la empresa cada una de esas obligaciones e
 
 ## Cómo pasar del documento a la operación
 
-El manual funciona cuando cada regla tiene un responsable, un registro y una fecha. Por eso conviene que las reglas que se pueden automatizar (umbrales, acumulación, búsqueda en listas, recordatorios de actualización de expedientes) queden configuradas en el sistema y que el manual remita a ese sistema en lugar de describir pasos manuales. Así se puede [convertir el manual en un sistema que se cumple](https://artu.ai/articles/manual-de-politicas-internas-pld-en-mexico-la-pieza-que-convierte-tu-compliance-en-un-sistema-real-(y-no-en-un-archivo-olvidado)/?utm_source=pldmx&utm_medium=referral&utm_campaign=manual-de-politicas-internas-pld-contenido-obligatorio-en-2026) y no en un archivo olvidado.
+El manual funciona cuando cada regla tiene un responsable, un registro y una fecha. Por eso conviene que las reglas que se pueden automatizar (umbrales, acumulación, búsqueda en listas, recordatorios de actualización de expedientes) queden configuradas en el sistema y que el manual remita a ese sistema en lugar de describir pasos manuales. Así se puede [convertir el manual en un sistema que se cumple](https://artu.ai/articles/manual-de-politicas-internas-pld-en-mexico-la-pieza-que-convierte-tu-compliance-en-un-sistema-real-%28y-no-en-un-archivo-olvidado%29/?utm_source=pldmx&utm_medium=referral&utm_campaign=manual-de-politicas-internas-pld-contenido-obligatorio-en-2026) y no en un archivo olvidado.
 
 ## Preguntas frecuentes
 
