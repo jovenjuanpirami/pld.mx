@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Operaciones inusuales y preocupantes PLD: qué son y ejemplos"
-description: "Qué son las operaciones inusuales, internas preocupantes y relevantes en PLD, cómo distinguirlas, ejemplos y qué reportan las actividades vulnerables."
+title: "Operaciones inusuales e internas preocupantes en PLD"
+description: "Qué es una operación inusual y una interna preocupante, ejemplos, cómo se distinguen de la relevante y qué presentan las actividades vulnerables."
 date: 2026-05-27
 categories:
   - cumplimiento
@@ -17,10 +17,21 @@ artu_tema: avisos-24-horas
 redirect_from:
   - /cumplimiento/2026/07/09/identificacion-de-operaciones-inusuales-y-preocupantes-en-pld/
   - /cumplimiento/2026/09/25/identificacion-de-operaciones-inusuales-y-preocupantes-en-pld-mexico/
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-11
+refresh: false
 ---
 
-Una **operación inusual** es la de un cliente que no concuerda con sus antecedentes, con la actividad que declaró o con su patrón habitual (monto, frecuencia, tipo o naturaleza) sin una justificación razonable; una **operación interna preocupante** es la conducta de un directivo, empleado o apoderado de la propia institución que podría evadir las normas de prevención de lavado de dinero o facilitar ese delito. Son términos del sector financiero: quien realiza actividades vulnerables presenta, en su lugar, el **aviso de 24 horas** cuando hay sospecha o indicios de recursos ilícitos.
+<div class="recuadro" markdown="1">
+
+**Definiciones**
+
+**Operación inusual:** la operación de un cliente que no concuerda con sus antecedentes, con la actividad que declaró o con su patrón habitual (monto, frecuencia, tipo o naturaleza) sin una justificación razonable.
+
+**Operación interna preocupante:** la conducta de un directivo, empleado o apoderado de la propia institución que podría evadir las normas de prevención de lavado de dinero o facilitar ese delito.
+
+Ambos son términos del sector financiero. Quien realiza actividades vulnerables presenta, en su lugar, el **aviso de 24 horas** cuando hay sospecha o indicios de que los recursos son ilícitos (artículo 18, fracción VI, de la LFPIORPI).
+
+</div>
 
 Las definiciones de operación inusual, interna preocupante y relevante están en las disposiciones de carácter general del sector financiero, que emite la Secretaría de Hacienda con opinión de la CNBV (para los bancos, las del artículo 115 de la Ley de Instituciones de Crédito); no aparecen en la LFPIORPI. En las actividades vulnerables, el aviso de 24 horas está en el artículo 18, fracción VI, segundo párrafo, de la LFPIORPI y en el artículo 7 Bis de su Reglamento. Con las Reglas de Carácter General que entran en vigor el 30 de noviembre de 2026, ese aviso se divide en aviso por sospecha y aviso por hechos o indicios; su envío se habilitará seis meses después de que se publique el nuevo formato de avisos.
 

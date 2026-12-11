@@ -1,97 +1,132 @@
 ---
 layout: post
-title: "Guía Completa para el Alta en el Portal de PLD del SAT"
-description: "Descubre el proceso paso a paso para registrarte en el portal de prevención de lavado de dinero del SAT, según la LFPIORPI."
+title: "Portal PLD del SAT: alta y registro paso a paso (2026)"
+description: "Cómo darte de alta en el Portal PLD del SAT (SPPLD) paso a paso: e.firma, actividad vulnerable, domicilio y representante, con plazos y fuentes."
 date: 2026-11-17
+last_modified_at: 2026-12-11
 categories:
   - noticias
 tags:
-  - PLD
+  - portal PLD
+  - SPPLD
+  - alta y registro
   - SAT
-  - registro
   - LFPIORPI
-  - compliance
 image: /assets/images/posts/2026-11-17-guia-completa-para-el-alta-en-el-portal-de-pld-del-sat.svg
 author: Equipo PLD.mx
 topic: "Alta en el portal de prevención de lavado de dinero del SAT paso a paso"
 artu_tema: alta-padron
+refresh: false
 ---
 
-## Introducción Analítica
+El **Portal PLD del SAT** es el Sistema del Portal en Internet de Prevención de Lavado de Dinero (SPPLD), en [sppld.sat.gob.mx](https://sppld.sat.gob.mx/pld/index.html), donde quien realiza actividades vulnerables se da de alta en el padrón, designa a su representante y presenta avisos e informes. El alta se hace en línea con la **e.firma vigente de quien realiza la actividad**: se capturan los datos de contacto, la actividad vulnerable, el domicilio y, en personas morales, al representante encargado del cumplimiento, y al terminar el sistema entrega el acuse de alta y registro.
 
-La prevención de lavado de dinero es una prioridad estratégica para México, dado su impacto en la economía y la estabilidad financiera. Según el padrón público del SAT, más de 8,500 sujetos obligados están actualmente registrados, lo que subraya la magnitud del compromiso regulatorio. La reforma más reciente de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI) fue publicada en el Diario Oficial de la Federación (DOF) el 16 de julio de 2025, implementando cambios significativos en el marco regulatorio. Estos ajustes se alinean con las recomendaciones del Grupo de Acción Financiera Internacional (GAFI) y reflejan el compromiso del país con los estándares globales de PLD.
+<div class="recuadro" markdown="1">
 
-La importancia de estar registrado en el portal de PLD del Servicio de Administración Tributaria (SAT) radica en la capacidad de los sujetos obligados para cumplir con sus obligaciones de reporte. Según datos de la Unidad de Inteligencia Financiera (UIF), durante la administración actual (2024-2026), se han inmovilizado aproximadamente 5,000 millones de pesos en activos ilícitos. Este contexto destaca la relevancia del cumplimiento normativo, no solo para evitar sanciones, sino como una medida crítica para proteger el sistema financiero.
+**En corto**
 
-## Marco Legal Detallado
+- **Dónde:** [sppld.sat.gob.mx](https://sppld.sat.gob.mx/sppld/), con e.firma.
+- **Quién:** toda persona física o moral (y desde la reforma de 2025, fideicomisos y otras figuras) que realice alguna de las 17 fracciones del [artículo 17 de la LFPIORPI](/actividades-vulnerables/2026/04/11/actividades-vulnerables-catalogo-completo/).
+- **Cuándo:** con la primera operación que llegue al umbral de identificación (o al de aviso, si la fracción no tiene umbral de identificación). Se puede hacer antes.
+- **Fundamento:** artículo 18, fracción IV Bis, de la LFPIORPI; artículos 12 y 13 del Reglamento; artículo 4 de las Reglas de Carácter General.
 
-El proceso de alta en el portal de PLD del SAT se encuentra estipulado en la LFPIORPI, específicamente en el Artículo 17, el cual enumera las actividades vulnerables que requieren registro. Tras la reforma de 2025, el artículo 18 incluye 11 fracciones de obligaciones para los sujetos obligados, entre ellas el desarrollo de una Evaluación Basada en Riesgos (EBR) documentada y el establecimiento de mecanismos automatizados de monitoreo.
+</div>
 
-Conforme al artículo 18, fracción I, los sujetos obligados deben presentar avisos en los plazos establecidos, mientras que según la fracción IV, deben conservar la documentación de las operaciones durante al menos 10 años. La fracción VI establece que deben reportar operaciones preocupantes en un plazo de 24 horas. En términos de umbrales, estos ahora se expresan en veces el valor diario de la Unidad de Medida y Actualización (UMA), que para 2026 es de $113.14 MXN.
+## Qué es el Portal PLD y por qué es obligatorio darse de alta
 
-Por ejemplo, en el caso de la fracción XVI del artículo 17, que regula las operaciones con activos virtuales, se establece un umbral de 645 UMA, equivalentes a aproximadamente 72,944.30 pesos mexicanos, para que una operación sea considerada vulnerable. Este ajuste responde a la creciente preocupación por el uso de criptomonedas en el lavado de dinero, fenómeno que según SILIKN aumentó un 55.8% en 2025 en México.
+Desde la reforma publicada en el DOF el 16 de julio de 2025, el alta es una obligación expresa de la ley. El artículo 18, fracción IV Bis, de la LFPIORPI pide a quienes realizan actividades vulnerables «realizar su alta y registro o, en su caso, modificación o baja del Padrón de personas que realizan Actividades Vulnerables, a través del Portal en Internet».
 
-## Análisis Práctico
+El Reglamento (artículo 12, reformado en el DOF del 27 de marzo de 2026) añade dos requisitos previos: estar inscrito en el Registro Federal de Contribuyentes y tener vigente la e.firma. Las personas morales, los fideicomisos y las demás figuras jurídicas deben usar la e.firma asociada a **su propio RFC**, no la de su representante legal.
 
-El procedimiento para registrarse en el portal de PLD del SAT comienza con la identificación de la actividad vulnerable que realiza el sujeto obligado. Un ejemplo concreto es el caso de un desarrollo inmobiliario que recibe recursos superiores a 8,025 UMA (aproximadamente 908,098.50 pesos mexicanos), lo que requiere el registro y reporte de actividad vulnerable.
+En el portal también se presentan los [avisos de actividad vulnerable y los informes en ceros](https://artu.ai/avisos-sppld/?utm_source=pldmx&utm_medium=referral&utm_campaign=guia-completa-para-el-alta-en-el-portal-de-pld-del-sat), así que el alta es el primer paso de todo el cumplimiento.
 
-Pasos para el registro:
-1. **Identificación de Actividad Vulnerable**: Verificar si la empresa realiza alguna de las actividades vulnerables listadas en el Artículo 17 de la LFPIORPI.
-2. **Recolección de Documentación**: Asegurarse de contar con toda la documentación necesaria para el registro, como actas constitutivas, poderes notariales y RFC.
-3. **Acceso al Portal del SAT**: Ingresar al portal del SAT con la e.firma vigente del representante legal.
-4. **Registro de Datos**: Completar el formulario de registro con los datos de la empresa y del representante encargado de cumplimiento, conforme a la fracción XII Bis del Artículo 3.
-5. **Envío de Información**: Subir la documentación requerida y enviar el registro para su validación por el SAT.
-6. **Confirmación de Registro**: Una vez aprobado, el SAT enviará un acuse de registro que confirma la inscripción en el portal de PLD.
+## Quién debe darse de alta y en qué momento
 
-Es crucial realizar este proceso con precisión, dado que errores u omisiones pueden resultar en retrasos o rechazos que afectan la capacidad de la empresa para operar legalmente.
+Según el SAT, el alta se hace «cuando se realice de manera habitual o profesional alguna de las actividades consideradas vulnerables y la primera operación que llegue o supere el umbral de identificación, o cuando se realice la primera operación que llegue o supere el umbral para la presentación del aviso».
 
-## Riesgos y Consecuencias
+Los umbrales cambian por actividad: los tienes todos, en UMA y en pesos de 2026, en la tabla de [umbrales LFPIORPI 2026](/lfpiorpi/2026/05/14/umbrales-de-la-lfpiorpi-para-avisos-cuando-presentarlos/).
 
-El incumplimiento de las obligaciones establecidas en la LFPIORPI conlleva sanciones severas. Según el Artículo 54, las multas por no registrarse o no presentar los avisos correspondientes oscilan entre 200 y 65,000 UMA, representando montos que van desde 22,628 hasta 7,354,100 pesos mexicanos, o entre el 10% y 100% del valor de la operación no reportada. En casos extremos, como el uso de recursos de procedencia ilícita, el Artículo 63 establece penas de prisión de 4 a 10 años.
+No hace falta esperar a la primera operación. El artículo 13 del Reglamento permite enviar la información «de manera anticipada a la realización de dichas actividades» a quien, por su giro u objeto social, sea susceptible de realizarlas. Ninguna norma fija un número de días después de iniciada la actividad: la referencia es la primera operación que alcanza el umbral.
 
-Casos recientes han demostrado la aplicación rigurosa de estas sanciones. Un ejemplo notable es el de una casa de cambio en la Ciudad de México que fue sancionada con una multa de 4,000 UMA (aproximadamente 452,560 pesos mexicanos) por no reportar operaciones preocupantes en el plazo estipulado.
+## Qué necesitas antes de entrar
 
-La implicación operativa del incumplimiento no solo afecta financieramente, sino que también puede dañar la reputación de la empresa y su relación con las autoridades regulatorias, impactando negativamente sus operaciones a largo plazo.
+| Requisito | Detalle | Fuente |
+|---|---|---|
+| RFC activo | De quien realiza la actividad (persona física, moral, fideicomiso u otra figura) | Reglamento, art. 12 |
+| e.firma vigente | La de quien realiza la actividad; una persona moral usa la suya, no la de su representante legal ni la de sus apoderados | Reglamento, art. 12; RCG, art. 4 |
+| Actividad o actividades vulnerables | La fracción del artículo 17 que realizas | LFPIORPI, art. 17 |
+| Domicilio | En territorio nacional, donde se realiza la mayoría de las actividades | Folleto del SAT |
+| Datos de contacto | Correo y teléfono para recibir notificaciones | Folleto del SAT |
+| Representante encargado del cumplimiento | Obligatorio en personas morales, fideicomisos y otras figuras; desde el 30-nov-2026 debe ser persona física y necesita su propia e.firma para aceptar | LFPIORPI, art. 20; RCG, art. 10 |
 
-## Mejores Prácticas
+## Alta en el Portal PLD paso a paso
 
-Para cumplir eficazmente con las obligaciones de PLD y evitar sanciones, los sujetos obligados deben adoptar un enfoque proactivo basado en las mejores prácticas del sector:
+Así lo describe el folleto general del SAT para actividades vulnerables:
 
-- **Capacitación Continua**: Implementar programas de capacitación anual para el personal, como lo exige la fracción IX del Artículo 18, asegurando que todos los empleados estén actualizados sobre las políticas y procedimientos de PLD.
-- **Evaluación Basada en Riesgos (EBR)**: Desarrollar y documentar una EBR que incluya la identificación, ponderación y mitigación de riesgos asociados a las actividades vulnerables.
-- **Automatización de Procesos**: Utilizar herramientas tecnológicas para automatizar el monitoreo de transacciones y la generación de avisos.
-- **Auditorías Internas y Externas**: Realizar auditorías periódicas para evaluar la efectividad del programa de cumplimiento y corregir posibles deficiencias.
-- **Documentación Detallada**: Mantener un registro exhaustivo de todas las operaciones y decisiones relacionadas con PLD para garantizar la trazabilidad y facilitar las auditorías.
+1. Entra a [sppld.sat.gob.mx/pld](https://sppld.sat.gob.mx/pld/index.html).
+2. Elige la pestaña «Sistema del Portal en Internet» y el botón «Acceso al Sistema del Portal en Internet (SPPLD)».
+3. Ingresa con los datos de la e.firma de quien realiza la actividad.
+4. Captura los datos de contacto para recibir notificaciones.
+5. Registra los datos de la actividad vulnerable (puedes dar de alta más de una).
+6. Captura el domicilio en territorio nacional donde se llevan a cabo la mayoría de las actividades.
+7. Si eres persona moral, designa a la persona representante encargada del cumplimiento.
+8. Envía el trámite y descarga el acuse de **alta y registro**.
 
-### Comparativa de Obligaciones Antes y Después de la Reforma 2025
+Después, la persona representante entra al portal con su RFC y su e.firma y **acepta el encargo** (en el portal, en «Asignaciones» → «Aceptar»). Mientras no lo acepte, las obligaciones recaen en el órgano de administración o en el administrador único (artículo 20 de la LFPIORPI).
 
-| Obligación                         | Antes de 2025                               | Después de 2025                                            |
-|-----------------------------------|---------------------------------------------|----------------------------------------------------------|
-| Evaluación Basada en Riesgos      | No requerida                                | Requerida (Artículo 18, fracción VII)                     |
-| Manual de Políticas Internas      | Opcional                                    | Obligatorio (Artículo 18, fracción VIII)                  |
-| Capacitación Anual                | Recomendado                                 | Obligatorio (Artículo 18, fracción IX)                    |
-| Mecanismos Automatizados          | No especificados                            | Obligatorios (Artículo 18, fracción X)                    |
-| Auditoría PLD                     | Opcional                                    | Obligatoria (Artículo 18, fracción XI)                    |
+## Después del alta: plazos que corren
 
-## Conclusión Estratégica
+| Obligación | Plazo | Fuente |
+|---|---|---|
+| Acuse de alta y registro | El SAT lo expide con sello digital | RCG, art. 5 |
+| Actualizar datos del padrón (domicilio, actividad, representante) | A más tardar 6 días hábiles después del cambio | RCG, art. 7 |
+| Avisos de actividad vulnerable | A más tardar el día 17 del mes siguiente a la operación | LFPIORPI, art. 23 |
+| Aviso por sospecha | Dentro de las 24 horas siguientes | LFPIORPI, art. 18, fr. VI |
+| Informe cuando no hubo operaciones objeto de aviso | En el mismo plazo mensual | RCG, art. 25 |
+| Manual de políticas internas | A los 90 días naturales del alta | RCG, art. 37 (Acuerdo 115/2026) |
+| Atender requerimientos del SAT | 10 días hábiles (antes eran 5) | RCG, art. 9 (Acuerdo 115/2026) |
 
-Adoptar un enfoque estratégico para el alta en el portal de PLD del SAT no solo facilita el cumplimiento normativo, sino que también fortalece la posición de la empresa frente a los riesgos asociados al lavado de dinero. Es esencial que los sujetos obligados no solo se registren debidamente, sino que mantengan una cultura de cumplimiento continuo, integrando la capacitación, automatización y monitoreo constante como pilares de su estrategia.
+Para 2026, la Secretaría de Hacienda publicó un calendario que escalona la fecha de presentación de avisos e informes según el sexto dígito numérico del RFC; consúltalo en el [portal de PLD de Hacienda](https://www.pld.hacienda.gob.mx/work/models/PLD/documentos/calendario.pdf) antes de cada envío.
 
-Recomendamos que las empresas inviertan en tecnología y talento para desarrollar procesos robustos de PLD, asegurando que estén alineados con las mejores prácticas globales y los requerimientos específicos de la LFPIORPI. Esto no solo mitiga el riesgo de sanciones, sino que también protege la integridad de la empresa en un entorno regulatorio cada vez más exigente.
+## Qué cambió el 30 de noviembre de 2026
 
-## FAQ
+El Acuerdo 115/2026, publicado en el DOF el 7 de agosto de 2026, reformó las Reglas de Carácter General y entró en vigor el 30 de noviembre. Para el alta y el padrón, los cambios principales son:
 
-**¿Qué documentos necesito para registrarme en el portal de PLD del SAT?**
-Para registrarte, necesitas la e.firma vigente del representante legal, actas constitutivas de la empresa, poderes notariales y el RFC. Además, debes contar con el Manual de Políticas Internas y el resultado de la Evaluación Basada en Riesgos (EBR) documentada.
+- **Formatos por tipo de persona:** Anexo 1 para personas físicas, Anexo 2 para personas morales, Anexo 2 Bis para fideicomisos y Anexo 2 Ter para otras figuras jurídicas.
+- **Firma propia:** el alta debe firmarse con la e.firma de quien realiza la actividad; no vale la del representante legal, fideicomitentes o apoderados.
+- **Representante persona física:** la persona representante encargada del cumplimiento debe ser persona física.
+- **Requerimientos:** el plazo para atenderlos pasa de 5 a 10 días hábiles.
+- **Bajas:** surten efectos desde que se presenta la situación que las motiva, y el SAT puede dar la baja a petición de un tercero.
 
-**¿Cuál es el plazo para presentar un aviso de actividad vulnerable?**
-Los avisos deben presentarse dentro de los primeros 17 días del mes siguiente a la operación, excepto los avisos de operaciones preocupantes, que deben reportarse en un plazo de 24 horas, conforme al Artículo 18, fracción VI de la LFPIORPI.
+El calendario completo de entrada en vigor de las nuevas reglas está en el [calendario del Acuerdo 115/2026](/calendario-acuerdo-115-2026/).
 
-**¿Cómo afecta la reforma de 2025 a las obligaciones de los sujetos obligados?**
-La reforma incrementó las obligaciones a 11 fracciones, incorporando requisitos de EBR documentada, manuales internos obligatorios, capacitación anual y auditorías, reforzando el marco de cumplimiento para los sujetos obligados.
+## Qué pasa si no te das de alta
 
-**¿Qué sanciones aplica la LFPIORPI por incumplimiento?**
-Las sanciones pueden variar desde multas entre 22,628 y 7,354,100 pesos mexicanos, hasta penas de prisión de 4 a 10 años en casos graves, como el uso de recursos ilícitos, según los Artículos 54 y 63.
+No darse de alta es incumplir una obligación del artículo 18. El artículo 54, fracción I, de la LFPIORPI la sanciona con multa de **200 a 2,000 UMA**: de $23,462 a $234,620 en 2026 (UMA de $117.31). Si además no presentas avisos que debías presentar, la multa por omisión es de 10,000 a 65,000 UMA o del 10 al 100 % del valor de la operación, la que resulte mayor (artículo 54, fracción III).
 
-**¿Es obligatorio contar con mecanismos automatizados de monitoreo?**
-Sí, tras la reforma de 2025, la fracción X del Artículo 18 exige a los sujetos obligados implementar mecanismos automatizados para monitorear transacciones y detectar operaciones sospechosas, mejorando así la eficacia del proceso de cumplimiento.
+El artículo 55 da una salida: la Secretaría no sanciona, por única ocasión, a quien cumpla de manera espontánea antes de que empiece una visita de verificación y reconozca la falta.
+
+## Preguntas frecuentes
+
+**¿Cuál es la dirección del Portal PLD del SAT?**
+La página informativa está en sppld.sat.gob.mx/pld y el acceso al sistema, con e.firma, en sppld.sat.gob.mx/sppld.
+
+**¿Puedo darme de alta antes de tener la primera operación?**
+Sí. El artículo 13 del Reglamento permite el alta anticipada a quien, por su giro u objeto social, sea susceptible de realizar una actividad vulnerable.
+
+**¿Con qué e.firma entra una persona moral?**
+Con la e.firma de la propia persona moral, asociada a su RFC. Las Reglas reformadas por el Acuerdo 115/2026 impiden usar la e.firma del representante legal o de los apoderados.
+
+**¿Qué hago si cambio de domicilio o de representante?**
+Actualiza el padrón en el portal a más tardar 6 días hábiles después del cambio (artículo 7 de las Reglas de Carácter General).
+
+**¿Tengo que presentar algo si en el mes no hubo operaciones?**
+Sí: un informe en lugar del aviso (el llamado «informe en ceros»), en el mismo plazo mensual (artículo 25 de las Reglas).
+
+## Fuentes
+
+- [Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, última reforma DOF 16-07-2025](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPIORPI.pdf): artículos 17, 18, 20, 23, 54 y 55.
+- [Reglamento de la LFPIORPI, reforma DOF 27-03-2026](https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFPIORPI.pdf): artículos 12 y 13.
+- [Acuerdo 115/2026 que reforma las Reglas de Carácter General, DOF 07-08-2026](https://dof.gob.mx/nota_detalle.php?codigo=5795797&fecha=07/08/2026).
+- [SAT: Información general de actividades vulnerables](https://www.sat.gob.mx/minisitio/ActividadesVulnerables/informacion_general.html) y [folleto general](https://www.sat.gob.mx/minisitio/ActividadesVulnerables/documentos/Formatos/FolletoGeneral.pdf).
+- [SAT: Preguntas frecuentes 2026 de actividades vulnerables](https://www.sat.gob.mx/minisitio/ActividadesVulnerables/documentos/Preguntasfrecuentes2026.pdf).

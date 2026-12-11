@@ -111,6 +111,7 @@ FRASES = {
     'kyc': ['identificación del cliente', 'verificación de identidad', 'conoce a tu cliente', 'KYC'],
     'fideicomisos': [],
     'lfpiorpi': ['reforma a la LFPIORPI', 'reforma de la LFPIORPI', 'obligaciones de la LFPIORPI', 'Ley Antilavado', 'marco de la LFPIORPI'],
+    'sistema-automatizado': ['mecanismos automatizados', 'sistema automatizado', 'automatizar el cumplimiento'],
     'software': ['automatizar el cumplimiento', 'automatización del cumplimiento', 'herramientas tecnológicas', 'software especializado', 'plataforma tecnológica'],
     'actividades-vulnerables': ['actividades vulnerables', 'actividad vulnerable'],
     'diagnostico': ['actividad vulnerable'],
