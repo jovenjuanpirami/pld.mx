@@ -23,7 +23,8 @@ redirect_from:
   - /cumplimiento/2026/08/14/conservacion-de-documentos-pld-en-mexico-requisitos-y-plazos/
   - /cumplimiento/2026/08/14/conservacion-de-documentos-pld-mexico-requisitos-y-plazos/
   - /lfpiorpi/2026/04/23/plazos-de-conservacion-de-documentos-segun-lfpiorpi-2026/
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-11
+refresh: false
 ---
 
 Quien realiza actividades vulnerables debe conservar **al menos 10 años** la información y la documentación de cada operación y de la identificación de sus clientes, contados desde la fecha de la operación (artículo 18, fracción IV, de la LFPIORPI). La reforma del 16 de julio de 2025 amplió el plazo, que antes era de cinco años, y permite conservar todo de manera física o electrónica en el domicilio registrado ante la Secretaría de Hacienda.
@@ -48,6 +49,7 @@ El último bloque es el que más se olvida. Desde la reforma de 2025, la ley exi
 La ley fija el plazo como «al menos diez años contado a partir de la fecha de la realización de la Actividad Vulnerable». Eso tiene dos consecuencias prácticas:
 
 - **Cada operación tiene su propio reloj.** Si un cliente opera contigo en 2026 y en 2029, los documentos de la operación de 2029 se conservan hasta 2039, aunque los de 2026 venzan antes.
+- **Un juicio o recurso detiene el reloj.** Si sobre una operación se promovió algún recurso o juicio, el plazo se interrumpe en la fecha en que se presentó y vuelve a empezar cuando la resolución definitiva queda firme (artículo 18, fracción IV, segundo párrafo).
 - **La identificación del cliente acompaña a sus operaciones.** Como el expediente de identificación soporta todas las operaciones de ese cliente, lo prudente es conservarlo al menos diez años después de su última operación.
 
 Las Reglas de Carácter General modificadas por el Acuerdo 115/2026, que entran en vigor el 30 de noviembre de 2026, también piden diez años para otra evidencia: las constancias de capacitación y el historial de los cambios de grado de riesgo y de perfil transaccional de cada cliente.
@@ -108,7 +110,7 @@ Desde la fecha en que se realizó la actividad vulnerable. Cada operación tiene
 
 ## Fuentes
 
-- Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, artículos 18, fracción IV, y 34; texto vigente con última reforma del 16 de julio de 2025 (Cámara de Diputados).
+- [Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPIORPI.pdf), artículos 18, fracción IV, y 34; texto vigente con última reforma del 16 de julio de 2025 (Cámara de Diputados).
 - LFPIORPI, texto original publicado en el Diario Oficial de la Federación el 17 de octubre de 2012 (plazo anterior de cinco años).
 - Acuerdo 115/2026 que modifica las Reglas de Carácter General de la LFPIORPI, Diario Oficial de la Federación, 7 de agosto de 2026.
 - Valor de la UMA 2026: Diario Oficial de la Federación, 9 de enero de 2026.

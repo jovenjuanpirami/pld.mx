@@ -277,6 +277,13 @@ temas:
     textos:
       - guía completa de la LFPIORPI
       - la Ley Antilavado explicada
+  - clave: sistema-automatizado
+    url: https://artu.ai/sistema-automatizado-pld/
+    claves: [mecanismos automatizados, sistema automatizado, sistemas automatizados, automatiz]
+    textos:
+      - qué debe hacer un sistema automatizado PLD
+      - requisitos del sistema automatizado de la LFPIORPI
+      - los mecanismos automatizados que pide la ley
   - clave: software
     url: https://artu.ai/software/
     claves: [software, sistema, plataforma, herramienta, automatiz, regtech, tecnologia, inteligencia artificial]

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "KYC en México: Guía Completa de Identificación de Clientes según la LFPIORPI"
-description: "Guía de KYC para actividades vulnerables en México. Requisitos del Art. 18 LFPIORPI, Beneficiario Controlador, PEPs y mejores prácticas."
+title: "KYC en México: identificación de clientes según la LFPIORPI"
+description: "Qué pide la LFPIORPI para conocer a tu cliente (KYC): datos y documentos, beneficiario controlador, PEP y lo que cambió con las reglas de 2026."
 date: 2026-04-13
 categories:
   - cumplimiento
@@ -21,7 +21,8 @@ redirect_from:
   - /lfpiorpi/2026/06/25/kyc-en-mexico-claves-do-articulo-18-para-conocer-a-tu-cliente/
   - /lfpiorpi/2026/07/16/kyc-en-mexico-guia-practica-segun-art-18-de-la-lfpiorpi/
   - /lfpiorpi/2026/08/10/kyc-en-mexico-mejores-practicas-segun-art-18-de-lfpiorpi/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-11
+refresh: false
 ---
 
 **KYC** (Know Your Customer — "Conoce a tu Cliente") es el proceso mediante el cual una empresa verifica la identidad de sus clientes y evalúa el riesgo que representan en materia de lavado de dinero. En México, este proceso es una **obligación legal** establecida en el **Artículo 18, fracciones I a III** de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, conocida como LFPIORPI, para toda persona que realice actividades vulnerables.
@@ -65,7 +66,7 @@ La reforma 2025 amplió significativamente esta definición (Art. 3, fracción I
 **b)** Ejerce el **control efectivo** en última instancia de la persona moral, lo cual incluye:
 
 - **i)** Imponer decisiones en asambleas o nombrar/destituir a la mayoría de los administradores
-- **ii)** Mantener titularidad de **más del 25% del capital social**
+- **ii)** Mantener la titularidad de derechos que permitan ejercer el voto respecto de **más del 25 % del capital social**
 - **iii)** Dirigir directa o indirectamente la administración, estrategia o principales políticas
 
 > **Nuevo en 2025**: La definición de Beneficiario Controlador es equiparable a **"beneficiario final"** y **"propietario real"**. Esto alinea la terminología mexicana con los estándares internacionales del Grupo de Acción Financiera Internacional (GAFI).
@@ -79,7 +80,7 @@ La reforma 2025 amplió significativamente esta definición (Art. 3, fracción I
 - País de nacionalidad
 - Actividad u ocupación
 - Domicilio
-- Identificación oficial vigente (INE/IFE, pasaporte, cédula profesional)
+- Identificación oficial vigente (credencial para votar o pasaporte; desde el 30 de noviembre de 2026 la cédula profesional ya no se acepta)
 - Clave Única de Registro de Población (CURP) y/o RFC
 - Declaración sobre existencia de Beneficiario Controlador
 
@@ -92,7 +93,7 @@ La reforma 2025 amplió significativamente esta definición (Art. 3, fracción I
 - Domicilio fiscal
 - RFC
 - Datos del **representante legal** con documentos oficiales
-- Identificación del **Beneficiario Controlador** (persona física que controla 25%+ o ejerce control efectivo)
+- Identificación del **Beneficiario Controlador** (persona física con derechos de voto sobre más del 25 % del capital o que ejerce el control efectivo) y la constancia de beneficiario controlador que piden las reglas desde el 30 de noviembre de 2026
 
 ### Para Personas Políticamente Expuestas (PEPs)
 
@@ -103,6 +104,19 @@ Obligaciones adicionales para PEPs:
 - **Seguimiento intensificado** de sus operaciones (Art. 18, fracción X)
 - Inclusión en el **Manual de Políticas Internas** (Art. 18, fracción VIII)
 
+## Qué cambió el 30 de noviembre de 2026
+
+El Acuerdo 115/2026 (DOF del 7 de agosto de 2026) reformó las Reglas de Carácter General de la LFPIORPI. Para el KYC, lo más relevante:
+
+| Desde | Cambio |
+|---|---|
+| 30 de noviembre de 2026 | La cédula profesional deja de ser identificación válida y se exige constancia de beneficiario controlador en los nuevos anexos de identificación |
+| 30 de noviembre de 2026 | Definición y catalogación de personas políticamente expuestas; los fideicomisos y otras figuras jurídicas se dan de alta como sujetos obligados |
+| 1 de marzo de 2027 | Clasificación de cada cliente en al menos tres grados de riesgo, con su perfil transaccional y su beneficiario controlador |
+| 30 de agosto de 2027 | La UIF habilita la consulta de PEP; hasta entonces, la identificación de PEP se resuelve con medios propios |
+
+Las fechas y sus transitorios están en el [calendario del Acuerdo 115/2026](/calendario-acuerdo-115-2026/).
+
 ## Niveles de debida diligencia
 
 No todos los clientes requieren el mismo nivel de escrutinio. Las mejores prácticas establecen tres niveles:
@@ -110,7 +124,7 @@ No todos los clientes requieren el mismo nivel de escrutinio. Las mejores práct
 ### Debida diligencia simplificada
 
 Para clientes de **bajo riesgo**:
-- Personas morales mexicanas de derecho público (nuevo párrafo del Art. 19, reforma 2025)
+- Personas morales mexicanas de derecho público, a las que la ley ordena aplicar un régimen simplificado de identificación (último párrafo del Art. 19, reforma 2025)
 - Operaciones habituales de bajo monto
 - Clientes recurrentes con historial limpio
 
@@ -164,7 +178,7 @@ Verifica que el cliente no aparezca en:
 - Lista de personas bloqueadas de la UIF
 - Listas OFAC (Office of Foreign Assets Control)
 - Listas de sanciones de la ONU
-- Lista de PEPs de la SHCP (Art. 51 Ter)
+- Listado de cargos de personas políticamente expuestas que mantiene la Secretaría de Hacienda (Art. 51 Ter); si aun así no puedes determinar si alguien es PEP, la ley permite consultar a la Secretaría
 
 ### Paso 4: Evaluación de riesgo
 Clasifica al cliente según su [nivel de riesgo](https://artu.ai/calculadora-de-riesgo/?utm_source=pldmx&utm_medium=referral&utm_campaign=kyc-mexico-mejores-practicas) (bajo, medio, alto) usando la metodología de tu evaluación basada en riesgos (Art. 18, fracción VII).
@@ -203,14 +217,13 @@ Para personas físicas extranjeras sin RFC, debes solicitar el documento equival
 
 No completamente. El Art. 22 establece que la presentación de avisos **no implica transgresión** a obligaciones de secreto profesional. Sin embargo, la fracción XI del Art. 17 incluye una referencia al "respeto al secreto profesional y garantía de defensa".
 
-### ¿Cómo se integra el KYC con la identificación remota?
-
-La integración de KYC con identificación remota y KYC biométrico es esencial para cumplir con las obligaciones de la LFPIORPI, especialmente en un entorno digital. Herramientas avanzadas permiten verificar la identidad del cliente a distancia, asegurando la autenticidad de los documentos y la integridad del proceso de verificación.
-
 ## Conclusión
 
 Un proceso de KYC sólido es la **piedra angular** de cualquier programa de cumplimiento PLD. Con la reforma 2025, las exigencias son más altas: debes identificar PEPs, tener mecanismos automatizados de monitoreo y realizar evaluaciones basadas en riesgo.
 
-La buena noticia es que herramientas como [Artu](https://artu.ai?utm_source=pldmx&utm_medium=referral&utm_campaign=kyc-mexico-mejores-practicas) pueden automatizar todo el proceso de KYC/KYB, incluyendo la verificación de identidad, consulta de listas y evaluación de riesgo, reduciendo lo que antes tomaba horas a minutos.
+Plataformas como [Artu](https://artu.ai?utm_source=pldmx&utm_medium=referral&utm_campaign=kyc-mexico-mejores-practicas) automatizan el expediente KYC/KYB, la consulta de listas y la calificación de riesgo de cada cliente (transparencia: PLD.mx es un proyecto de los fundadores de Artu).
 
-En próximos artículos profundizaremos en el KYC específico para cada tipo de actividad vulnerable y cómo adaptar tu proceso según tu industria.
+## Fuentes
+
+- [Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, última reforma DOF 16-07-2025](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPIORPI.pdf): artículos 3, 18, 19, 21, 22 y 51 Ter.
+- [Acuerdo 115/2026 que reforma las Reglas de Carácter General, DOF 07-08-2026](https://dof.gob.mx/nota_detalle.php?codigo=5795797&fecha=07/08/2026).
