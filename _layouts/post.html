@@ -5,7 +5,8 @@ layout: default
   <header class="post-header">
     <div class="container">
       {% if page.categories.first %}
-      <a href="{{ '/categoria/' | append: page.categories.first | slugify | append: '/' | relative_url }}" class="post-category-tag">{{ page.categories.first }}</a>
+      {%- assign cat_slug = page.categories.first | slugify -%}
+      <a href="{{ '/categoria/' | append: cat_slug | append: '/' | relative_url }}" class="post-category-tag">{{ page.categories.first }}</a>
       {% endif %}
       <h1 class="post-title" itemprop="headline">{{ page.title }}</h1>
       {% if page.description %}
