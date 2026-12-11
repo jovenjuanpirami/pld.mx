@@ -99,7 +99,7 @@ La presentación de avisos ante la SHCP vía el portal del SAT es un componente 
 
 3. **¿Es obligatorio conservar los documentos de los avisos presentados?**
 
-   Sí, la [conservación de documentos](https://artu.ai/articles/de-5-a-10-anos-resguardo-de-evidencia-y-expediente-digital-auditable-en-compliance-pld-(lfpiorpi-2025)-y-como-lograrlo-con-software-pld/?utm_source=pldmx&utm_medium=referral&utm_campaign=guia-completa-para-presentar-avisos-pld-ante-la-shcp-en-2026) es obligatoria por un periodo mínimo de 10 años, según la fracción IV del Artículo 18 de la LFPIORPI. Este requisito garantiza que los sujetos obligados puedan proporcionar evidencia de cumplimiento en caso de auditorías o revisiones regulatorias.
+   Sí, la [conservación de documentos](https://artu.ai/articles/de-5-a-10-anos-resguardo-de-evidencia-y-expediente-digital-auditable-en-compliance-pld-%28lfpiorpi-2025%29-y-como-lograrlo-con-software-pld/?utm_source=pldmx&utm_medium=referral&utm_campaign=guia-completa-para-presentar-avisos-pld-ante-la-shcp-en-2026) es obligatoria por un periodo mínimo de 10 años, según la fracción IV del Artículo 18 de la LFPIORPI. Este requisito garantiza que los sujetos obligados puedan proporcionar evidencia de cumplimiento en caso de auditorías o revisiones regulatorias.
 
 4. **¿Qué es un Beneficiario Controlador y cómo se identifica?**
 

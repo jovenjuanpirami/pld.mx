@@ -42,7 +42,7 @@ Por ejemplo, supongamos que una agencia aduanal gestiona la importación de merc
 
 1. **Identificación de operaciones:** Monitorear todas las transacciones para identificar aquellas que superen el umbral de 8,025 UMA.
 2. **Verificación de beneficiarios controladores:** Asegurar que se cuenta con la información suficiente para identificar a los beneficiarios controladores de cada operación.
-3. **Documentación:** Mantener registros detallados de cada operación, incluyendo documentos de soporte, durante al menos [10 años](https://artu.ai/articles/de-5-a-10-anos-resguardo-de-evidencia-y-expediente-digital-auditable-en-compliance-pld-(lfpiorpi-2025)-y-como-lograrlo-con-software-pld/?utm_source=pldmx&utm_medium=referral&utm_campaign=pld-para-agentes-aduanales-obligaciones-bajo-el-art-17), según lo estipulado en el Artículo 18, fracción IV.
+3. **Documentación:** Mantener registros detallados de cada operación, incluyendo documentos de soporte, durante al menos [10 años](https://artu.ai/articles/de-5-a-10-anos-resguardo-de-evidencia-y-expediente-digital-auditable-en-compliance-pld-%28lfpiorpi-2025%29-y-como-lograrlo-con-software-pld/?utm_source=pldmx&utm_medium=referral&utm_campaign=pld-para-agentes-aduanales-obligaciones-bajo-el-art-17), según lo estipulado en el Artículo 18, fracción IV.
 4. **Presentación de avisos:** Utilizar los sistemas electrónicos del SAT para informar las operaciones que superan el umbral dentro del plazo establecido.
 
 ## Riesgos y consecuencias

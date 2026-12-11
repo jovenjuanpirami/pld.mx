@@ -52,9 +52,34 @@ def por_clave(clave: str, datos: dict | None = None) -> dict | None:
     return next((t for t in datos["temas"] if t["clave"] == clave), None)
 
 
+def codificar(url: str) -> str:
+    """Paréntesis como %28/%29: varios artículos de artu.ai los llevan en la URL y, sin codificar,
+    rompen la sintaxis de liga de Markdown (la UTM terminaba en medio de la URL)."""
+    return url.replace("(", "%28").replace(")", "%29")
+
+
 def url_con_utm(url: str, slug: str) -> str:
+    url = codificar(url)
     sep = "&" if "?" in url else "?"
     return f"{url}{sep}utm_source=pldmx&utm_medium=referral&utm_campaign={slug[:60]}"
+
+
+# Liga de Markdown a artu.ai cuya URL puede traer paréntesis balanceados.
+LIGA_ARTU = re.compile(r"(\[[^\]]+\])\((https://artu\.ai(?:[^()\s]|\([^()\s]*\))*)\)")
+# Liga ya rota por la versión anterior: la UTM quedó dentro del paréntesis de la URL.
+LIGA_ROTA = re.compile(r"\]\((https://artu\.ai/[^\s()]*)\(([^\s()?]*)\?(utm_source=[^\s()]*)\)([^\s()]*)\)")
+
+
+def reparar_ligas(texto: str) -> str:
+    """Arregla ligas rotas por la UTM y codifica los paréntesis de toda URL de artu.ai."""
+    def rota(m):
+        resto = m.group(4)
+        url = f"{m.group(1)}%28{m.group(2)}%29{resto}"
+        if "?" not in resto:  # la URL original no traía UTM: se conserva la que se agregó
+            url += "?" + m.group(3)
+        return f"]({url})"
+    texto = LIGA_ROTA.sub(rota, texto)
+    return LIGA_ARTU.sub(lambda m: f"{m.group(1)}({codificar(m.group(2))})", texto)
 
 
 def _elegir(opciones: list[str], semilla: str) -> str:
@@ -138,7 +163,7 @@ def _ya_ligado(linea: str, ini: int, fin: int) -> bool:
 def enlazar(cuerpo: str, tema: dict, slug: str, max_ligas: int = 1, frase_extra: bool = True) -> tuple[str, int]:
     """Devuelve (cuerpo, ligas_agregadas). Respeta un máximo de `max_ligas` ligas a artu.ai en total."""
     existentes = len(re.findall(r"\]\(https://artu\.ai", cuerpo))
-    if existentes >= max_ligas or tema["url"] in cuerpo:
+    if existentes >= max_ligas or tema["url"] in cuerpo or codificar(tema["url"]) in cuerpo:
         return cuerpo, 0
     lineas = cuerpo.split("\n")
     validos = _parrafos_validos(lineas)

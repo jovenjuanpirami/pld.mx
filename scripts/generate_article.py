@@ -269,7 +269,7 @@ def _covers(topic_words: set, title_words: set) -> bool:
     return len(topic_words & title_words) / min(len(topic_words), len(title_words)) >= 0.6
 
 
-def pick_topic(client: OpenAI | None = None):
+def pick_topic(client: OpenAI | None = None, excluir: set | None = None):
     """Elige un tema del pool que aún no esté cubierto por ningún post.
 
     Un tema está cubierto si algún post lo trae en `topic:` o si su título se empalma
@@ -280,10 +280,13 @@ def pick_topic(client: OpenAI | None = None):
 
     Devuelve (tema, ruta_del_post_a_actualizar | None).
     """
+    excluir = excluir or set()
     posts = _existing_posts()
     available = []
     stale = []  # (frescura, tema, ruta) del post más antiguo que cubre cada tema
     for topic in TOPIC_POOL:
+        if topic in excluir:
+            continue
         tw = _keywords(topic)
         if topic in TEMAS_REVISADOS:
             matches = [p for p in posts if p[4] == topic]
@@ -299,7 +302,7 @@ def pick_topic(client: OpenAI | None = None):
     if available:
         return random.choice(available), None
     if client is not None:
-        nuevo = _propose_topic(client, posts)
+        nuevo = _propose_topic(client, posts, excluir)
         if nuevo:
             print(f"Tema propuesto por el modelo: {nuevo}")
             return nuevo, None
@@ -312,7 +315,7 @@ def pick_topic(client: OpenAI | None = None):
 
 # ─── Temas nuevos cuando el pool se agota ────────────────────────────────────
 
-def _propose_topic(client: OpenAI, posts) -> str | None:
+def _propose_topic(client: OpenAI, posts, excluir: set | None = None) -> str | None:
     """Pide al modelo temas que el sitio aún no cubre y devuelve el primero que no se
     empalma con ningún título publicado ni con el pool. None si no encuentra uno."""
     titulos = sorted({p[5] for p in posts})
@@ -339,13 +342,79 @@ def _propose_topic(client: OpenAI, posts) -> str | None:
     except Exception as exc:  # sin red / respuesta inválida → se cae al modo actualización
         print(f"No se pudieron proponer temas nuevos: {exc}")
         return None
-    ocupados = [p[1] for p in posts] + [_keywords(t) for t in TOPIC_POOL]
+    ocupados = [p[1] for p in posts] + [_keywords(t) for t in TOPIC_POOL] + [_keywords(t) for t in (excluir or ())]
     for tema in temas:
         tema = str(tema).strip().strip('"')
         tw = _keywords(tema)
         if len(tw) >= 3 and not any(_covers(tw, o) for o in ocupados):
             return tema
     return None
+
+
+# ─── ¿Ya existe un artículo sobre esto? ──────────────────────────────────────
+
+TEMAS_AMPLIOS = {"lfpiorpi", "software", "actividades-vulnerables", "diagnostico"}
+
+
+def _candidatos_parecidos(topic: str, posts, n: int = 25):
+    """Posts cuyo título comparte palabras clave con el tema, o el mismo tema específico de artu.ai."""
+    datos = artu_links.cargar()
+    tw = _keywords(topic)
+    tema = artu_links.tema_para(topic, datos)["clave"]
+    especifico = tema not in TEMAS_AMPLIOS and tema != datos["default"]
+    puntaje = []
+    for p in posts:
+        comun = len(tw & p[1])
+        mismo = especifico and artu_links.tema_para(p[5], datos)["clave"] == tema
+        if comun or mismo:
+            puntaje.append((comun + (2 if mismo else 0), p))
+    puntaje.sort(key=lambda x: -x[0])
+    return [p for _, p in puntaje[:n]]
+
+
+def _duplicado(client: OpenAI, topic: str, posts) -> Path | None:
+    """Antes de escribir un artículo nuevo, el modelo revisa si alguno publicado ya responde la misma
+    búsqueda (mismo asunto principal, aunque el ángulo cambie). Devuelve la ruta de ese post o None."""
+    cands = _candidatos_parecidos(topic, posts)
+    if not cands:
+        return None
+    lista = "\n".join(f"{i}. {p[5]}" for i, p in enumerate(cands))
+    prompt = (
+        "Eres editor de PLD.mx, medio sobre prevención de lavado de dinero en México. Antes de publicar un "
+        "artículo nuevo revisamos que no exista ya uno sobre lo mismo: preferimos actualizar el existente "
+        "a tener dos que compitan por la misma búsqueda en Google.\n\n"
+        f"TEMA PROPUESTO: {topic}\n\nARTÍCULOS PUBLICADOS:\n{lista}\n\n"
+        "¿Alguno trata el mismo asunto principal (la misma obligación, figura, trámite o giro) de modo que "
+        "quien busque el tema propuesto quedaría bien servido si actualizamos ese artículo? Un ángulo distinto "
+        "del mismo asunto cuenta como el mismo (p. ej. «temario de la capacitación» y «capacitación anual "
+        "obligatoria»). Una obligación, figura o giro distinto no cuenta. Si hay varios, elige el más completo.\n"
+        'Responde solo JSON: {"duplicado": número de la lista o null, "razon": "una frase"}'
+    )
+    try:
+        r = client.chat.completions.create(
+            model=OPENAI_MODEL,
+            messages=[{"role": "user", "content": prompt}],
+            response_format={"type": "json_object"},
+            temperature=0,
+        )
+        data = json.loads(r.choices[0].message.content)
+    except Exception as exc:  # si la revisión falla, se sigue con el tema (no se bloquea la publicación)
+        print(f"No se pudo revisar si el tema ya existe: {exc}")
+        return None
+    idx = data.get("duplicado")
+    if isinstance(idx, int) and 0 <= idx < len(cands):
+        print(f"El tema «{topic}» ya lo cubre «{cands[idx][5]}»: {data.get('razon', '')}")
+        return cands[idx][0]
+    return None
+
+
+def _actualizable(path: Path) -> bool:
+    """Se puede actualizar si no está protegido (`refresh: false`) ni se tocó en los últimos 30 días."""
+    head = path.read_text(encoding="utf-8")[:3000]
+    if re.search(r"^refresh:\s*false", head, re.M):
+        return False
+    limite = (datetime.now(ZoneInfo("America/Mexico_City")) - timedelta(days=30)).strftime("%Y-%m-%d")
+    return _frescura(path) <= limite
 
 
 def pick_category(topic: str) -> str:
@@ -569,10 +638,11 @@ def _post_proceso(contenido: str, tema: dict, slug: str) -> str:
     def utm(m):
         url = m.group(2)
         if "utm_source=" in url:
-            return m.group(0)
+            return f"{m.group(1)}({artu_links.codificar(url)})"
         return f"{m.group(1)}({artu_links.url_con_utm(url, slug)})"
-    contenido = re.sub(r"(\[[^\]]+\])\((https://artu\.ai[^)\s]*)\)", utm, contenido)
-    if tema["url"] not in contenido:  # la página del tema siempre va ligada (máximo 3 ligas a artu.ai)
+    contenido = artu_links.reparar_ligas(contenido)
+    contenido = artu_links.LIGA_ARTU.sub(utm, contenido)
+    if artu_links.codificar(tema["url"]) not in contenido:  # la página del tema siempre va ligada (máximo 3 ligas a artu.ai)
         contenido, _ = artu_links.enlazar(contenido, tema, slug, max_ligas=3)
     return contenido
 
@@ -823,10 +893,25 @@ def main():
             print("No hubo actualización hoy.")
         return
 
-    topic, refresh_path = pick_topic(client)
-    if refresh_path:
-        # el pool y las propuestas se agotaron: en lugar de duplicar, se mejora un post existente
-        actualizar(client, refresh_path)
+    # Antes de escribir, se busca si el tema ya existe; si existe, se actualiza ese post en su URL.
+    posts = _existing_posts()
+    descartados: set = set()
+    for _ in range(6):
+        topic, refresh_path = pick_topic(client, excluir=descartados)
+        if refresh_path:
+            # el pool y las propuestas se agotaron: en lugar de duplicar, se mejora un post existente
+            actualizar(client, refresh_path)
+            return
+        existente = _duplicado(client, topic, posts)
+        if not existente:
+            break
+        if _actualizable(existente):
+            actualizar(client, existente)
+            return
+        print(f"{existente.name} está protegido o se actualizó hace menos de 30 días: se busca otro tema.")
+        descartados.add(topic)
+    else:
+        print("No hubo un tema que no repita uno publicado; hoy no se publica.")
         return
 
     category = pick_category(topic)

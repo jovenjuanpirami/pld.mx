@@ -164,19 +164,19 @@ temas:
       - cómo presentar el aviso de 24 horas
       - guía del aviso de 24 horas por operaciones sospechosas
   - clave: pep
-    url: https://artu.ai/articles/peps-(personas-politicamente-expuestas)-en-mexico-quien-es-pep-que-pasa-con-familiares-y-relacionados-y-cuando-aplicar-debida-diligencia-reforzada/
+    url: https://artu.ai/articles/peps-%28personas-politicamente-expuestas%29-en-mexico-quien-es-pep-que-pasa-con-familiares-y-relacionados-y-cuando-aplicar-debida-diligencia-reforzada/
     claves: [pep, peps, politicamente expuesta, debida diligencia reforzada]
     textos:
       - quién es PEP y cuándo aplicar debida diligencia reforzada
       - guía de personas políticamente expuestas
   - clave: beneficiario-controlador
-    url: https://artu.ai/articles/beneficiario-controlador-y-dueno-beneficiario-en-mexico-el-dueno-real-que-tu-compliance-pld-no-puede-ignorar-(kyc-software-lfpiorpi)/
+    url: https://artu.ai/articles/beneficiario-controlador-y-dueno-beneficiario-en-mexico-el-dueno-real-que-tu-compliance-pld-no-puede-ignorar-%28kyc-software-lfpiorpi%29/
     claves: [beneficiario controlador, dueno beneficiario, beneficiario final, iv bis]
     textos:
       - cómo identificar al beneficiario controlador
       - guía para identificar al dueño real
   - clave: listas
-    url: https://artu.ai/articles/compliance-pld-aml-en-mexico-screening-de-listas-negras-pep-y-sanciones-con-software-pld-(kyc-y-monitoreo-continuo)/
+    url: https://artu.ai/articles/compliance-pld-aml-en-mexico-screening-de-listas-negras-pep-y-sanciones-con-software-pld-%28kyc-y-monitoreo-continuo%29/
     claves: [lista de personas bloqueadas, personas bloqueadas, listas negras, listas restrictivas, screening, ofac, 69-b]
     textos:
       - búsqueda en listas negras, PEP y sanciones
@@ -201,13 +201,13 @@ temas:
       - generar los avisos XML para el SAT
       - avisos al SPPLD sin errores de formato
   - clave: manual
-    url: https://artu.ai/articles/manual-de-politicas-internas-pld-en-mexico-la-pieza-que-convierte-tu-compliance-en-un-sistema-real-(y-no-en-un-archivo-olvidado)/
+    url: https://artu.ai/articles/manual-de-politicas-internas-pld-en-mexico-la-pieza-que-convierte-tu-compliance-en-un-sistema-real-%28y-no-en-un-archivo-olvidado%29/
     claves: [manual, politicas internas, documento de politicas]
     textos:
       - cómo convertir el manual en un sistema que se cumple
       - el manual de políticas internas en la práctica
   - clave: conservacion
-    url: https://artu.ai/articles/de-5-a-10-anos-resguardo-de-evidencia-y-expediente-digital-auditable-en-compliance-pld-(lfpiorpi-2025)-y-como-lograrlo-con-software-pld/
+    url: https://artu.ai/articles/de-5-a-10-anos-resguardo-de-evidencia-y-expediente-digital-auditable-en-compliance-pld-%28lfpiorpi-2025%29-y-como-lograrlo-con-software-pld/
     claves: [conservacion, conservar, resguardo, 10 anos, archivo, expediente digital]
     textos:
       - cómo conservar el expediente 10 años y que sea auditable
@@ -225,7 +225,7 @@ temas:
       - cuándo aplica la auditoría interna o la externa
       - guía de auditoría PLD según el nivel de riesgo
   - clave: visitas
-    url: https://artu.ai/articles/visitas-de-verificacion-del-sat-el-dia-que-tu-compliance-se-vuelve-examen-(y-como-pasar-con-10)/
+    url: https://artu.ai/articles/visitas-de-verificacion-del-sat-el-dia-que-tu-compliance-se-vuelve-examen-%28y-como-pasar-con-10%29/
     claves: [visita, verificacion del sat, requerimiento]
     textos:
       - cómo prepararte para una visita de verificación del SAT
@@ -237,13 +237,13 @@ temas:
       - alta en el padrón del SAT paso a paso
       - cómo darte de alta como actividad vulnerable
   - clave: fraccionamiento
-    url: https://artu.ai/articles/fraccionamiento-de-operaciones-en-mexico-el-riesgo-silencioso-que-puede-romper-tu-compliance-pld-(y-por-que-un-software-pld-ya-no-es-opcional)/
+    url: https://artu.ai/articles/fraccionamiento-de-operaciones-en-mexico-el-riesgo-silencioso-que-puede-romper-tu-compliance-pld-%28y-por-que-un-software-pld-ya-no-es-opcional%29/
     claves: [fraccionamiento, fraccionar, acumulacion, seis meses, pitufeo]
     textos:
       - cómo detectar el fraccionamiento de operaciones
       - acumulación de operaciones en seis meses
   - clave: monitoreo
-    url: https://artu.ai/articles/tipologias-uif-2025-monitoreo-transaccional-y-software-pld-en-mexico-como-convertir-senales-de-alerta-en-controles-reales-(sin-ahogarte-en-falsos-positivos)/
+    url: https://artu.ai/articles/tipologias-uif-2025-monitoreo-transaccional-y-software-pld-en-mexico-como-convertir-senales-de-alerta-en-controles-reales-%28sin-ahogarte-en-falsos-positivos%29/
     claves: [monitoreo, tipologia, senales de alerta, alerta, perfil transaccional]
     textos:
       - cómo convertir señales de alerta en controles
@@ -255,13 +255,13 @@ temas:
       - calculadora de riesgo PLD
       - estima tu exposición a multas
   - clave: kyc
-    url: https://artu.ai/articles/kyc-biometrico-e-identificacion-remota-en-mexico-(2026)-como-blindar-tu-compliance-pld-ante-deepfakes-y-que-debe-tener-tu-software-pld/
+    url: https://artu.ai/articles/kyc-biometrico-e-identificacion-remota-en-mexico-%282026%29-como-blindar-tu-compliance-pld-ante-deepfakes-y-que-debe-tener-tu-software-pld/
     claves: [kyc, kyb, identificacion del cliente, conoce a tu cliente, identidad, onboarding, debida diligencia]
     textos:
       - identificación remota y KYC biométrico
       - cómo verificar la identidad del cliente a distancia
   - clave: fideicomisos
-    url: https://artu.ai/articles/fideicomisos-y-compliance-pld-en-mexico-como-cumplir-con-lfpiorpi-beneficiario-controlador-y-avisos-sppld-sin-perderte-en-la-estructura-(con-ayuda-de-software-pld)/
+    url: https://artu.ai/articles/fideicomisos-y-compliance-pld-en-mexico-como-cumplir-con-lfpiorpi-beneficiario-controlador-y-avisos-sppld-sin-perderte-en-la-estructura-%28con-ayuda-de-software-pld%29/
     claves: [fideicomiso]
     textos:
       - cumplimiento PLD en fideicomisos

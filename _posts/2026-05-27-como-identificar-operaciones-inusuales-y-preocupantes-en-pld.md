@@ -36,7 +36,7 @@ En las preguntas de certificación y en la práctica se confunden con frecuencia
 | Aviso de actividad vulnerable | Operación que alcanza el umbral de aviso del artículo 17 de la LFPIORPI | El cliente, por el monto y la actividad | Quienes realizan actividades vulnerables, al SAT por el SPPLD |
 | Aviso de 24 horas | Operación en la que hay sospecha o indicios de recursos ilícitos, aunque no alcance el umbral | Cualquier cliente | Quienes realizan actividades vulnerables, al SAT por el SPPLD |
 
-La diferencia clave entre inusual y relevante: la relevante se reporta por el solo monto, sin juicio; la inusual exige analizar al cliente y concluir que la operación no tiene explicación razonable. Relacionado: [Monitoreo transaccional y tipologías de la UIF](https://artu.ai/articles/tipologias-uif-2025-monitoreo-transaccional-y-software-pld-en-mexico-como-convertir-senales-de-alerta-en-controles-reales-(sin-ahogarte-en-falsos-positivos)/?utm_source=pldmx&utm_medium=referral&utm_campaign=como-identificar-operaciones-inusuales-y-preocupantes-en-pld).
+La diferencia clave entre inusual y relevante: la relevante se reporta por el solo monto, sin juicio; la inusual exige analizar al cliente y concluir que la operación no tiene explicación razonable. Relacionado: [Monitoreo transaccional y tipologías de la UIF](https://artu.ai/articles/tipologias-uif-2025-monitoreo-transaccional-y-software-pld-en-mexico-como-convertir-senales-de-alerta-en-controles-reales-%28sin-ahogarte-en-falsos-positivos%29/?utm_source=pldmx&utm_medium=referral&utm_campaign=como-identificar-operaciones-inusuales-y-preocupantes-en-pld).
 
 ## Cómo se detecta una operación inusual
 

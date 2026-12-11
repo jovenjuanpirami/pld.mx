@@ -117,7 +117,7 @@ Para clientes de **bajo riesgo**:
 ### Debida diligencia estándar
 
 El proceso normal para la **mayoría de clientes**:
-- [Verificación de identidad](https://artu.ai/articles/kyc-biometrico-e-identificacion-remota-en-mexico-(2026?utm_source=pldmx&utm_medium=referral&utm_campaign=kyc-mexico-mejores-practicas)-como-blindar-tu-compliance-pld-ante-deepfakes-y-que-debe-tener-tu-software-pld/) completa
+- [Verificación de identidad](https://artu.ai/articles/kyc-biometrico-e-identificacion-remota-en-mexico-%282026%29-como-blindar-tu-compliance-pld-ante-deepfakes-y-que-debe-tener-tu-software-pld/?utm_source=pldmx&utm_medium=referral&utm_campaign=kyc-mexico-mejores-practicas) completa
 - Recopilación de todos los datos requeridos
 - Evaluación inicial de riesgo
 - Consulta contra listas de personas bloqueadas

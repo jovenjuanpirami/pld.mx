@@ -29,7 +29,7 @@ Si tu empresa realiza cualquiera de estas actividades, tienes la obligación de 
 
 Cada actividad tiene dos tipos de umbrales expresados en **veces el valor diario de la UMA** (Unidad de Medida y Actualización):
 
-- **Umbral de identificación**: a partir de este monto, debes identificar al cliente, verificar su identidad y [conservar la documentación](https://artu.ai/articles/de-5-a-10-anos-resguardo-de-evidencia-y-expediente-digital-auditable-en-compliance-pld-(lfpiorpi-2025)-y-como-lograrlo-con-software-pld/?utm_source=pldmx&utm_medium=referral&utm_campaign=actividades-vulnerables-catalogo-completo).
+- **Umbral de identificación**: a partir de este monto, debes identificar al cliente, verificar su identidad y [conservar la documentación](https://artu.ai/articles/de-5-a-10-anos-resguardo-de-evidencia-y-expediente-digital-auditable-en-compliance-pld-%28lfpiorpi-2025%29-y-como-lograrlo-con-software-pld/?utm_source=pldmx&utm_medium=referral&utm_campaign=actividades-vulnerables-catalogo-completo).
 - **Umbral de aviso**: a partir de este monto, además de identificar, debes presentar un aviso ante la SHCP a través del portal del SAT.
 
 > **Dato clave**: Si una persona realiza operaciones acumuladas en un periodo de **6 meses** que superen los umbrales de aviso, también se genera la obligación de reportar. Esto previene la **estructuración** o fraccionamiento de operaciones para evadir los umbrales.
