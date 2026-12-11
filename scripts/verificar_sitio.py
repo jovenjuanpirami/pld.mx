@@ -25,6 +25,7 @@ redirecciones = {}
 h1_multiple, sin_h1 = [], []
 ligas_artu: dict[str, set[str]] = {}
 internas: dict[str, set[str]] = {}   # destino interno -> páginas que lo ligan
+noindex: set[str] = set()            # páginas con meta robots noindex
 
 for p in paginas:
     s = p.read_text(encoding="utf-8", errors="ignore")
@@ -33,6 +34,8 @@ for p in paginas:
     if refresh:
         redirecciones[ruta] = html.unescape(refresh.group(1))
         continue
+    if re.search(r'<meta name="robots" content="[^"]*noindex', s):
+        noindex.add(ruta)
     n_h1 = len(re.findall(r"<h1[\s>]", s))
     if n_h1 > 1:
         h1_multiple.append((ruta, n_h1))
@@ -85,6 +88,10 @@ if not (site / "google225bac937cb216d3.html").exists() or "google-site-verificat
     problemas.append("el archivo de verificación de Google no se publica igual")
 en_sitemap = set(re.findall(r"<loc>https://pld\.mx([^<]+)</loc>", sitemap))
 redirigidas_en_sitemap = [u for u in en_sitemap if u in redirecciones]
+noindex_en_sitemap = sorted(u for u in en_sitemap if u in noindex)
+if noindex_en_sitemap:
+    problemas.append(f"{len(noindex_en_sitemap)} páginas con noindex aparecen en el sitemap: {noindex_en_sitemap[:3]}")
+print(f"páginas con noindex: {len(noindex)} (fuera del sitemap: {len(noindex) - len(noindex_en_sitemap)})")
 if redirigidas_en_sitemap:
     problemas.append(f"{len(redirigidas_en_sitemap)} redirecciones aparecen en el sitemap: {redirigidas_en_sitemap[:3]}")
 llms = site / "llms.txt"
