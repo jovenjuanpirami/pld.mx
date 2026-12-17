@@ -18,15 +18,16 @@ redirect_from:
   - /cumplimiento/2026/05/16/auditoria-en-pld-cuando-y-como-aplicar/
   - /cumplimiento/2026/05/16/auditoria-en-pld-interna-o-externa-cuando-como-aplicar/
   - /cumplimiento/2026/05/16/auditoria-pld-interna-o-externa-cuando-y-como-aplicar/
+last_modified_at: 2026-12-17
 ---
 
 ## Introducción analítica
 
-En el complejo entorno de la prevención de lavado de dinero (PLD) en México, las auditorías internas y externas juegan un papel crucial para asegurar el cumplimiento normativo. Según datos del Servicio de Administración Tributaria (SAT), más de 8,500 sujetos obligados están inscritos en el padrón público, cada uno enfrentando la necesidad de implementar mecanismos efectivos de auditoría para mitigar riesgos de lavado de dinero y financiamiento al terrorismo. 
+En el complejo entorno de la prevención de lavado de dinero (PLD) en México, las auditorías internas y externas juegan un papel crucial para asegurar el cumplimiento normativo. Según datos del Servicio de Administración Tributaria (SAT), más de 8,500 sujetos obligados están inscritos en el padrón público, cada uno enfrentando la necesidad de implementar mecanismos efectivos de auditoría para mitigar riesgos de lavado de dinero y financiamiento al terrorismo.
 
-La Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita (LFPIORPI), reformada en el Diario Oficial de la Federación (DOF) el 16 de julio de 2025, ha introducido cambios significativos en las obligaciones de los sujetos obligados, destacando la importancia de la auditoría como una herramienta de cumplimiento. Con las nuevas reformas, la auditoría interna o externa se ha vuelto indispensable para asegurar que las empresas no solo implementen procedimientos adecuados, sino que también sean capaces de demostrar su efectividad ante las autoridades.
+La Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, conocida como LFPIORPI, reformada en el Diario Oficial de la Federación el 16 de julio de 2025, ha introducido cambios significativos en las obligaciones de los sujetos obligados, destacando la importancia de la auditoría como una herramienta de cumplimiento. Con las nuevas reformas, la auditoría interna o externa se ha vuelto indispensable para asegurar que las empresas no solo implementen procedimientos adecuados, sino que también sean capaces de demostrar su efectividad ante las autoridades.
 
-La importancia de estas auditorías se ve reflejada en el creciente número de sanciones impuestas por la Unidad de Inteligencia Financiera (UIF), las cuales han aumentado en un 35% entre 2024 y 2026. Esto demuestra que las autoridades están intensificando su escrutinio sobre las prácticas de cumplimiento en PLD, haciendo que las auditorías sean más importantes que nunca. 
+La importancia de estas auditorías se ve reflejada en el creciente número de sanciones impuestas por la Unidad de Inteligencia Financiera (UIF), las cuales han aumentado significativamente entre 2024 y 2026. Esto demuestra que las autoridades están intensificando su escrutinio sobre las prácticas de cumplimiento en PLD, haciendo que las auditorías sean más importantes que nunca.
 
 Pasemos ahora a explorar el marco legal que regula estas auditorías, estableciendo un contexto claro para entender cuándo debe aplicarse una auditoría interna o externa.
 
@@ -111,7 +112,7 @@ La decisión de realizar auditorías internas o externas en el ámbito de PLD de
 
 Con base en lo expuesto, recomendamos a los sujetos obligados revisar su matriz de riesgo y evaluar la frecuencia y tipo de auditoría que mejor se adapte a sus necesidades. Implementar un enfoque combinado de auditorías internas y externas puede ofrecer una cobertura integral, asegurando el cumplimiento normativo y la mitigación efectiva de riesgos.
 
-Para mantener la eficacia de las auditorías, es crucial que las empresas inviertan en capacitación continua y adopten tecnologías avanzadas que faciliten la detección temprana de riesgos. 
+Para mantener la eficacia de las auditorías, es crucial que las empresas inviertan en capacitación continua y adopten tecnologías avanzadas que faciliten la detección temprana de riesgos.
 
 Finalmente, establecer un diálogo abierto con auditores externos y autoridades regulatorias puede proporcionar valiosas perspectivas para mejorar continuamente los sistemas de cumplimiento.
 
