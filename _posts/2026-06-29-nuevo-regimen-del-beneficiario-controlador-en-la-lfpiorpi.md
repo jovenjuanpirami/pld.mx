@@ -14,6 +14,7 @@ tags:
 image: /assets/images/posts/2026-06-29-nuevo-regimen-del-beneficiario-controlador-en-la-lfpiorpi.svg
 author: Equipo PLD.mx
 artu_tema: beneficiario-controlador
+last_modified_at: 2026-12-31
 ---
 
 ## Introducción analítica
@@ -30,7 +31,7 @@ El Capítulo IV Bis de la LFPIORPI establece un nuevo régimen para la identific
 
 La LFPIORPI, a través del Artículo 18, detalla las obligaciones que deben cumplir los sujetos obligados. Estas incluyen la debida diligencia del cliente (DDC), donde identificar y verificar la identidad del beneficiario controlador es fundamental. Con la reforma de 2025, el Artículo 18 se amplió para incluir 11 fracciones de obligaciones, entre las que se destacan la Evaluación Basada en Riesgos (EBR) documentada, el Manual de Políticas Internas de PLD/FT, y mecanismos automatizados de monitoreo.
 
-Adicionalmente, los umbrales para reportar actividades vulnerables están expresados en veces el valor diario de la UMA. A partir de 2026, la UMA se fijó en 117.31 pesos mexicanos diarios. Por lo tanto, actividades cuyo umbral sea, por ejemplo, 645 UMA, equivalen a operaciones por 75,665 pesos mexicanos aproximados. Las obligaciones en torno al Beneficiario Controlador requieren que los sujetos obligados presenten un aviso al SAT dentro de los 17 días del mes siguiente a la operación, en caso de detectar una operación inusual o preocupante.
+Adicionalmente, los umbrales para reportar actividades vulnerables están expresados en veces el valor diario de la UMA. A partir de 2026, la UMA se fijó en 117.31 pesos mexicanos diarios. Por lo tanto, actividades cuyo umbral sea, por ejemplo, 645 UMA, equivalen a operaciones por 75,665 pesos mexicanos aproximados. Las obligaciones en torno al Beneficiario Controlador requieren que los sujetos obligados presenten un aviso al SAT dentro de los 17 días del mes siguiente a la operación, en caso de detectar una operación sospechosa.
 
 ## Análisis práctico
 
@@ -42,7 +43,7 @@ Implementar el nuevo régimen del Beneficiario Controlador exige que los sujetos
 
 3. **Monitoreo Continuo**: La empresa debe implementar sistemas de monitoreo continuo para identificar cualquier cambio en la estructura de propiedad de sus clientes. Según la fracción X del Artículo 18, los mecanismos automatizados de monitoreo son esenciales para detectar cambios en tiempo real y garantizar que la información del Beneficiario Controlador se mantenga actualizada.
 
-4. **Presentación de Avisos**: En caso de identificar una operación preocupante, la empresa debe presentar un aviso a la Unidad de Inteligencia Financiera (UIF) dentro de las 24 horas, tal como se establece en el Artículo 18, fracción VI, párrafo segundo. Esto requiere que los sistemas de monitoreo estén integrados con las plataformas de reporte al SAT para agilizar el proceso.
+4. **Presentación de Avisos**: En caso de identificar una operación sospechosa, la empresa debe presentar un aviso a la Unidad de Inteligencia Financiera (UIF) dentro de las 24 horas, tal como se establece en el Artículo 18, fracción VI, párrafo segundo. Esto requiere que los sistemas de monitoreo estén integrados con las plataformas de reporte al SAT para agilizar el proceso.
 
 El cumplimiento de estas obligaciones no solo es un mandato legal, sino una práctica que protege la integridad de la empresa frente a los riesgos asociados con el lavado de dinero y el financiamiento del terrorismo.
 
@@ -70,7 +71,7 @@ Implementar un programa de cumplimiento efectivo respecto al Beneficiario Contro
 
 ### Herramientas Tecnológicas
 
-- **Soluciones Automatizadas**: Implementar soluciones tecnológicas como Artu, que ofrece módulos de KYC/KYB y monitoreo transaccional automatizado, mejorando la eficiencia en la identificación y verificación de beneficiarios.
+- **Soluciones Automatizadas**: Implementar soluciones tecnológicas como [Artu](https://artu.ai/articles/beneficiario-controlador-y-dueno-beneficiario-en-mexico-el-dueno-real-que-tu-compliance-pld-no-puede-ignorar-%28kyc-software-lfpiorpi%29/?utm_source=pldmx&utm_medium=referral&utm_campaign=nuevo-regimen-del-beneficiario-controlador-en-la-lfpiorpi), que ofrece módulos de KYC/KYB y monitoreo transaccional automatizado, mejorando la eficiencia en la identificación y verificación de beneficiarios.
 - **Integración de Sistemas**: Asegurar que las herramientas de monitoreo y reporte estén integradas para facilitar la presentación de avisos al SAT y la UIF en tiempo real.
 
 ### Auditoría y Monitoreo Continuo
@@ -85,7 +86,7 @@ Para ilustrar mejor los umbrales aplicables, a continuación se presenta una tab
 | Actividad Vulnerable                        | Umbral en UMA | Equivalente en MXN (aprox.) |
 |---------------------------------------------|---------------|----------------------------|
 | Juegos y sorteos                            | 645 UMA       | 75,665 MXN                 |
-| Tarjetas de crédito no bancarias            | 805 UMA       | 90,964 MXN                 |
+| Tarjetas de crédito no bancarias            | 805 UMA       | 94,434 MXN                 |
 | Desarrollo inmobiliario                     | 8,025 UMA     | 941,413 MXN                |
 | Operaciones con activos virtuales           | 1,605 UMA     | 188,283 MXN                |
 
@@ -95,7 +96,7 @@ Estas cifras subrayan la necesidad de un cumplimiento riguroso y la importancia 
 
 La implementación del nuevo régimen del Beneficiario Controlador bajo el Capítulo IV Bis de la LFPIORPI representa un cambio estratégico en la lucha contra el lavado de dinero en México. Los sujetos obligados deben adoptar un enfoque proactivo, invirtiendo en formación continua, herramientas tecnológicas avanzadas y procesos de auditoría interna regular.
 
-La identificación adecuada del Beneficiario Controlador no solo es una obligación legal, sino un pilar fundamental para preservar la integridad del sistema financiero. Las empresas deben asegurarse de que sus programas de cumplimiento estén alineados con los estándares internacionales, y soluciones como Artu pueden ser fundamentales para lograr una implementación eficaz y en tiempo.
+La identificación adecuada del Beneficiario Controlador no solo es una obligación legal, sino un pilar fundamental para preservar la integridad del sistema financiero. Las empresas deben asegurarse de que sus programas de cumplimiento estén alineados con los estándares internacionales, y soluciones como [esta guía para identificar al dueño real](https://artu.ai/articles/beneficiario-controlador-y-dueno-beneficiario-en-mexico-el-dueno-real-que-tu-compliance-pld-no-puede-ignorar-%28kyc-software-lfpiorpi%29/?utm_source=pldmx&utm_medium=referral&utm_campaign=nuevo-regimen-del-beneficiario-controlador-en-la-lfpiorpi) pueden ser fundamentales para lograr una implementación eficaz y en tiempo.
 
 ## FAQ
 
